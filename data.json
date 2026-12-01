@@ -1,13 +1,13 @@
 {
   "buttondownUsername": "trtledger",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "clinics": [
     {
       "id": "henry-meds",
       "name": "Henry Meds",
       "url": "https://henrymeds.com",
       "sourceUrl": "https://henrymeds.com/terms-of-service/programs",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 129,
@@ -51,7 +51,7 @@
       "name": "TRT Nation",
       "url": "https://trtnation.com",
       "sourceUrl": "https://trtnation.com",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 99,
@@ -89,7 +89,7 @@
       "name": "Defy Medical",
       "url": "https://www.defymedical.com",
       "sourceUrl": "https://www.defymedical.com/faq/how-much-does-trt-cost-with-defy-medical/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay per service",
       "monthly": null,
@@ -130,7 +130,7 @@
       "name": "Fountain TRT",
       "url": "https://www.fountaintrt.com",
       "sourceUrl": "https://www.fountaintrt.com",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -149,7 +149,7 @@
       "highlights": [
         "\"As low as $199/mo, all inclusive\"",
         "Medication, video visits, ongoing support",
-        "Follow-ups every 3–6 months"
+        "Follow-ups every 3\u20136 months"
       ],
       "watchOuts": [
         "Unclear whether partner-lab fees are covered",
@@ -207,11 +207,11 @@
       "name": "Marek Health",
       "url": "https://marekhealth.com",
       "sourceUrl": "https://marekhealth.com",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay as you go",
       "monthly": null,
-      "monthlyLabel": "$80–200 treatment",
+      "monthlyLabel": "$80\u2013200 treatment",
       "intakeFee": 299,
       "labsIncluded": false,
       "labFee": 450,
@@ -231,7 +231,7 @@
         "Highest upfront cost ($299 + $450 labs)",
         "Doesn't bill insurance",
         "Marek no longer shows a first-year or year-2 average on its site (last shown Nov 17, 2026); the first-year total here now uses the published $299 intake and $450 labs plus your medication assumption",
-        "The page lists ongoing treatment at $80–200/month; medication isn't priced individually"
+        "The page lists ongoing treatment at $80\u2013200/month; medication isn't priced individually"
       ],
       "watch": [
         {
@@ -245,7 +245,7 @@
       "name": "PeterMD",
       "url": "https://www.getpetermd.com",
       "sourceUrl": "https://www.getpetermd.com/mens-trt/",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 79,
@@ -271,7 +271,7 @@
       ],
       "watchOuts": [
         "Cheapest price is paid upfront for 12 months",
-        "Prepaid plans roll into monthly billing — read the auto-bill policy",
+        "Prepaid plans roll into monthly billing \u2014 read the auto-bill policy",
         "Unclear whether lab fees are included"
       ],
       "watch": [
@@ -290,7 +290,7 @@
       "name": "Fridays",
       "url": "https://www.joinfridays.com",
       "sourceUrl": "https://www.joinfridays.com/testosterone",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 129,
@@ -315,7 +315,7 @@
         "Free shipping"
       ],
       "watchOuts": [
-        "Follow-up labs at 1 and 3 months, then quarterly — cost not stated",
+        "Follow-up labs at 1 and 3 months, then quarterly \u2014 cost not stated",
         "\"From\" price; unclear if meds are included",
         "Intake fee not confirmed; no intake amount is included in this estimate",
         "Page doesn't say whether anastrozole is included in the price"
@@ -333,7 +333,7 @@
       "name": "Nuform Health",
       "url": "https://nuformhealth.com",
       "sourceUrl": "https://www.nuformhealth.com/trt",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid kits",
       "monthly": 50,
@@ -381,7 +381,7 @@
       "name": "Feel30",
       "url": "https://feel30.com",
       "sourceUrl": "https://feel30.com/product/injectable-testosterone-cypionate",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 149,
@@ -425,7 +425,7 @@
       "name": "Rex MD",
       "url": "https://www.rexmd.com",
       "sourceUrl": "https://rexmd.com/our-medications/testosterone-program/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 250,
@@ -466,7 +466,7 @@
       "name": "Male Excel",
       "url": "https://maleexcel.com",
       "sourceUrl": "https://maleexcel.com/treatments/hrt-costs/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 161.5,
@@ -509,7 +509,7 @@
       "name": "Viking Alternative Medicine",
       "url": "https://vikingalternative.com",
       "sourceUrl": "https://vikingalternative.com/pricing/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 100,
@@ -535,14 +535,14 @@
         "Telemed in 47 states (all except AL, HI, MS, per its States We Serve page); labs drawn at a local lab"
       ],
       "watchOuts": [
-        "Price is a range: most patients pay $100–150/month depending on labs and protocol; $100 is used as the low end",
+        "Price is a range: most patients pay $100\u2013150/month depending on labs and protocol; $100 is used as the low end",
         "Only a range is published, not a fixed plan price",
         "Labs are extra: about $125 every six months (counted here as $250 a year); shipping is extra and its amount is not published",
         "The pricing page does not itemise what the monthly treatment price covers",
         "$25 missed-appointment fee",
         "Intake fee not stated; no intake amount is included in this estimate"
       ],
-      "monthlyLabel": "$100–150/mo",
+      "monthlyLabel": "$100\u2013150/mo",
       "watch": [
         {
           "field": "monthly",
@@ -555,7 +555,7 @@
       "name": "BodyLogicMD",
       "url": "https://www.bodylogicmd.com",
       "sourceUrl": "https://www.bodylogicmd.com/pricing",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 79,
@@ -593,7 +593,7 @@
       "name": "Gameday Men's Health (telehealth)",
       "url": "https://gamedaymenshealth.com",
       "sourceUrl": "https://gamedaymenshealth.com/service/testosterone-replacement-therapy",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -636,7 +636,7 @@
       "name": "TRT Kingdom",
       "url": "https://trtkingdom.com",
       "sourceUrl": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Tiered by plan length",
       "monthly": 79,
@@ -674,7 +674,7 @@
       "name": "Somira Health",
       "url": "https://somirahealth.com",
       "sourceUrl": "https://somirahealth.com/mens-health/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay per plan, no subscription",
       "monthly": 100,
@@ -716,10 +716,10 @@
       "medsIncluded": false,
       "clinicYear1Estimate": 707.6,
       "year1Breakdown": [
-        "$320 medication (4 vials × $80)",
-        "$198 labs (2 × $99)",
-        "$150 consults (2 × $75)",
-        "$30 shipping (2 orders × $15; doses over 120 mg/week can order 2 vials at a time)",
+        "$320 medication (4 vials \u00d7 $80)",
+        "$198 labs (2 \u00d7 $99)",
+        "$150 consults (2 \u00d7 $75)",
+        "$30 shipping (2 orders \u00d7 $15; doses over 120 mg/week can order 2 vials at a time)",
         "$9.60 card fee (3% of medication)"
       ],
       "startCost": 271.4,
@@ -769,7 +769,7 @@
       "name": "Andronyx",
       "url": "https://andronyx.care",
       "sourceUrl": "https://andronyx.care",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "sourceType": "clinic-provided",
       "sourceDate": "2026-11-06",
@@ -782,9 +782,9 @@
       "medsIncluded": true,
       "clinicYear1Estimate": 1377,
       "year1Breakdown": [
-        "$1,080 membership (12 × $90, includes testosterone)",
+        "$1,080 membership (12 \u00d7 $90, includes testosterone)",
         "$81 baseline labs (Goodlabs)",
-        "$216 follow-up labs (3 quarterly × $72, Goodlabs)"
+        "$216 follow-up labs (3 quarterly \u00d7 $72, Goodlabs)"
       ],
       "startCost": 171,
       "forms": [
@@ -807,10 +807,10 @@
         "Labs via Goodlabs: $81 baseline, $72 follow-up (CBC, CMP, free/total T, sensitive E2, PSA)"
       ],
       "watchOuts": [
-        "Prices are from the clinic's owner in writing (Nov 5–6, 2026), not from its website",
-        "Labs extra: quarterly in year one, then every 6–12 months",
+        "Prices are from the clinic's owner in writing (Nov 5\u20136, 2026), not from its website",
+        "Labs extra: quarterly in year one, then every 6\u201312 months",
         "HCG, enclomiphene with testosterone, and GLP-1s billed at pharmacy cost plus shipping",
-        "Syringes not included; the clinic suggests buying 27g ½-inch SQ syringes yourself",
+        "Syringes not included; the clinic suggests buying 27g \u00bd-inch SQ syringes yourself",
         "Florida and Texas only",
         "Start: $90 first month + $81 baseline labs",
         "Andronyx's own page says medications are 'dispensed and billed directly by a licensed compounding pharmacy' and does not list medication in the $90 membership; the clinic's written statement said testosterone is included. Re-confirm with the clinic"
@@ -825,7 +825,7 @@
         "https://prescribedrx.com/plans/health-assessment-trt/",
         "https://prescribedrx.com/plans/trt-cream/"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -861,7 +861,7 @@
       "name": "Alpha MD",
       "url": "https://www.alphamd.net",
       "sourceUrl": "https://www.alphamd.net/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 98,
@@ -904,7 +904,7 @@
       "name": "Joi + Blokes",
       "url": "https://joiandblokes.com",
       "sourceUrl": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 99,
@@ -986,7 +986,7 @@
       "url": "https://lowtcenter.com",
       "locatorUrl": "https://lowtcenter.com/locations/",
       "checked": "2026-11-02",
-      "pricing": "$25 first test · $135 confirmation + first shot · ~$105.50/mo injections · $135 follow-ups",
+      "pricing": "$25 first test \u00b7 $135 confirmation + first shot \u00b7 ~$105.50/mo injections \u00b7 $135 follow-ups",
       "pricingSource": "https://lowtcenter.com/cost-of-treatment/",
       "locations": {
         "AR": 2,
@@ -1010,7 +1010,7 @@
       "url": "https://gamedaymenshealth.com",
       "locatorUrl": "https://gamedaymenshealth.com/location-finder",
       "checked": "2026-11-02",
-      "pricing": "Not published · free consult and free T test",
+      "pricing": "Not published \u00b7 free consult and free T test",
       "locations": {
         "AK": 1,
         "AL": 9,
@@ -1148,37 +1148,37 @@
       "name": "Maximus",
       "url": "https://www.maximustribe.com/testosterone/Testosterone-Cream",
       "note": "As of Nov 20, 2026 the cream page lists $179.99/mo month to month, $119.99/mo on a 3-month plan and $99.99/mo on a 9-month plan ($899.91 billed upfront), with 'pricing varies by dosage and plan length'. It doesn't say whether labs or consults are included or which states are served, so a full first-year cost can't be verified.",
-      "checked": "2026-11-20"
+      "checked": "2026-12-01"
     },
     {
       "name": "H4M Wellness (HormonesForMe)",
       "url": "https://goh4m.com/",
       "note": "Custom wellness plans start at $235 per 3 months, with free consult and onboarding; labs are separate. The page does not establish a complete testosterone-specific cost, so this is not ranked.",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Ryze HRT",
       "url": "https://www.ryzehrt.com",
       "note": "Online, all 50 states. Men's HRT \"starting as low as $85/month\"; what that includes and lab costs are not published, so no first-year total yet",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Gatlan Health",
       "url": "https://gatlan.com/mens-health-products/",
       "note": "Testosterone \"as low as $125/mo\", but what that includes, lab costs and states aren't published",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Thrivelab",
       "url": "https://www.thrivelab.com",
       "note": "Offers compounded TRT and takes some insurance; prices not published on its site",
-      "checked": "2026-11-11"
+      "checked": "2026-12-01"
     },
     {
       "name": "Taurus Medical",
       "url": "https://www.taurusmeds.com",
       "note": "Free testosterone test to start; TRT prices not published on its site",
-      "checked": "2026-11-11"
+      "checked": "2026-12-01"
     },
     {
       "name": "Opt Health",
@@ -1207,7 +1207,7 @@
       "price": 29.95,
       "fees": 12.95,
       "sourceUrl": "https://www.findlabtest.com/lab-test/hormone-testing/testosterone-total-males-adult-ia-quest-result-code-55036300",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": false,
       "watch": [
         {
@@ -1223,7 +1223,7 @@
       "price": 59.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-total-blood-test-male-only",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     },
     {
@@ -1233,7 +1233,7 @@
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-bioavailable-total-blood-test-lc-ms-ms",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     },
     {
@@ -1243,7 +1243,7 @@
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-weakly-bound-blood-test",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     }
   ],

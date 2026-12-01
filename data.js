@@ -1,14 +1,14 @@
 // Generated from data.json by checker/check_prices.py — edit data.json, not this file.
 window.TRT_DATA = {
   "buttondownUsername": "trtledger",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "clinics": [
     {
       "id": "henry-meds",
       "name": "Henry Meds",
       "url": "https://henrymeds.com",
       "sourceUrl": "https://henrymeds.com/terms-of-service/programs",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 129,
@@ -52,7 +52,7 @@ window.TRT_DATA = {
       "name": "TRT Nation",
       "url": "https://trtnation.com",
       "sourceUrl": "https://trtnation.com",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 99,
@@ -90,7 +90,7 @@ window.TRT_DATA = {
       "name": "Defy Medical",
       "url": "https://www.defymedical.com",
       "sourceUrl": "https://www.defymedical.com/faq/how-much-does-trt-cost-with-defy-medical/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay per service",
       "monthly": null,
@@ -131,7 +131,7 @@ window.TRT_DATA = {
       "name": "Fountain TRT",
       "url": "https://www.fountaintrt.com",
       "sourceUrl": "https://www.fountaintrt.com",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -208,7 +208,7 @@ window.TRT_DATA = {
       "name": "Marek Health",
       "url": "https://marekhealth.com",
       "sourceUrl": "https://marekhealth.com",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay as you go",
       "monthly": null,
@@ -246,7 +246,7 @@ window.TRT_DATA = {
       "name": "PeterMD",
       "url": "https://www.getpetermd.com",
       "sourceUrl": "https://www.getpetermd.com/mens-trt/",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 79,
@@ -291,7 +291,7 @@ window.TRT_DATA = {
       "name": "Fridays",
       "url": "https://www.joinfridays.com",
       "sourceUrl": "https://www.joinfridays.com/testosterone",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 129,
@@ -334,7 +334,7 @@ window.TRT_DATA = {
       "name": "Nuform Health",
       "url": "https://nuformhealth.com",
       "sourceUrl": "https://www.nuformhealth.com/trt",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid kits",
       "monthly": 50,
@@ -382,7 +382,7 @@ window.TRT_DATA = {
       "name": "Feel30",
       "url": "https://feel30.com",
       "sourceUrl": "https://feel30.com/product/injectable-testosterone-cypionate",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 149,
@@ -426,7 +426,7 @@ window.TRT_DATA = {
       "name": "Rex MD",
       "url": "https://www.rexmd.com",
       "sourceUrl": "https://rexmd.com/our-medications/testosterone-program/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 250,
@@ -467,7 +467,7 @@ window.TRT_DATA = {
       "name": "Male Excel",
       "url": "https://maleexcel.com",
       "sourceUrl": "https://maleexcel.com/treatments/hrt-costs/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 161.5,
@@ -510,7 +510,7 @@ window.TRT_DATA = {
       "name": "Viking Alternative Medicine",
       "url": "https://vikingalternative.com",
       "sourceUrl": "https://vikingalternative.com/pricing/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 100,
@@ -556,7 +556,7 @@ window.TRT_DATA = {
       "name": "BodyLogicMD",
       "url": "https://www.bodylogicmd.com",
       "sourceUrl": "https://www.bodylogicmd.com/pricing",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 79,
@@ -594,7 +594,7 @@ window.TRT_DATA = {
       "name": "Gameday Men's Health (telehealth)",
       "url": "https://gamedaymenshealth.com",
       "sourceUrl": "https://gamedaymenshealth.com/service/testosterone-replacement-therapy",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -637,7 +637,7 @@ window.TRT_DATA = {
       "name": "TRT Kingdom",
       "url": "https://trtkingdom.com",
       "sourceUrl": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Tiered by plan length",
       "monthly": 79,
@@ -675,7 +675,7 @@ window.TRT_DATA = {
       "name": "Somira Health",
       "url": "https://somirahealth.com",
       "sourceUrl": "https://somirahealth.com/mens-health/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Pay per plan, no subscription",
       "monthly": 100,
@@ -770,7 +770,7 @@ window.TRT_DATA = {
       "name": "Andronyx",
       "url": "https://andronyx.care",
       "sourceUrl": "https://andronyx.care",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "sourceType": "clinic-provided",
       "sourceDate": "2026-11-06",
@@ -826,7 +826,7 @@ window.TRT_DATA = {
         "https://prescribedrx.com/plans/health-assessment-trt/",
         "https://prescribedrx.com/plans/trt-cream/"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -862,7 +862,7 @@ window.TRT_DATA = {
       "name": "Alpha MD",
       "url": "https://www.alphamd.net",
       "sourceUrl": "https://www.alphamd.net/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 98,
@@ -905,7 +905,7 @@ window.TRT_DATA = {
       "name": "Joi + Blokes",
       "url": "https://joiandblokes.com",
       "sourceUrl": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 99,
@@ -1149,37 +1149,37 @@ window.TRT_DATA = {
       "name": "Maximus",
       "url": "https://www.maximustribe.com/testosterone/Testosterone-Cream",
       "note": "As of Nov 20, 2026 the cream page lists $179.99/mo month to month, $119.99/mo on a 3-month plan and $99.99/mo on a 9-month plan ($899.91 billed upfront), with 'pricing varies by dosage and plan length'. It doesn't say whether labs or consults are included or which states are served, so a full first-year cost can't be verified.",
-      "checked": "2026-11-20"
+      "checked": "2026-12-01"
     },
     {
       "name": "H4M Wellness (HormonesForMe)",
       "url": "https://goh4m.com/",
       "note": "Custom wellness plans start at $235 per 3 months, with free consult and onboarding; labs are separate. The page does not establish a complete testosterone-specific cost, so this is not ranked.",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Ryze HRT",
       "url": "https://www.ryzehrt.com",
       "note": "Online, all 50 states. Men's HRT \"starting as low as $85/month\"; what that includes and lab costs are not published, so no first-year total yet",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Gatlan Health",
       "url": "https://gatlan.com/mens-health-products/",
       "note": "Testosterone \"as low as $125/mo\", but what that includes, lab costs and states aren't published",
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "name": "Thrivelab",
       "url": "https://www.thrivelab.com",
       "note": "Offers compounded TRT and takes some insurance; prices not published on its site",
-      "checked": "2026-11-11"
+      "checked": "2026-12-01"
     },
     {
       "name": "Taurus Medical",
       "url": "https://www.taurusmeds.com",
       "note": "Free testosterone test to start; TRT prices not published on its site",
-      "checked": "2026-11-11"
+      "checked": "2026-12-01"
     },
     {
       "name": "Opt Health",
@@ -1208,7 +1208,7 @@ window.TRT_DATA = {
       "price": 29.95,
       "fees": 12.95,
       "sourceUrl": "https://www.findlabtest.com/lab-test/hormone-testing/testosterone-total-males-adult-ia-quest-result-code-55036300",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": false,
       "watch": [
         {
@@ -1224,7 +1224,7 @@ window.TRT_DATA = {
       "price": 59.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-total-blood-test-male-only",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     },
     {
@@ -1234,7 +1234,7 @@ window.TRT_DATA = {
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-bioavailable-total-blood-test-lc-ms-ms",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     },
     {
@@ -1244,7 +1244,7 @@ window.TRT_DATA = {
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-weakly-bound-blood-test",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "verified": true
     }
   ],
