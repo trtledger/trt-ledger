@@ -4,2779 +4,2791 @@
     "sha256": "b9c93a61c3476933fc2c60d3d25070d5393d373dd96d33b98c80f8a5c400177a"
   },
   "https://trtledger.com/compare/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ccbbfb80c62960f8942bdacedcfc425f325cdb293121f0d538682385dc82a2c2"
+    "lastmod": "2026-12-01",
+    "sha256": "d0003a5d6b2c76a5214a2ae1d3650a70bd116ab4f46d9faafaa2e0c88970f53c"
   },
   "https://trtledger.com/compare/alpha-md-vs-feel30/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a94f3f8f59c4bf9e72a1f7913c9724f4f4e160286699c2c6e836c6db69807aba"
+    "lastmod": "2026-12-01",
+    "sha256": "972c41d36a2ba275e023ea800df941f27db6668e98016b5475063631e6d2fc91"
   },
   "https://trtledger.com/compare/alpha-md-vs-henry-meds/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bec475f746ff8804d2b54f216403fe7994d90c99ad8f548bf8645129498a673e"
+    "lastmod": "2026-12-01",
+    "sha256": "9ee3b3ec9f8e677d5c8d253a3180ca14a2ea612c0629891f11f87012999d6d7f"
   },
-  "https://trtledger.com/compare/alpha-md-vs-marek-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3d1f039a5c10575c494623188e6300448b2dc8d3bdfb33fc80a8422b0322f568"
+  "https://trtledger.com/compare/alpha-md-vs-joi-blokes/": {
+    "lastmod": "2026-12-01",
+    "sha256": "848550c575f6f4280452aa1a1598ce64906af9504a90364b5e94d6775f80b746"
   },
   "https://trtledger.com/compare/alpha-md-vs-peter-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3824f7b5e9da3238c147d63b770488d98fb7de732be544b76580e86d2f60bfba"
+    "lastmod": "2026-12-01",
+    "sha256": "ed1f11ac2d24fa71a05c5bac0f70d92cef3c564e40fad710268f0120be1b5bbc"
   },
   "https://trtledger.com/compare/alpha-md-vs-prescribedrx/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e6b6f91120375a95dda724dd459b6d0370c09235a336800e1faa33bf59847f7d"
+    "lastmod": "2026-12-01",
+    "sha256": "b6b706fc305aaa1f46aeca8e6bda50a152b18499ee1d49c49f6147da736690d1"
   },
   "https://trtledger.com/compare/alpha-md-vs-trt-nation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b2e6c60738bbc35e9ac7bca0636167b6274382cd9a967a4b63ab69af2b7b746c"
+    "lastmod": "2026-12-01",
+    "sha256": "2479e3ddcc703823a3a8d11efc6bb873baf6c34aa46385ec05f7ec80b544ca77"
   },
   "https://trtledger.com/compare/bodylogicmd-vs-defy-medical/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e734a08423ba0aa7404a45400b78c0ea6911fc977aeb1b362f57ec8163cb4f4a"
+    "lastmod": "2026-12-01",
+    "sha256": "346d6735b3299044c560026ca8f184db20a920f3b44b142c3a7b1bf2ab5f6b54"
+  },
+  "https://trtledger.com/compare/bodylogicmd-vs-hone-health/": {
+    "lastmod": "2026-12-01",
+    "sha256": "e1641582913a368a07747fe15121da3b7a39d31531b614ff07fbfa8c08834e58"
   },
   "https://trtledger.com/compare/bodylogicmd-vs-male-excel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "568179516393c416904aea9d0cc01f32328abd7aa5417931ec6d746ca1f66698"
-  },
-  "https://trtledger.com/compare/bodylogicmd-vs-prescribedrx/": {
-    "lastmod": "2026-11-30",
-    "sha256": "11fee8e67655384219e8732b6ee154c1575bea964b98c23dbd934a5bf208b893"
+    "lastmod": "2026-12-01",
+    "sha256": "619d42c23f3fcf7e3644c1f7140617e7ce961854534d067ebf09f39ab10721e0"
   },
   "https://trtledger.com/compare/bodylogicmd-vs-trt-kingdom/": {
-    "lastmod": "2026-11-30",
-    "sha256": "827daf542893235a817f133cc9c8881fc8d96b2d194fb114a75e95b9951569a7"
+    "lastmod": "2026-12-01",
+    "sha256": "e04cb118f0519eeede460bed75a7f9bfb3de802d7e1a5afa487f1000852759e9"
   },
   "https://trtledger.com/compare/bodylogicmd-vs-viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b8dbb9d4c60649eeb8f7dd812a78366c441d799a20d6f44ec25ba460524a933d"
+    "lastmod": "2026-12-01",
+    "sha256": "d05629dbce2fc2e42d08c23225dcde5ebbc15d9a1a957aa5b3c9eb0a98173da3"
+  },
+  "https://trtledger.com/compare/defy-medical-vs-fridays/": {
+    "lastmod": "2026-12-01",
+    "sha256": "78f41cc7b064bb9ad0cb82604fa42275fb0927ff75d52de0566418d3bb47adfe"
   },
   "https://trtledger.com/compare/defy-medical-vs-hone-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bd343fc7bdd239cd64b64fc6a72e0006b994f292116c9e9e737ca42193fd299f"
+    "lastmod": "2026-12-01",
+    "sha256": "cf4b97bea208d5e07050424399f6b0fa3f992e758515c0bfa741d5145cab792f"
   },
   "https://trtledger.com/compare/defy-medical-vs-male-excel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "12df2576139ec04452170a8cf4cff634a842a3af403a0b9ea626668f2c20ebcf"
+    "lastmod": "2026-12-01",
+    "sha256": "a667f87b216ad7d9e1713744c29ed9226cb290cd8bb6633271c89bad124b9b99"
   },
   "https://trtledger.com/compare/defy-medical-vs-trt-kingdom/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ac12d2e6f5f3eaf6e9652af8e175e7453f98566d22850a893ab4a654d509d5f2"
+    "lastmod": "2026-12-01",
+    "sha256": "77dc0f4a2b2c9116b8a5e833ec0c5db6275a0b8ce85ea48e5809d25e2ae53775"
   },
   "https://trtledger.com/compare/defy-medical-vs-viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6561459f556f0f3384e146123aa9ccba782972bec494351a99de08c0023a7a1c"
+    "lastmod": "2026-12-01",
+    "sha256": "139b9b16b4531ef71336d91f0c4d8bdeee763eae7534ea92a10b64e08e6f3e40"
   },
-  "https://trtledger.com/compare/feel30-vs-marek-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "69dc74308b157194338661c59a22ffcfcdfde287e73369842e8704a7bd1773f6"
+  "https://trtledger.com/compare/feel30-vs-henry-meds/": {
+    "lastmod": "2026-12-01",
+    "sha256": "3ec23faf520bbc6c49f6c3b578cd8d440e718832903ced39589b669fda0cfda4"
+  },
+  "https://trtledger.com/compare/feel30-vs-joi-blokes/": {
+    "lastmod": "2026-12-01",
+    "sha256": "ad3d7ce89a42c959304f3a87331f2431f4113f73c5d74667db70780a6b5772f4"
+  },
+  "https://trtledger.com/compare/feel30-vs-peter-md/": {
+    "lastmod": "2026-12-01",
+    "sha256": "28bd9ae6a3260f2d9d2296150c5e25333655dcf05d9fe0dc8e63e4dcaaf61781"
   },
   "https://trtledger.com/compare/feel30-vs-prescribedrx/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a871a13f01960a788fb56d91a855c9f8acb692c83d44959edec59a1df5654b94"
+    "lastmod": "2026-12-01",
+    "sha256": "ba357d7853ed9b066477136bb635d0956beace5c91fae5fba499c839686c7c0e"
   },
   "https://trtledger.com/compare/feel30-vs-trt-nation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "30c544d1eb1394432991075ac09fa4fb6327b3b3fa076f02ecd4ed9e3f8af4b6"
+    "lastmod": "2026-12-01",
+    "sha256": "9cd480bb4dbc06e7f38fbd9719ff981c1e775bc5421c4f471fe1f53299a8fba2"
   },
   "https://trtledger.com/compare/fountain-trt-vs-fridays/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0f74cd7e1cc3974fbce50adf547551d2212f35bd325ef29655c07fe16396f183"
+    "lastmod": "2026-12-01",
+    "sha256": "dde7d0796bac7ed01677d59c0bd9bfb8c9350dcb5e9a267b50c7a90270c3f17e"
   },
   "https://trtledger.com/compare/fountain-trt-vs-gameday-telehealth/": {
-    "lastmod": "2026-11-30",
-    "sha256": "34d5c6299d0d30d25aa1e2f24dce60e516d556d444ba2931f6e34c4cff50f60b"
+    "lastmod": "2026-12-01",
+    "sha256": "60e816fd4e23d188fc79a821409b89276fc5d8b83b80d2e2e403dfae386efec1"
   },
   "https://trtledger.com/compare/fountain-trt-vs-hone-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "18cd3126ba0e20897570daade6148534610dd7632809a1a8632461afcf2767d8"
+    "lastmod": "2026-12-01",
+    "sha256": "9238ff45d420377d86dde36fbb85371d450922142b40ecf27bbe2f4419f757d1"
   },
   "https://trtledger.com/compare/fountain-trt-vs-rex-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3328c864cc364e86f6fee23052c90a0527e85c5c1469b8ace7a41d13d48b67b4"
+    "lastmod": "2026-12-01",
+    "sha256": "6c9c8e2248929dc951fb26532605c1fe5d0c256daa88192e26471d19698f3302"
   },
   "https://trtledger.com/compare/fridays-vs-gameday-telehealth/": {
-    "lastmod": "2026-11-30",
-    "sha256": "077162fe91289b92ca54f6313a30b17aba7a257f795e52bc52ecb8081cc14479"
+    "lastmod": "2026-12-01",
+    "sha256": "aeda6eddb52378a377bce970d3ed87d95a53f941a366de29611ff3a743a84f26"
   },
   "https://trtledger.com/compare/fridays-vs-hone-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "158b6c94ed9408ae9551d3157abb927666ac1043df3ca521ea9d89db9f5a44f3"
+    "lastmod": "2026-12-01",
+    "sha256": "c99a11b492a4f7582289fdb277f60948ee69ed8978cd13698db2e37a0cb7dc40"
   },
   "https://trtledger.com/compare/fridays-vs-rex-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fe184a1459a15d6c5d9e9e60d26bacc622caad74bbfedde2560d4187b33c4414"
-  },
-  "https://trtledger.com/compare/fridays-vs-viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2a73db2bc13543b05a057a5aafb390f70bf2965314f4b7e8fbe0026f337bfc96"
+    "lastmod": "2026-12-01",
+    "sha256": "3a88762849316276c4b3fbd574741fcb1506752712abdd488f4fc89b5f28eef3"
   },
   "https://trtledger.com/compare/gameday-telehealth-vs-hone-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "baf98c7571dac00bc6894d24426b6d7c9df27312b389896065015ff0d2fa21f9"
+    "lastmod": "2026-12-01",
+    "sha256": "d1616e3fd27cd7e0921ba90309f5415c26e100e8c1b03765d412a891489806cd"
   },
   "https://trtledger.com/compare/gameday-telehealth-vs-rex-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "648946d6619b0dd63d49c6cb6a8300d9a18aeb62d9d146ee7d0da5f67b57c868"
+    "lastmod": "2026-12-01",
+    "sha256": "17f8f292971965d3ae14b9ed7eba470089207b35742ba10bb60c150609ab7c32"
   },
   "https://trtledger.com/compare/henry-meds-vs-marek-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "db2491878153ecdbd09ad0b18ad40e28176ac90f69c25262831f065efb389223"
+    "lastmod": "2026-12-01",
+    "sha256": "bc83747c2b69f6a04a2e9aaa635dbf9cfc3c7a9a453ed0efeed3a9f51b53ebd7"
   },
   "https://trtledger.com/compare/henry-meds-vs-nuform-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d5972cd359c5fe954b46c07bb190f5eed64b49c7c677b2efc96cf66d8f09cb86"
+    "lastmod": "2026-12-01",
+    "sha256": "9a698b09ee89df127021d4f53a66f1fc1ff6f645c558c64db705430943850af8"
   },
   "https://trtledger.com/compare/henry-meds-vs-peter-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f628ffc6f9ddd4e1854ec9709000ca23cd5a47ad8c7532e9c54d7d44ec4228a0"
+    "lastmod": "2026-12-01",
+    "sha256": "caeba8861d11bc89ec9531531de5d31cb137d75e37e52289bcd625a7c7e93436"
   },
   "https://trtledger.com/compare/henry-meds-vs-somira-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "19fe135e79c5988db144274655b6f3848755737928d6258030855cebf6d5557c"
+    "lastmod": "2026-12-01",
+    "sha256": "84d05f78ab90f30e9bb4277ce41d4ed632923ed78ca4b74741d386076dbb651c"
   },
   "https://trtledger.com/compare/henry-meds-vs-talon-wellness/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8477028dafbf1f5eabeec2a7998024095be843fd9cc8f4d2638a650c5c1e1d61"
+    "lastmod": "2026-12-01",
+    "sha256": "d30ba0eca7001f8d27f067123a82daf28ac168ba0871c98d67932d99fa2f6778"
   },
   "https://trtledger.com/compare/hone-health-vs-male-excel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "83f1180bdb0bca86fd448311ccd74c4fd0c2d089be72b6ded038cb4bcb22caa3"
+    "lastmod": "2026-12-01",
+    "sha256": "219db3ee3a50a95886fb07af5646bf18e41a94790aa2304401cd2af41e7e7f7f"
   },
   "https://trtledger.com/compare/hone-health-vs-rex-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "87181c3b9604b24516f295c76e13a6ffdcec25e91d2516a20bcfda3511a4edee"
+    "lastmod": "2026-12-01",
+    "sha256": "097ba87c35571103918e20aed01d84d37cab8f7fed2b4db6c2e98142da96cef4"
   },
-  "https://trtledger.com/compare/hone-health-vs-viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1d1279339dfd0d149b30aef83189a46316dc19397335d2cdd2fac6bb32bbe0d4"
+  "https://trtledger.com/compare/joi-blokes-vs-prescribedrx/": {
+    "lastmod": "2026-12-01",
+    "sha256": "b2e65a5efc8b492666b62728a1350d131a86e6ef95ae1a8077d236c110f74813"
   },
-  "https://trtledger.com/compare/male-excel-vs-prescribedrx/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8ceb4a8eb6ccb3a38054df0939ebb196df647c7b3361c1e5e44d334483b015ad"
+  "https://trtledger.com/compare/joi-blokes-vs-trt-nation/": {
+    "lastmod": "2026-12-01",
+    "sha256": "2dff7709d5c471c15cdcacaf06c287c30cb52b7abbf16ed45ccdb60606f27dd9"
   },
   "https://trtledger.com/compare/male-excel-vs-trt-kingdom/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2180483af3305623aac26ca8f66faaa13af344897801b11ffa185a8f58eca3d4"
+    "lastmod": "2026-12-01",
+    "sha256": "ba4bb880304b6a75e08504f079db1d0220c3374725eccf85fb596872688219a0"
   },
   "https://trtledger.com/compare/male-excel-vs-viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7ae623747fea3f3f8644f6025b4ec9634b4ccb542cd660ceba5198646fbf0e62"
+    "lastmod": "2026-12-01",
+    "sha256": "e7cf8c2a062fcf2f8e368c408a90d0c0758ec340a5b6425c3eb19c5d815dd940"
   },
   "https://trtledger.com/compare/marek-health-vs-nuform-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "776780903200463b6f95a9cad4efe30e7bf7086c8161250d41274114a40e9d09"
+    "lastmod": "2026-12-01",
+    "sha256": "17faa8ddd50b29267ac7fc6c6dea0804109b714a6f10652b82b92a2a9e8b7ae2"
   },
   "https://trtledger.com/compare/marek-health-vs-peter-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d17f18a91a3d878902543907a1469325e807f50fd80f75dbbc0e8c23fae366af"
+    "lastmod": "2026-12-01",
+    "sha256": "145420b8e5e6433bef3c53e517755bdb2ee4546ef48b58e2643379ba160d5332"
   },
   "https://trtledger.com/compare/marek-health-vs-somira-health/": {
-    "lastmod": "2026-11-17",
-    "sha256": "1a7dd75a0db8074d94330771c52843acaf7ff798f63a571c8ce2aeeb1cea299b"
+    "lastmod": "2026-12-01",
+    "sha256": "1b7445d9013fa82a0c45c7b215fca5051291d9f9ac08631baa80b0ad7cc46b1e"
   },
-  "https://trtledger.com/compare/marek-health-vs-trt-nation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8adf54a97d9bea191f99d67b92ac237f7674e1e3f8636e04e6fa54e1525e3777"
+  "https://trtledger.com/compare/marek-health-vs-talon-wellness/": {
+    "lastmod": "2026-12-01",
+    "sha256": "143e882e1a83f4b8b89f11da6e1ce582fd9c732247d1fd3f36c5b4b57f72af15"
   },
   "https://trtledger.com/compare/nuform-health-vs-peter-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e30bbb9db8735c5a73a2c08a3e2024413d4be324e29681afa031a1a23ad908ff"
+    "lastmod": "2026-12-01",
+    "sha256": "f4dff57e109dad1dd01c070c445fc62e52a04a58916396fb6a8bb3b0721bf305"
   },
   "https://trtledger.com/compare/nuform-health-vs-somira-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "816807a57d7338b0423f1b8c69d2bafc0bced2d6dcfe5c45dc59859a6a447618"
+    "lastmod": "2026-12-01",
+    "sha256": "b491268e48e1f871cabd42b0eb011e30bbbb4a89bf55b4d044977bf47b9434da"
   },
   "https://trtledger.com/compare/nuform-health-vs-talon-wellness/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d3bf625169338e1ec9762754f6558db34a64f0b3e5e539454a96656fb40f90b7"
+    "lastmod": "2026-12-01",
+    "sha256": "2fe56babb588cdf2b413828e77219969541ab9333d7da51875f3b442fc209fc0"
   },
   "https://trtledger.com/compare/peter-md-vs-somira-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5106b84f1addf1e7e443188ef97e3f40d681fd361b8628a9486f70e966a8fc95"
-  },
-  "https://trtledger.com/compare/peter-md-vs-talon-wellness/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c59c28d9aa4b0b7305bdf8effc00c2635045441a020a49b6841b753f1975a5cf"
-  },
-  "https://trtledger.com/compare/prescribedrx-vs-trt-kingdom/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1bba033fb052d489ddd75342f4090a6c5ed708842a9de10be82c907fd706149c"
+    "lastmod": "2026-12-01",
+    "sha256": "992bf09481126d56980ad38b150fe5d8f1eeaae10c98b021538f8afd17120955"
   },
   "https://trtledger.com/compare/prescribedrx-vs-trt-nation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e0ec2256d00754879d180049472b0c486a1be20120fa54a2c94c04090dcf29a1"
+    "lastmod": "2026-12-01",
+    "sha256": "8bad4b85b5a4de62ce5d41ec75a38bddf32c33143ac816262314dcac643652ee"
+  },
+  "https://trtledger.com/compare/prescribedrx-vs-viking-alternative-medicine/": {
+    "lastmod": "2026-12-01",
+    "sha256": "31997fdcd1a27459544137d7dbd7985133ba690c59f9af6cdbbbcc74f53e0c14"
   },
   "https://trtledger.com/compare/somira-health-vs-talon-wellness/": {
-    "lastmod": "2026-11-13",
-    "sha256": "e2c40f6f4e8335221dff51e52963b724fa00246ddba8b47774beb193f4452c00"
+    "lastmod": "2026-12-01",
+    "sha256": "b540fa2727b6256a91c2c79ac651ccec175c4d34f3c23ee3d868fe7dcd53d93e"
+  },
+  "https://trtledger.com/compare/trt-kingdom-vs-viking-alternative-medicine/": {
+    "lastmod": "2026-12-01",
+    "sha256": "11affa1f2022a0925b0f0990d3e66c7f9ab99c50f449c045e42c02a3512e0f9b"
   },
   "https://trtledger.com/for-clinics/": {
-    "lastmod": "2026-11-30",
-    "sha256": "420851ef48b43ca6761cdb63ea5a92a94a146e3d1e77b6a97240871f54babe7f"
+    "lastmod": "2026-12-01",
+    "sha256": "5d8b0c254fc758141654dbe49a0c7bc773c4f074768eb1bc2dc0757fbba54f35"
   },
   "https://trtledger.com/lab-tests/": {
-    "lastmod": "2026-11-30",
-    "sha256": "90174c1773651fb24d9805c39a0f48d81591069c63d235c00dada4d67ba010f2"
+    "lastmod": "2026-12-01",
+    "sha256": "b1617dcee628f0441a173bda0be71860ae47e9fb534ab1c42a794257c5d90045"
   },
   "https://trtledger.com/online/": {
-    "lastmod": "2026-11-30",
-    "sha256": "67e56da4a5d1ab1463cbadc6bb5602639a9584a8af61f2ad975c0352854f8bd8"
+    "lastmod": "2026-12-01",
+    "sha256": "e0cf8e0454b8e541e480f2702b7c61a04447d09e79599ccb0e86fdd7e5b269ad"
   },
   "https://trtledger.com/online/alpha-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0be1d2ea542537363a8a13a5d360099a270e3e8bc25996631ae723ff98dc0004"
+    "lastmod": "2026-12-01",
+    "sha256": "2934f1f9bef08d3b0353d6e5b828ee8e8fa89b5e109ef51931ce305e8cb2e23b"
   },
   "https://trtledger.com/online/andronyx/": {
-    "lastmod": "2026-11-13",
-    "sha256": "bbdc12af52f230c869b2886f96e3032e61177c4d6fe0caceeaccf61c87dd04c0"
+    "lastmod": "2026-12-01",
+    "sha256": "9df396f8369677b52703fec1f8555ef114fac0d0bc57575f5ff3a395b80be156"
   },
   "https://trtledger.com/online/bodylogicmd/": {
-    "lastmod": "2026-11-30",
-    "sha256": "90800d8b58741e7259f9ab7d83e80ed31a94c8993524b4e257267f78e8fe1da7"
+    "lastmod": "2026-12-01",
+    "sha256": "a36c26c57538caf0edd3b71d395596831c4459fa5daee2280c6baa6454f1b8ea"
   },
   "https://trtledger.com/online/defy-medical/": {
-    "lastmod": "2026-11-30",
-    "sha256": "da851764828d80a317bfa569964d5252860ee8d9bf1773183ba23575342b3bd6"
+    "lastmod": "2026-12-01",
+    "sha256": "db4452684ef03177e3e815620fe556e110aa7b6d3ec4d9e831c0871ac309684c"
   },
   "https://trtledger.com/online/feel30/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5340940f642d88c66ad5a17e2fcb4cce4d6de235247be9f7fab0ae12d0b01425"
+    "lastmod": "2026-12-01",
+    "sha256": "c94e5ac9a002017a8a6b61d507ff05201b2db568abfe74604a2e6b04d7811ac4"
   },
   "https://trtledger.com/online/fountain-trt/": {
-    "lastmod": "2026-11-30",
-    "sha256": "98b2b1c337d660fb243fa8fe67246fdc9101c4debc793f78c790b8ddc25a8bac"
+    "lastmod": "2026-12-01",
+    "sha256": "ab5b8e2d1545cdb04b5d92669a0aa41c137b5e8d873cd4435b1b8ab6d6f8600c"
   },
   "https://trtledger.com/online/fridays/": {
-    "lastmod": "2026-11-30",
-    "sha256": "50ad72b23251f19b7a64045de0abe7e6b13d05fa7339ee49a823abde41ab6ffc"
+    "lastmod": "2026-12-01",
+    "sha256": "ed541173894a5dabc996fe693d09bfaa0827b2712db4a971d006837f85ee9005"
   },
   "https://trtledger.com/online/gameday-telehealth/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cd9f04a2bf35c364efd1d0e8f64664ee66ca808c4a67d7b3c20bb7f04b816b8b"
+    "lastmod": "2026-12-01",
+    "sha256": "8a0870f95c6e7dc906f4e7bc00cf4e29b7ee5cdf4d6d9d2260632174a4fdfb01"
   },
   "https://trtledger.com/online/henry-meds/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d22a545223584bc90f01fb8d3239aeae5ed546725575570f5b10f1628db15738"
+    "lastmod": "2026-12-01",
+    "sha256": "6fae46c00b57037c4c3fa782747d93445c31048fcf971b5f8871e8a5f22ceb89"
   },
   "https://trtledger.com/online/hone-health/": {
-    "lastmod": "2026-11-14",
-    "sha256": "100a026de1b746920081c97c963b07cf652c6aa90d2e3d12b5f345d0382e4e2a"
+    "lastmod": "2026-11-27",
+    "sha256": "9fd48a0acbd24139684f6432d223db0005a2fd77f81e30a09eda2e8de836a9ec"
+  },
+  "https://trtledger.com/online/joi-blokes/": {
+    "lastmod": "2026-12-01",
+    "sha256": "2855523865da3913e7f673fa74f71ff917a58fad711b9ff75e89f5baaa3b18b9"
   },
   "https://trtledger.com/online/male-excel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ef833eafbc478aa001b31d05b6dc0ca3c6b2bc7a4a6f7942262337cdc369af55"
+    "lastmod": "2026-12-01",
+    "sha256": "fee1928b71e729c02b00ff4588be4a102ed746a330946a6bedffb964d39a4e9b"
   },
   "https://trtledger.com/online/marek-health/": {
-    "lastmod": "2026-11-17",
-    "sha256": "d4ee741df015f68d103de77e542ed004932840724b317f72f09ebe39950bab3d"
+    "lastmod": "2026-12-01",
+    "sha256": "306aa66c0b3733acc91c911f4c89d6b0557fa544cfba0f6831bf718e69002856"
   },
   "https://trtledger.com/online/nuform-health/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ae2f0e334e65783a171ff406c541cc5050e7f595907574c0df8ecd3ba91a653b"
+    "lastmod": "2026-12-01",
+    "sha256": "caff902474eb532110cac9c594d4ee8239c416d35755ccdab773b93e66673c81"
   },
   "https://trtledger.com/online/peter-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f890341dcac18e6e7d17e42cdee031776c6fad63ef3c1ed47f8e4cf4f611f568"
+    "lastmod": "2026-12-01",
+    "sha256": "5239cee679b5512881e5de7cf7d7f6c53c28ceb59f5dff6ee2d8aa3ce793634e"
   },
   "https://trtledger.com/online/prescribedrx/": {
-    "lastmod": "2026-11-13",
-    "sha256": "1ba34354130c817a8847b8f743304d4a9c55be7e1f83dc40d2ff72cc877a3287"
+    "lastmod": "2026-12-01",
+    "sha256": "27f34103f39ad45bd2f2ee3ce1d74d6216a4c9ed0e0b2adf801598e6df94bfc7"
   },
   "https://trtledger.com/online/rex-md/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e26fd8061333f45073e47106deef9b9d86da3e475d0d392aa6fc4e8e464d349d"
+    "lastmod": "2026-12-01",
+    "sha256": "4c072213f7695ec89031d7a3e46e5ba3c3c32516eaeda6b586bb51b7d7628b62"
   },
   "https://trtledger.com/online/somira-health/": {
-    "lastmod": "2026-11-13",
-    "sha256": "6e410f8d8677861e201583fc25913220e454cd0e7ed1f4c16ec79ea2bdcac835"
+    "lastmod": "2026-12-01",
+    "sha256": "8ceba97934fc04d4bb46fd8da204a4f6d0730409b99acf4123a27f323ad59dfd"
   },
   "https://trtledger.com/online/talon-wellness/": {
-    "lastmod": "2026-11-13",
-    "sha256": "c0121cef8ca029b1936b7b61e66a94e87418c4095adcc1d116ad5cf906429dc9"
+    "lastmod": "2026-11-27",
+    "sha256": "5be6aaff474ee869ff7f1ea69a60ac8ddd375e57028316812690a7c9bab6d534"
   },
   "https://trtledger.com/online/trt-kingdom/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ac039aaf901c22f1f9c4922edcb21030924b1d253e287a1be94811c05dc4aeaa"
+    "lastmod": "2026-12-01",
+    "sha256": "70bb5bb2fa4d79da3e7d3fe14686f2fbdf1ed056f6e30da2d7cfbe4e7fb1d03b"
   },
   "https://trtledger.com/online/trt-nation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "be5e880834deb57fc2a0cf2cc8c8b96f8a795ae2ca9ba72bd7dbcb777a958b99"
+    "lastmod": "2026-12-01",
+    "sha256": "2e4d93edafdbfaadf03bfd6c8d08ccdecd1c42dc3d28619f214722d9e1266b9c"
   },
   "https://trtledger.com/online/viking-alternative-medicine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b618ce538790f948af46bac906e24633295153be59f5d2aea228f7ca970bc2ff"
+    "lastmod": "2026-12-01",
+    "sha256": "29abcf1b4eb4e1057effab0b417f114ced8c02737f8ab2aefb5e1d2603398d30"
   },
   "https://trtledger.com/trt/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "c171cc25e02e3076a5f02fa35e71e69f53354316b903af715336a45b5d9d326f"
   },
   "https://trtledger.com/trt/alabama/": {
-    "lastmod": "2026-11-30",
-    "sha256": "490bb49a481983950c2d3cabaf4e01588b011ab38c1cec90a675019e57e4dab5"
+    "lastmod": "2026-12-01",
+    "sha256": "121baeb7a1b888796bd049b8c66013ae2c8654c3b6f63d13f6e80a538d19b598"
   },
   "https://trtledger.com/trt/alabama/birmingham/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "d095f4957ff5c3170ef125c0dc62dbbbf5556202b39e57d9f70cf9b7f9de9dd5"
   },
   "https://trtledger.com/trt/alabama/daphne/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8bb62b72ba0cbd6f6e8ce4aa70ca8ffc76180605714208cbb2ef84087fc6cafc"
   },
   "https://trtledger.com/trt/alabama/huntsville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "41d44c29e3c98e9ddb2554009e967961e8f3f7db920f9d8561a8b5a6826e0b62"
   },
   "https://trtledger.com/trt/alabama/madison/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "f92cfd737729553e5ee2117391c2fa3d292cb8a516251254adce69f6854a8d49"
   },
   "https://trtledger.com/trt/alabama/mobile/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "1689e8b9122f196a1e3a9948125a72c56a720ab0653bfc7811eab42472b888c3"
   },
   "https://trtledger.com/trt/alabama/montgomery/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b7934f7a31d0848006fa0a19efa5272841f918123746c5270711c3090e27d933"
   },
   "https://trtledger.com/trt/alabama/tuscaloosa/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "a198fabd9eced80308eb115878b10585c6b6d5b57297ec8ae76bc52bf658fd22"
   },
   "https://trtledger.com/trt/alaska/": {
-    "lastmod": "2026-11-30",
-    "sha256": "90385ce46540f2be23661ba4d24aff4a58c191bc94dd9e46432bd6a0a01ad6ff"
+    "lastmod": "2026-12-01",
+    "sha256": "707b35f8a18283a488f66828c91444b56191c4a33efbf3b245aab0a4cf4382c5"
   },
   "https://trtledger.com/trt/alaska/anchorage/": {
-    "lastmod": "2026-11-30",
-    "sha256": "46c11d11541d234ade97b71d213f7392fe799477009ad6c16fef6121ebe1d1e2"
+    "lastmod": "2026-12-01",
+    "sha256": "9ce31cb4ffc20707b2f51a16e5137be0db8e0bd769a40f37c86b7d83840e938a"
   },
   "https://trtledger.com/trt/arizona/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9b5405659a4346e641f807ac604766b0cae25fa4854ec24bd8a0adc49a7226fd"
+    "lastmod": "2026-12-01",
+    "sha256": "c22c9e90fb270db974fe0eb6f156afce66801369c399a16c144edf6b5a852fe1"
   },
   "https://trtledger.com/trt/arizona/chandler/": {
-    "lastmod": "2026-11-30",
-    "sha256": "81c849c68b8da02582802103b6069babe3386d6a99faa44cc31d2fd1c960f9a9"
+    "lastmod": "2026-12-01",
+    "sha256": "9eec49c648f307d74fb5a2263be23f3190ec8d69ad864834f278af5d9160dd80"
   },
   "https://trtledger.com/trt/arizona/gilbert/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3510a901d9e4bb801251176359f503fa5a13afbe86120e0decd2de6d11b7c465"
+    "lastmod": "2026-12-01",
+    "sha256": "ddc1ac7e6a57c20879fdcb3d01d0e92029d50709bcc3133bed4de05c435a9e8e"
   },
   "https://trtledger.com/trt/arizona/glendale/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d1d5c649f2d1a14d7a19e07c897af222d7b239cdea5ee6d1a00c2e51c5e38bb7"
+    "lastmod": "2026-12-01",
+    "sha256": "a851384bbf049678e40774990d32ff13bf717c8b0e7285c67d63803283f1fc39"
   },
   "https://trtledger.com/trt/arizona/goodyear/": {
-    "lastmod": "2026-11-30",
-    "sha256": "835e4baaebb1a91074898db3421d4d78925ea7004d987ac6687cfca41c25dbef"
+    "lastmod": "2026-12-01",
+    "sha256": "05f0ab09cdd40a07200d3f96604c535176dfb3b9a676cdb93f8ea33f4a42e54f"
   },
   "https://trtledger.com/trt/arizona/mesa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b3d94600999a5b4847e22d014abaf67314a178a8b919c1ed8d89cf4afacabe64"
+    "lastmod": "2026-12-01",
+    "sha256": "75cb66294578d5a17e0a76a3ebc8c7cdbe51f5bcea86664f02f16490a912d317"
   },
   "https://trtledger.com/trt/arizona/peoria/": {
-    "lastmod": "2026-11-30",
-    "sha256": "307c3a52b8c6aef6ce01cec1242ba5ba45ceafac66778bb3cae5ca0932aed075"
+    "lastmod": "2026-12-01",
+    "sha256": "f35f244c316cc310c4a6fbd7a5eae3745d4da35bd7937ca87a6f8e145cf45e13"
   },
   "https://trtledger.com/trt/arizona/phoenix/": {
-    "lastmod": "2026-11-30",
-    "sha256": "164a0e02a294c91a1c01434c55d04ddfc02f3515ac383fc3034d564d336592bb"
+    "lastmod": "2026-12-01",
+    "sha256": "722a4c8a05067e738be09314a393c5ef92347b98c1fbe7d56439e61221f49025"
   },
   "https://trtledger.com/trt/arizona/prescott/": {
-    "lastmod": "2026-11-30",
-    "sha256": "19c37860ec6a6756ee31648f1a3c3b8b8b2db86afe2f1c6a698fce5ba018c172"
+    "lastmod": "2026-12-01",
+    "sha256": "66235532d8fb09e610e3407a269b76969c401f6d25e2aa060acef566e9050986"
   },
   "https://trtledger.com/trt/arizona/scottsdale/": {
-    "lastmod": "2026-11-30",
-    "sha256": "96a3ea993aa4f7e952bd610f4cb180f494c56615d1a46341cc679ebc45424d10"
+    "lastmod": "2026-12-01",
+    "sha256": "f269df79a2a61d221471e44b6393aa926e0cf2348f582f791d0309956a39781b"
   },
   "https://trtledger.com/trt/arizona/surprise/": {
-    "lastmod": "2026-11-30",
-    "sha256": "eb078d20af5a02da11956291ed21b4b99fd8b27f9beed20a103155b5becfc138"
+    "lastmod": "2026-12-01",
+    "sha256": "34bbe664d40b9d56dbe36b316bc599fcfa6c5345a4cfc8bb3454ba32673dff5a"
   },
   "https://trtledger.com/trt/arizona/tucson/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8c8c5b2ce9a7469e22b57fb44c969fd94cf0ca09a4226647f9dcb5cc4a9ced08"
+    "lastmod": "2026-12-01",
+    "sha256": "e36dc1e68b19267ae098e10567491838c0a33897e412e0cb0888c1dad861be87"
   },
   "https://trtledger.com/trt/arizona/yuma/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b40b9585ef176137231e940f84e2f8b9e44f7defcd27dafb31900df82e7196f2"
+    "lastmod": "2026-12-01",
+    "sha256": "edeeb03f3067b41344ecef62caad760b222dbd18f1fc305642680f2695e3d62b"
   },
   "https://trtledger.com/trt/arkansas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "36b3a9dd2bd7829c2b4a2a645f8a22274332f770b4db55074178e7fcb47e72fc"
+    "lastmod": "2026-12-01",
+    "sha256": "6514b32901a347027b7e91e48453c72f9d649dc2d7a97c06bdc02dc479b7c139"
   },
   "https://trtledger.com/trt/arkansas/bentonville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dfcb097a540399ae82e59fe8e88876a915b3b094841288529243ac240f91bf37"
+    "lastmod": "2026-12-01",
+    "sha256": "ac0f5e2991266b4174bea5c68c37fdc500743b0f902a94671ac93c2c864469a5"
   },
   "https://trtledger.com/trt/arkansas/fort-smith/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c2c29cfb3ef9a6699dae9ca60e81126abbed462f5bb0b5d018de78c1bb377068"
+    "lastmod": "2026-12-01",
+    "sha256": "99a23eff98184530e4ea275d5502b8bef08c55a3e859fed3452b5bd852cf65d8"
   },
   "https://trtledger.com/trt/arkansas/hot-springs/": {
-    "lastmod": "2026-11-30",
-    "sha256": "768fe0c375c5638e2332832e8c30e6b7fe0c6e9f5a8514ab171cfbbb5156f950"
+    "lastmod": "2026-12-01",
+    "sha256": "1dd0db82d309883a7a94fb221b457222cdcc8fcdb7a463dca9f6e10156de876e"
   },
   "https://trtledger.com/trt/arkansas/little-rock/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0f10df90d0aa45b334f7b06c4cb993f900686a2bbc12013a41e34245b2b19ca6"
+    "lastmod": "2026-12-01",
+    "sha256": "e9f0477511c1d52f087f38da773915c6e533de1bf3995e8d5d7ae6d9fa12fe58"
   },
   "https://trtledger.com/trt/arkansas/rogers/": {
-    "lastmod": "2026-11-30",
-    "sha256": "636c6466975eb19c4e1f0b5698aae2d2a815ec604d03d7628d3fb7d89892eb06"
+    "lastmod": "2026-12-01",
+    "sha256": "a9dddc085893a119d90fba9b5e4393b388d32a1c685bafa131082313a831b88b"
   },
   "https://trtledger.com/trt/california/": {
-    "lastmod": "2026-11-30",
-    "sha256": "19a85865aefd9cfc7f4b2002436cb9e05de25ab93b3cecd68d0f0cd57ef713a0"
+    "lastmod": "2026-12-01",
+    "sha256": "b0d5c0071f4922a06078482da67b79d561ade17caf6772fb1de8cafe734f17d9"
   },
   "https://trtledger.com/trt/california/anaheim/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5b9339d6660d756d9bb6f0914a089faeadc2717b3b88c8abfd23dda91dd91b6f"
+    "lastmod": "2026-12-01",
+    "sha256": "0a4f76ba758128bf2e09d5e8d5d0ce2882042e57afbc3777c1ebd503f0f08ac0"
   },
   "https://trtledger.com/trt/california/arcadia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "410a42b2bb204b272ee3606499d5213474972f3c215287239c4b1613c3c27e6c"
+    "lastmod": "2026-12-01",
+    "sha256": "ee4d6dbc2422cd45939722eff2ab06194293cb33e2c03beeeb45a57118b5c0d6"
   },
   "https://trtledger.com/trt/california/bakersfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4b4f52204bcb3e23152d745ad480b36a2b0bb363394631c220d4ef4281f73bff"
+    "lastmod": "2026-12-01",
+    "sha256": "b5e0162edbf14daa7e6bec8b7623b7337a5aa1de8a46c86530c5ae5d254d3d2c"
   },
   "https://trtledger.com/trt/california/beverly-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ef8fab0da314d7e2214e2544fd81030b546000c8318b89b148f57f7184e68e46"
+    "lastmod": "2026-12-01",
+    "sha256": "419a3f781db8b7c1b74e02d9e4e79c9b14c50fa932e3b549168a8e4dba15c631"
   },
   "https://trtledger.com/trt/california/burbank/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ba57741be4d02d70d65732e634737a967d0a551922030054718fb5b24503935d"
+    "lastmod": "2026-12-01",
+    "sha256": "4a917517653e563f9fcac15d7238c2d3148bc547b38f81f8f464668884b284d0"
   },
   "https://trtledger.com/trt/california/camarillo/": {
-    "lastmod": "2026-11-30",
-    "sha256": "219ad248867e135aeda50ad2c2d102b0f3771c991118cd1dd61ab1a4f5da8418"
+    "lastmod": "2026-12-01",
+    "sha256": "c6bc3653cb750d8a32199ace0c768fea22b9ed425c3b6c6fae292147b756b709"
   },
   "https://trtledger.com/trt/california/carlsbad/": {
-    "lastmod": "2026-11-30",
-    "sha256": "250754f928d85b08090aa8917edfda6144532830d91758f0a5478bbf16e3e3a1"
+    "lastmod": "2026-12-01",
+    "sha256": "0eb009548c9d351a297038c42b3ea9ccc3ad6a4286d7272675b7c3b906044416"
   },
   "https://trtledger.com/trt/california/chico/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a5992f64cfc1464c2b9913262e3a794ea4f8862d15a8b7d1f4d213ac08ff454d"
+    "lastmod": "2026-12-01",
+    "sha256": "ae71d10f901fcc1a97016dc136fd1cdc78e12ec70c363f2a1c4fae789d8f810b"
   },
   "https://trtledger.com/trt/california/corona/": {
-    "lastmod": "2026-11-30",
-    "sha256": "67737e5befc6f7d0bb6212bebbb079a34a42c4f47e55e8224643f85086f8db2a"
+    "lastmod": "2026-12-01",
+    "sha256": "e634b0fb367b9cb42dc40ab3b427748da33e8c22405d8bd8b66925e193918870"
   },
   "https://trtledger.com/trt/california/costa-mesa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4d107bb72605603ff85515ca39a69b297a5232d62e2d31564f047170a2ec45d4"
+    "lastmod": "2026-12-01",
+    "sha256": "eeb5631d0c81f0509ac7fb6c69303f54f43ecb8d4bb400cac1090ba131efb158"
   },
   "https://trtledger.com/trt/california/diamond-bar/": {
-    "lastmod": "2026-11-30",
-    "sha256": "873c521ee993b167a92c3075384377c28248219789e58938539bd8857db3d987"
+    "lastmod": "2026-12-01",
+    "sha256": "022973861a78e27ce0a1361d9063f7ca2ae71510107f8b59bc905d491eb47193"
   },
   "https://trtledger.com/trt/california/eastvale/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9cc3149f2b550ad69ed6a87e3a9e3650f3b4113af821d7d2922cae0abdd66122"
+    "lastmod": "2026-12-01",
+    "sha256": "333d252265a054a85ee92ab19f8b61c0d9bc93daba7445adb920c9be83830dde"
   },
   "https://trtledger.com/trt/california/encinitas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "52f744151197db44033b49d3afe67f4e92dda2053310826fd23fc245fd45e337"
+    "lastmod": "2026-12-01",
+    "sha256": "828251254d3db35e2ec0df022808566bb6eb03452344e8dcd40fbeb215fd8394"
   },
   "https://trtledger.com/trt/california/encino/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e5be5750cb99746dd729dcacd6315368437d3fb9fb7218a31049c0c8d83f5cfb"
+    "lastmod": "2026-12-01",
+    "sha256": "a4f2e0341cffd05915e025f89bf8e61514b4757dfac05707b8f41cce55e5e2ad"
   },
   "https://trtledger.com/trt/california/escondido/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8a91dafb7b70759e076da578523787ddadcbb074bca346f7bcd10b542a80a22e"
+    "lastmod": "2026-12-01",
+    "sha256": "dabb6ac7f7e8900ba1a9e533a5db9be589edde81edafa7dd98010ec2bde64894"
   },
   "https://trtledger.com/trt/california/fairfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3eb134f90749c385154b47a8eed1cc0620d03f6ee4e6eefa70a9a575d7e0a287"
+    "lastmod": "2026-12-01",
+    "sha256": "e9786f2825d38b531a89e7ce5edcb73e2f31073eebf22d635aa9588809dd6b04"
   },
   "https://trtledger.com/trt/california/fontana/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9a1ccf2cfde8e61fa13c742c4a458ca47e349064d20c4b4b3306b60cf0fc7ac2"
+    "lastmod": "2026-12-01",
+    "sha256": "1499c20c366ffd84370b01bf2fbb32901766133716830859714e693e2755d6cc"
   },
   "https://trtledger.com/trt/california/fresno/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c4c4223b083c7ed885675ab977f65a9e1fe936690e7234cc65b663700ae3c7ee"
+    "lastmod": "2026-12-01",
+    "sha256": "596599a594794b38b0fcb72203da4ad30ce61442aff6c1bb80523703a8f67088"
   },
   "https://trtledger.com/trt/california/fullerton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "19c8f17c959ac5fdcf3a4223b4bfb7af6a95614b6d553c21144f93ad74bd7355"
+    "lastmod": "2026-12-01",
+    "sha256": "2131b29144952ba66b674b74ce532c210c77ba4f6d485f82ffa2ffb4521e1753"
   },
   "https://trtledger.com/trt/california/glendale/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8c5e5b11554e26c81e3cf331606576a7f8a3142980f3b98092b9f8fd9da7db8a"
+    "lastmod": "2026-12-01",
+    "sha256": "d7741f4fd9fd50c56fb7b8351732c1d1751f6c5cbfdc735ca2ba2c6588ea4b39"
   },
   "https://trtledger.com/trt/california/goleta/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7df1a66c1a16766249b593532107307b2cbeb41d479e6ef436f634ec7ebfe1a5"
+    "lastmod": "2026-12-01",
+    "sha256": "6f5736a5674d78b370d9febd04548d617bd38f16bc1f5a05d50491cb045d3938"
   },
   "https://trtledger.com/trt/california/granada-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3a03402606407457e17037581a692f73c912c403b16c16ad03b1b575d55d5414"
+    "lastmod": "2026-12-01",
+    "sha256": "08c776d3f926a08068cd4a2666bc791473ee4a0720980fbeed6fc8ec9008b27f"
   },
   "https://trtledger.com/trt/california/hanford/": {
-    "lastmod": "2026-11-30",
-    "sha256": "34795c82cd20f59e30fc7ad2f28a0e4345e3894cebc46b2a58ee8b117b59b4b8"
+    "lastmod": "2026-12-01",
+    "sha256": "ca53ed230b8ae300bf14d118893481bad24c38b5a160b94ae48ef9bc135d0fc3"
   },
   "https://trtledger.com/trt/california/huntington-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cae75de338f12ff12810ab9ed1994504b7695ad6fb0731dfb7298da82a41a91f"
+    "lastmod": "2026-12-01",
+    "sha256": "21195f6cc76ad8948551f1bfe42b2b6f14633388b1f8a7ce3782bc168768852f"
   },
   "https://trtledger.com/trt/california/inglewood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "24dedfbfb65cc538d59265106c94781954b21e341c219f420db17017d227bb45"
+    "lastmod": "2026-12-01",
+    "sha256": "caae7c1317a3583c747b85204f85b2d220853c66b88c7f8f7863e3c8d3eb76b2"
   },
   "https://trtledger.com/trt/california/irvine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ca9fbd0db38419a4726e1be97eea0322b20be43cab2e2b0fafdf14a5aefb72dc"
+    "lastmod": "2026-12-01",
+    "sha256": "e33424086d1f530da9c4370bb8bb54ed376c4ace954a29e0ffa2adf263b00ebe"
   },
   "https://trtledger.com/trt/california/la-jolla/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7f0271a6009f24352c1a7b9c6ae4eb785313985d4f321239b05d30626ad37b08"
+    "lastmod": "2026-12-01",
+    "sha256": "0cbcabdc67e0296a352255be82a376f17edb250fb0c7ccf78c12509875a1666b"
   },
   "https://trtledger.com/trt/california/laguna-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e1383c361added8df2c03453f6daa48155ab2c264b9a9d5db142b837c3a430e0"
+    "lastmod": "2026-12-01",
+    "sha256": "23cdb1b3e34cb55501d670d13b83b66ffbe5c2e562303c79dbd7d73f0b0d1216"
   },
   "https://trtledger.com/trt/california/lake-forest/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4c3a0aba290a7a3e4953492e69f28040d175629f59bfcce88858811091d70099"
+    "lastmod": "2026-12-01",
+    "sha256": "96f40f338d9d9e7137213de3fbf17b931df6a6b88d843e56293e579983dcc7e2"
   },
   "https://trtledger.com/trt/california/lancaster/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5270a023aef9af17946a215e5fd9f77bb38d58f86ca39c7f543cc8add2c87e8e"
+    "lastmod": "2026-12-01",
+    "sha256": "dbb8bfeb609fc7232ad57eac3813060fea53f2f32c342932a8c4215a80a7e4e5"
   },
   "https://trtledger.com/trt/california/long-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0a518f237667be980752cafd96cb379b349372559e5c375adff50e11b0d9a5d7"
+    "lastmod": "2026-12-01",
+    "sha256": "5fd7fde5a0213aa83feb91dc477b2fd01f1e86954ff420b51493cc0cfd1c7d88"
   },
   "https://trtledger.com/trt/california/los-angeles/": {
-    "lastmod": "2026-11-30",
-    "sha256": "21dbd75ebef2b67d0e6222fdf950686f842fdf4fe95d60da944c027f57babed6"
+    "lastmod": "2026-12-01",
+    "sha256": "efe2c1d30d742903d0b504aeb9f729f9c12dcc0f30c99da6aefdaafdedc4bb5e"
   },
   "https://trtledger.com/trt/california/manteca/": {
-    "lastmod": "2026-11-30",
-    "sha256": "863be63ca5ea3fe9026221cdb654373f67f601fbca2d638003f5458f42ded68d"
+    "lastmod": "2026-12-01",
+    "sha256": "7af5360505205b77f8796fbdbe3f1cdaf4509e240413bea3c020a5a2896f4aaa"
   },
   "https://trtledger.com/trt/california/moreno-valley/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2bca66d539de1795323dbe1e29c02ca4b67e5c0b4e9b54c4d7de5a2aaa301908"
+    "lastmod": "2026-12-01",
+    "sha256": "97fea2811d07fc7a93e02b2efd9036a7a5c16092961e7a450809ade3f697951c"
   },
   "https://trtledger.com/trt/california/mountain-view/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9ebddedd011a554d64e588814d76985617785e36a9343cda119f974b6da59026"
+    "lastmod": "2026-12-01",
+    "sha256": "97c1d313231377a30215ed7ae9517e6d1aed7845ce8dd166a58f897e3c674f3c"
   },
   "https://trtledger.com/trt/california/murrieta/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b71b84b3988b7cd972de8c46784cb76f07516cd9e9ba4cc32eebabb9b51792c2"
+    "lastmod": "2026-12-01",
+    "sha256": "cefbd855a67bfb5ce1c4f31357fa6bddeb8748ebb62465a2fcd57ca6b02ece1c"
   },
   "https://trtledger.com/trt/california/napa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "800f01a54835b1c9b651c1a456368080bb4ae93be52eb87938ba57aee19abc50"
+    "lastmod": "2026-12-01",
+    "sha256": "0dd98307eee8caef900da81e9eead5403d2f09beeaa782d2f06595bc70697a40"
   },
   "https://trtledger.com/trt/california/newport-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d4e3f7422fb0ffdda1f932f3403b1169d7ed278fa6377659511b5dc1a7b48511"
+    "lastmod": "2026-12-01",
+    "sha256": "0e3c401d594d9737ce6385991a0e9d5da802b34623630fc30e7021252de8fe4a"
   },
   "https://trtledger.com/trt/california/north-hollywood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a907275c57e05f05456594a6499cfbb5f06aaa6b4b91ac198efdfe345dbd211b"
+    "lastmod": "2026-12-01",
+    "sha256": "6deb229059e82a388c8f36f208ed0c8cd05d8abcd4ccba746b3e237aa74c7489"
   },
   "https://trtledger.com/trt/california/oakland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "91d22f928c0f04b49d26df31feefcc69b278305e639d6c537cee1313f7a9b620"
+    "lastmod": "2026-12-01",
+    "sha256": "8309b38f506143a5666d0b0f0e1eb08f5d51afaf4482f721a891afdfc3e564e9"
   },
   "https://trtledger.com/trt/california/orange/": {
-    "lastmod": "2026-11-30",
-    "sha256": "724983d90ef67a7c674898b58539d42df99a6dccecfdf5e5752befab8bc53f1f"
+    "lastmod": "2026-12-01",
+    "sha256": "e01ffdc7b45b1d5c19587a49622801313f001b4cbda80d3efd35599cf91e16d7"
   },
   "https://trtledger.com/trt/california/oxnard/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0260524fb4bdf4b820c8868117882527122aa8ef318ecc4ec443acdd460727bd"
+    "lastmod": "2026-12-01",
+    "sha256": "8dae8a1df9b4ec06a6bedb90068251d5946c12b43f823b76d033216887210685"
   },
   "https://trtledger.com/trt/california/palm-desert/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b90aa234c833a94acc1e97650beb700ef3dc79bbc90899b32d212f16c5b44722"
+    "lastmod": "2026-12-01",
+    "sha256": "60223c425f58100dbc99bf8164a2bf9596ae2e244ec5ac0da21ca4729aed3af0"
   },
   "https://trtledger.com/trt/california/palm-springs/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ecbe924baefd816c56f45bf9dbe5be0e1c1a004172f1b197841b41cc10680a26"
+    "lastmod": "2026-12-01",
+    "sha256": "b888dba5a5790d232a049f49d8263df4bf9f27f10ba8a1ded5dd2c6dccb9d4b6"
   },
   "https://trtledger.com/trt/california/palo-alto/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a956e78bf75e70731afa110ea2ea2cef45500d3517beaa9207dc17d545a56b78"
+    "lastmod": "2026-12-01",
+    "sha256": "91473a1b2831f00e84f3d1fcce4bada7c02e8ef9d8dda53ae7506f4f35c7d59c"
   },
   "https://trtledger.com/trt/california/pasadena/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f272c01cc3a021adf9cb1ff4851e6d556e9e6f6996ba8e38883aad492b8d81d2"
+    "lastmod": "2026-12-01",
+    "sha256": "cab069b2f5e359ca064b8945104342022daf35fa3f14623c000767865efbfe04"
   },
   "https://trtledger.com/trt/california/petaluma/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6cee8f7ccdbd27c8356993ee067f84780bb1139ef82322c9e241c5f6329103bd"
+    "lastmod": "2026-12-01",
+    "sha256": "ee4dc494d6a8c74cf578cf2090d22a472a87dc9dba61464351c5d9949403089d"
   },
   "https://trtledger.com/trt/california/pleasanton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f3217c243b0c650b939cb3d9e16471097785825b00cfc91e1ab38a7e144bd0e2"
+    "lastmod": "2026-12-01",
+    "sha256": "d55a3da1b07d63dd1e20084bc9b828509e60c48277c14397d2d4e87e8a8d027a"
   },
   "https://trtledger.com/trt/california/pomona/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8ef50c4427825a62c7ff33b7b38baff3cb0f39e7def8b93d0efa46f9e7a2debe"
+    "lastmod": "2026-12-01",
+    "sha256": "ece226b821a6584eb02a0b42eafd100031d9d8e04b19840d1f0d20f16cdf4fb3"
   },
   "https://trtledger.com/trt/california/poway/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8dacf87f93993d227181d4b7c5a11e8e164beaa6824937964290fd5a4d203030"
+    "lastmod": "2026-12-01",
+    "sha256": "2af2e4e2ac88ea9a0a63bac97ab56b2e0249dfb12a1c9f0d6a518dc54d584270"
   },
   "https://trtledger.com/trt/california/rancho-cucamonga/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f77b01621fc07a0691cf4fd3358bbe4e36bdf6d38daffd55127eda6172f2e8a9"
+    "lastmod": "2026-12-01",
+    "sha256": "ac7096366c3e94372c076529e04e962bfe606ec8bb0088494d29b658765c2801"
   },
   "https://trtledger.com/trt/california/redlands/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2f63776831b199a9e3a3b7c7330976f6ea405e8a04ed821ef13aad630fe3d5ce"
+    "lastmod": "2026-12-01",
+    "sha256": "9b9ef387bdb98416af2008ecb26950e458e098f64769589a219ea0af20497021"
   },
   "https://trtledger.com/trt/california/redwood-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d339f51b6ac0f95e0f2ba50323540c329cb9e49fcecb86312812691b663960bd"
+    "lastmod": "2026-12-01",
+    "sha256": "70be6530e885a0a5982d1cc520a7745540d03557e462dbc37c74e6a3e3601b82"
   },
   "https://trtledger.com/trt/california/riverside/": {
-    "lastmod": "2026-11-30",
-    "sha256": "815ada654f10af64bdf5c8b98ad5f1b6b45a5c0a985c22fac47a078ac513a06c"
+    "lastmod": "2026-12-01",
+    "sha256": "56ec561c67bba771bd768ae0a036f3a08c92721242515e0fea8578bde841ef74"
   },
   "https://trtledger.com/trt/california/rocklin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "07b1196c2edbe771a7d5b8dbc779ed2f609eadf594b0205c7af36c56a89a38d7"
+    "lastmod": "2026-12-01",
+    "sha256": "2ed2b3623888120afe40d475a8a50cf732fb5338ace6ae27e61c60745ebea2ca"
   },
   "https://trtledger.com/trt/california/roseville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ad7748cfe196a738575809e3ab9c9fc4908ec09e6c2a459a55bff8baaf867878"
+    "lastmod": "2026-12-01",
+    "sha256": "57ce631f7ec3624f540bd19a8791e8cd5e9e3c61b18beb4b9a398590fdb63cd3"
   },
   "https://trtledger.com/trt/california/sacramento/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6b74f1b9312e09c40e5becfc3265af84a6f6c73e4bf280a1c27f8bcd3d65db50"
+    "lastmod": "2026-12-01",
+    "sha256": "5cdf46c7f886e35802e910679b9c21c6e3c15f25adfedb0a7be7fd517603d4b1"
   },
   "https://trtledger.com/trt/california/san-diego/": {
-    "lastmod": "2026-11-30",
-    "sha256": "def83020b8394dceef0ec49f3c900daf30872e5ef5494ab171f1e98031c07223"
+    "lastmod": "2026-12-01",
+    "sha256": "49ef40a8b57323a5e2465552940e3f89dbc1daf1361a6c23a6a74a6948f4e7a2"
   },
   "https://trtledger.com/trt/california/san-dimas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "546d17803a9d5eb1f7431dd450e2bc37f6a92e0840737d63c8b73c625e650aaa"
+    "lastmod": "2026-12-01",
+    "sha256": "dbf95cde0f703e32b36c83695cc357e260d4f4c95d4182a1d9123cf2a4ae6a7e"
   },
   "https://trtledger.com/trt/california/san-francisco/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c15df758ca08bd39657f4db94f0b443b456aaa5585d63092526148a40090bb5f"
+    "lastmod": "2026-12-01",
+    "sha256": "db49a10fd1013272304a7c1a3ca608b1a88ddff26d0f2f1240a8f90612db873b"
   },
   "https://trtledger.com/trt/california/san-jose/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4defd309e538a7279d4ba53c11a68fb1fa4e153949e4ceae8f98be4f9d23ab2f"
+    "lastmod": "2026-12-01",
+    "sha256": "32dcb5434ef63edcd716c030f6b78a7aff4b98b2f27cfba29998dc0a419f9f97"
   },
   "https://trtledger.com/trt/california/san-ramon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1650ca27f8ba4697a186a2e62f244a741d88ad02cfda52ef268d6dc5a0316b7b"
+    "lastmod": "2026-12-01",
+    "sha256": "aeea9c35edf5e6cabe37b78a3c05f30ffe45c2548dab33ecd9ea1f8b42939c2f"
   },
   "https://trtledger.com/trt/california/santa-ana/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e4d51c3d274e734d68f9159a2fb797c97726183e9baa0911a9ecb3293951309b"
+    "lastmod": "2026-12-01",
+    "sha256": "d71fe0c5160f57931a3a9ec971e290f6c65758d67598136dec7d007c61034f54"
   },
   "https://trtledger.com/trt/california/santa-barbara/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b55d99d56a0be03828e148405f323609660e9e97a582e8647f4ddde467ec7775"
+    "lastmod": "2026-12-01",
+    "sha256": "b307a1cb1289f7332d9a9480d6974ab0c83a6ba211d8aecc505e1efdc0fe968e"
   },
   "https://trtledger.com/trt/california/santa-clarita/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f51c13af2fc964f5bf35a4590eaeba8bda11227943cbbfccad0cb4c0461579fa"
+    "lastmod": "2026-12-01",
+    "sha256": "2edd557341e1db7bc5aeaacd291ce83e8c98eda1eff2b7e8dd5d337ca7c9a81e"
   },
   "https://trtledger.com/trt/california/santa-monica/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8b884ab2bc0d98c54e9a29014d3e9ee12e856b670ffa722e25ec787236594f34"
+    "lastmod": "2026-12-01",
+    "sha256": "b54b6979783e29c686692e1b94fb7e7e2d5063cbbae5d4e4fff5bf8f5682db3a"
   },
   "https://trtledger.com/trt/california/santa-rosa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5460a178c6d67874e30b7d0a9ae856c8643a6abe972ec973a8bd06c7f57a76f7"
+    "lastmod": "2026-12-01",
+    "sha256": "85182062ee3187339c9b0d052b18e551a7dd7c8bda8d2ce8605b640a5297220e"
   },
   "https://trtledger.com/trt/california/seal-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "402e543087085dc4eea42eed2bb0ead306a6ee63a69897c9789a2154f3285691"
+    "lastmod": "2026-12-01",
+    "sha256": "fedb9ec47603e960a4d83f842d16688266d7d6fb788c32621ef225eeea044364"
   },
   "https://trtledger.com/trt/california/simi-valley/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c69d25a4bedf2a11b527cbeeea3846f7353e733659ba987cc78a1b2ff5a586c9"
+    "lastmod": "2026-12-01",
+    "sha256": "9d1bd01e5a66fbc61d7027f2ec7c823b3275aca1317e2672056ef0be94477f80"
   },
   "https://trtledger.com/trt/california/stockton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "68aaf95b269609600b7ab84cf1778eb8002f48b7013d0c5fa5eec1520eb7b501"
+    "lastmod": "2026-12-01",
+    "sha256": "1b9a605521c83981d43d63aef7ef77918febd37a59944d5dfdf12888a3c46673"
   },
   "https://trtledger.com/trt/california/temecula/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c1b33ff13886b981a32057aecc4a1b3baaf37f1dff90aa68cdfebc9374503ff1"
+    "lastmod": "2026-12-01",
+    "sha256": "8b994ac7692c9da21e536236be3d77c8ba03530baec44506c1ea426ea634491f"
   },
   "https://trtledger.com/trt/california/thousand-oaks/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2dba930972349350b0c90f755c32ed0f07332d14f10d9e97d106ded08fbf01e2"
+    "lastmod": "2026-12-01",
+    "sha256": "e6588a6bde41cf8552646811195503733e29857b7774da8aaeb66f89217235ad"
   },
   "https://trtledger.com/trt/california/torrance/": {
-    "lastmod": "2026-11-30",
-    "sha256": "efcc7e741ba0fd19d029069646f7d6eaaca19218daac56367e28274e2b81fe36"
+    "lastmod": "2026-12-01",
+    "sha256": "88fe7cf78736297e456e7c3941af9fcaee7d03ac58bc7d53732d22b8a64382a6"
   },
   "https://trtledger.com/trt/california/tustin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "48f022eb944ef6b50e14efde34604858f4b924327d76bc5d6039c0f72eac40cf"
+    "lastmod": "2026-12-01",
+    "sha256": "eddf67fa7825c82afbeeabc1b471682fc5de43655daed8b00490c216beef9140"
   },
   "https://trtledger.com/trt/california/upland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ef462cfdb1660d80d907afdcae41e67ace170882eb29f91ba00f4602972b649e"
+    "lastmod": "2026-12-01",
+    "sha256": "b0f543b1049e7dd98558aa00052766aa75aa6836692aaccb2241a663bd93fae3"
   },
   "https://trtledger.com/trt/california/vacaville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "55794e781c3b6317ba7daa4efdfebce0a9fc69328da04c9d69ad94365456c4ae"
+    "lastmod": "2026-12-01",
+    "sha256": "0f9b8bad47b6007b1dc24ac347cc8d370633d5a0d6ef3e6478dc63c7e7f7b940"
   },
   "https://trtledger.com/trt/california/ventura/": {
-    "lastmod": "2026-11-30",
-    "sha256": "90b52b046cbc2e8bf5d6a58feaf70eb7bc030df01f9c8aaf18b8a8c0d53c939a"
+    "lastmod": "2026-12-01",
+    "sha256": "5c3695b281b6ec99cc6664620e73a4208f913e1856c92e90589f380f570f2fff"
   },
   "https://trtledger.com/trt/california/visalia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1f2cf953cac3d778f0acdef6228533eca4b8f5b1bab64098eddc98bbe3c83dac"
+    "lastmod": "2026-12-01",
+    "sha256": "51cd685d1a575320d8dcc79d0dc6412f051ab31f34664c8f0cd0b4d3116e25c3"
   },
   "https://trtledger.com/trt/california/walnut-creek/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8e11300df0276c399ea429b3fe4024a9ad4efd8d143da240082f9ddf9b485798"
+    "lastmod": "2026-12-01",
+    "sha256": "58b9f62998d97fb0de972ca674762933c3bbf71ed01f273a4e0983634e70f350"
   },
   "https://trtledger.com/trt/california/west-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bdfbc97be7997ced55a74cdeb56af65346ab61d20be63946d9e20b0d7b7005c9"
+    "lastmod": "2026-12-01",
+    "sha256": "f8d8de64c6c70038319029b31035d9598438c3a0c64e64cfc6f6ccf2e175e787"
   },
   "https://trtledger.com/trt/california/west-hollywood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f79635f7a7d10a5e0b0f8c3209147c7a5c9bb750593506f782dfbf8e2cb817ee"
+    "lastmod": "2026-12-01",
+    "sha256": "71e2067728f1695e24d6b679b1c8678c8581c2c047fdc329b4ad16a60d80de16"
   },
   "https://trtledger.com/trt/california/yuba-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a51806c47073794401628695538317c231ea141fc1a7b4dae86ab6bb6b075f4b"
+    "lastmod": "2026-12-01",
+    "sha256": "ab9e55e3f07d4de6f38f9186a88ad64c12221fe601a7737a9abb4243902ab7ed"
   },
   "https://trtledger.com/trt/colorado/": {
-    "lastmod": "2026-11-30",
-    "sha256": "589c480cd8d30bf249379ce5ed42c5c0c56ca163a1e3c429d57ac653985c5163"
+    "lastmod": "2026-12-01",
+    "sha256": "236a3a6f9ec22de3b48d6d346ac7db8fc0d360817c62053331ec9ab23b9536fc"
   },
   "https://trtledger.com/trt/colorado/aurora/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ed22759798761c3ea638d3790e9c343c1cf1248eecd87c75211a6862543dd3ea"
+    "lastmod": "2026-12-01",
+    "sha256": "96165753f6adaa19f0a710013ccf8fa262ffaa2f0182b125043050a95560c7eb"
   },
   "https://trtledger.com/trt/colorado/boulder/": {
-    "lastmod": "2026-11-30",
-    "sha256": "621f183fba8ca2ec809c3827b83e0987a251be353417f87b79b6d34c7e7974c0"
+    "lastmod": "2026-12-01",
+    "sha256": "b9991db4c75709aeeb6e2d293f9b4520da46d823920d6aa377baf31a49bfa8ea"
   },
   "https://trtledger.com/trt/colorado/colorado-springs/": {
-    "lastmod": "2026-11-30",
-    "sha256": "48408457462f279ba74a6aea5ddbf0e7ed501c51a3b7f1cc2dfb11abd52ba59b"
+    "lastmod": "2026-12-01",
+    "sha256": "5a6c9d73b21a6cd9216714a51cde1c32ab33307caa8c3711fb081906c44f025e"
   },
   "https://trtledger.com/trt/colorado/denver/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cec656a40d84425cd1474cd1fd8c2065264ece63e4740520fbce1065e3fb60e3"
+    "lastmod": "2026-12-01",
+    "sha256": "912aa65f33e9ae4d05b5c40f4807791bdb5ba674a7e1d7e722ee387775f3afa5"
   },
   "https://trtledger.com/trt/colorado/englewood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d93d87e3905ab6135161478e47ad149efcb0afdeeebc5ae858747e301e5f6e81"
+    "lastmod": "2026-12-01",
+    "sha256": "d487db13172b0b17ca5aa96ea1a36e0d1d9056a4a717751ff6129c6086229e6d"
   },
   "https://trtledger.com/trt/colorado/fort-collins/": {
-    "lastmod": "2026-11-30",
-    "sha256": "88ce7854daf50d7feb4ff68d493320f86d6772749d764179dd802578c1910a62"
+    "lastmod": "2026-12-01",
+    "sha256": "3fc3ccd7e9dcd2a398e4766bde1cea2132e91f800ee3e8c501bfa2db7e84b2d5"
   },
   "https://trtledger.com/trt/colorado/golden/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5eaa48d510c2d4102c5d0eaefdf6bbe88a7c69eede77209ecfebd5d7cb4f7e04"
+    "lastmod": "2026-12-01",
+    "sha256": "4e9b46b4644f2d9cf99f9944479c8ce13a9c781bbd33ae71f07282c9ef1a08c1"
   },
   "https://trtledger.com/trt/colorado/grand-junction/": {
-    "lastmod": "2026-11-30",
-    "sha256": "558958cf4b90e510554ffec7f46ca28e675be1308cfa99db7b81d2976d434693"
+    "lastmod": "2026-12-01",
+    "sha256": "2df85ae168f1e70ac51efa74a9bedfaccf90789eef9615aa96332da60b05bae7"
   },
   "https://trtledger.com/trt/colorado/greenwood-village/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6d015560ecc8a7b5c2f28856c25d2472d376a82f96a0fee00f8a0ea0aef8801d"
+    "lastmod": "2026-12-01",
+    "sha256": "4b5e1057dbbf5adfbe0d69cd22793825a606ed2754f7b6113f0c90a98d24b3df"
   },
   "https://trtledger.com/trt/colorado/lone-tree/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5023a53f35320072a16a1f57391cbd82c299af86630310ee629725e0cf98eca6"
+    "lastmod": "2026-12-01",
+    "sha256": "b05ea94ee33e8c4bf0342b53976b3cd2bc2a67904d0cb25836ea0dd9693d5ba2"
   },
   "https://trtledger.com/trt/colorado/longmont/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9cfff9b1875910ea071090841bbb614949e20cae5f4be2141c445811d8a13152"
+    "lastmod": "2026-12-01",
+    "sha256": "b1f05ac23ce10242b05ce029b5d2f8f3f08efe6a3a493b59fb6bb02318827e0d"
   },
   "https://trtledger.com/trt/colorado/parker/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0279c384e6714d4f416d6287fce3a421041983a842d6f5eb047675c262e3e03e"
+    "lastmod": "2026-12-01",
+    "sha256": "49cea1c844d36c2962d760e461ec0f9f55a34a929fb0df6656932e8c544bce69"
   },
   "https://trtledger.com/trt/colorado/pueblo/": {
-    "lastmod": "2026-11-30",
-    "sha256": "305716fde5b7dfaf32d3780972bbdb9b2825c01677b8e3439f0c8f13891ccd4f"
+    "lastmod": "2026-12-01",
+    "sha256": "3dd3f4f07c39ecd350df338f269b0515d90de6ab402e0f60d62bf6407fc63fb4"
   },
   "https://trtledger.com/trt/colorado/westminster/": {
-    "lastmod": "2026-11-30",
-    "sha256": "aac3b725cd29662c6453fa3e3a17a3231e205c8fecd88fd5584e973f98c2b521"
+    "lastmod": "2026-12-01",
+    "sha256": "5616903a92f3f5c994b60bec7ca698247c645818a4cd37d2b9ca38273b18c586"
   },
   "https://trtledger.com/trt/connecticut/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a29c61bde76125da558be5b29200597db26fb43908631f60d04dd07db01fc032"
+    "lastmod": "2026-12-01",
+    "sha256": "75aaa9b5dc5737c0069fe85b7e60370776db67d3b73485e7ac0150f56019377a"
   },
   "https://trtledger.com/trt/connecticut/danbury/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "fe838092400409eac0a9aded5074ed396e9d428d05478314db65e198725b0369"
   },
   "https://trtledger.com/trt/connecticut/fairfield/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "4a4125a41ae9bd18f205e91f74e0c297f89ea07a37035cf7f4090ca3bc9d1a61"
   },
   "https://trtledger.com/trt/connecticut/farmington/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "76231ebbbaf0c196835554161338780cea58cc0c8e3816a6171824683c7d8d03"
   },
   "https://trtledger.com/trt/connecticut/hartford/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "d939b626838b4d3823447c5b13f83a129e4270113202f8bd97d7fcd4da0cded1"
   },
   "https://trtledger.com/trt/connecticut/middletown/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "143b4a44067dec553a331f21df0430490fa7ef4ccdc5c105890b84669844b82a"
   },
   "https://trtledger.com/trt/connecticut/milford/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8d535bbbe510fc5a6cbf6a642d3a377f592bc55521d55579bdf3f0641d8c313c"
   },
   "https://trtledger.com/trt/connecticut/new-haven/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "e88a02d97c31b4f7600aa1298783d6d9c5b5d0564fa1c83497fb2b3131ea35c8"
   },
   "https://trtledger.com/trt/connecticut/north-haven/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "48c81a85f72a257ac21d58e77652a9d5f7a1eb47dfa87a793091392acb188978"
   },
   "https://trtledger.com/trt/connecticut/southbury/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "67a4d60d78065322e5ff2a3e0f4e7e288bda989f9a6cb2a803b6bfb12dedef4d"
   },
   "https://trtledger.com/trt/connecticut/southington/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "d68879c58bbdeba9f58fda1d094a115ff2de122b41a3c5363b71a4cedb9d91b2"
   },
   "https://trtledger.com/trt/connecticut/stamford/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "caa9bcd38a4e90f7ba10b98ba954fbaac22036a5a02da910ae5b859a620c7eea"
   },
   "https://trtledger.com/trt/connecticut/west-hartford/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "2f961a02f00bd3a08ffdf0eeb2d64b2f17d2f61b01ea0786b1dbea283412bad2"
   },
   "https://trtledger.com/trt/connecticut/westport/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "aedb77c5b67953adb44585dff89fe32ed42a8bd1a9c0712f2c0a67612a5bac4c"
   },
   "https://trtledger.com/trt/delaware/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f86cc407d0141bc98741b9ee02bebcad155e2197343f554eeca3a129ea5c331c"
+    "lastmod": "2026-12-01",
+    "sha256": "1719b40712accf55b72476e598dd16f096db903811f31393b689537cb16df1bc"
   },
   "https://trtledger.com/trt/delaware/newark/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "45797a9752030733c99058bcc407f6444118c4b61b4313600999d883937881a2"
   },
   "https://trtledger.com/trt/delaware/wilmington/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8d9d394bb67b21cb28966b9052e7e52ba97762be8ad7ff0af53d9f482b7a70e7"
   },
   "https://trtledger.com/trt/district-of-columbia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4c019fa78190141867226aa7081162e71b1b616a0f0d798e7c1c2d4932eaf8bd"
+    "lastmod": "2026-12-01",
+    "sha256": "4d4bbac2ad3ef81bc809f5e1c70f1ea0c99cb16883c18a98f688bedca0f3deec"
   },
   "https://trtledger.com/trt/florida/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1610dfb01b6bba9ffd21273de1cb7cdde98030e34fb3185cb039ede6b3a9d00f"
+    "lastmod": "2026-12-01",
+    "sha256": "cc4b39e6e334972103fc4e2e284942e527f3257ba87437cf51e3343e0041c0a5"
   },
   "https://trtledger.com/trt/florida/aventura/": {
-    "lastmod": "2026-11-30",
-    "sha256": "67471fdd5e9926b40570edb81788d1c38d9a64f2e6164c04b17889fb14ad153e"
+    "lastmod": "2026-12-01",
+    "sha256": "e31dfb231216de05bbc98b08fb2c0cdc247cf7556feceb81551c33851426bd63"
   },
   "https://trtledger.com/trt/florida/boca-raton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c77bdfb38761851c7fda6bd58e6aecc75e80fc7bfdaaa6c18250571ba4c5cf80"
+    "lastmod": "2026-12-01",
+    "sha256": "cdae1afc53c973ddd851d0abc6cfaf07419a0d1da7a2e5216d66d12ebabf0df9"
   },
   "https://trtledger.com/trt/florida/bonita-springs/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c21a7e2ad6900dacca281468c0b11dc25fa7893ff62aee7098902c9f36104ab1"
+    "lastmod": "2026-12-01",
+    "sha256": "6db0467aa6f4322499c12f9c08a6004908c2d7bfbd8ddddd2ef4115e046b76b8"
   },
   "https://trtledger.com/trt/florida/boynton-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c754910117e792685a9beb921d4288b261bbbfaaefd48859ab6ce2e8a826e470"
+    "lastmod": "2026-12-01",
+    "sha256": "e35399d5938f4acc7b0ca56c94bd4765d05bf2cc15c6c3f9c926effcc6e05f4c"
   },
   "https://trtledger.com/trt/florida/bradenton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8c60c2d3450e89827c2eb36eee76d4df43ea74ece576ae98e8efba2386e7ae97"
+    "lastmod": "2026-12-01",
+    "sha256": "ad541ade764ca2f813fc331a2beefa45412de374a4746ee8fa6c52953cf2f09d"
   },
   "https://trtledger.com/trt/florida/brandon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "33993e937478d30d0649952bba5eb9f9a08cae88aca1ae4b683050ecc172ae5e"
+    "lastmod": "2026-12-01",
+    "sha256": "67e1a4d02c002e95e6b3b7487fb0c45fe224d45ffa312815a1c82848c5f6dd0c"
   },
   "https://trtledger.com/trt/florida/coral-gables/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3cfcec636183e7f4b6c2a455175d57a0dd65ec776b049e024a60ab79b72f6be4"
+    "lastmod": "2026-12-01",
+    "sha256": "01004c2335b342e9bfd8f179d9bb6a71520493d74ff4b55e9d98f3d9424777e8"
   },
   "https://trtledger.com/trt/florida/coral-springs/": {
-    "lastmod": "2026-11-30",
-    "sha256": "79219245921b98b1eee87a7c24cca2338e1999a448d3fdc9f63cfe1578e25985"
+    "lastmod": "2026-12-01",
+    "sha256": "cdc9aaef4a65d91660e0b242aae3fe5962d6652e9d83b0862a8386d2558c523c"
   },
   "https://trtledger.com/trt/florida/daytona-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2aeddd99ee98620beb1a82f2135d7319ade81e9f35e17afa1d0dfdbf3899b7a1"
+    "lastmod": "2026-12-01",
+    "sha256": "c0a150ed4b7e4efa9fec2d9c453003d4fbaa64ee2105540f98d6c8afebbea440"
   },
   "https://trtledger.com/trt/florida/delray-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fa5d221a361165a253409cd470ebaa53eabdc96cc62dbd371af41b3bbf67f859"
+    "lastmod": "2026-12-01",
+    "sha256": "41d1ad97816cd71b62fc3b96b47908c3a1c00d8db4682fdf33369804cb261f6d"
   },
   "https://trtledger.com/trt/florida/destin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "410ab70e0acc22de629750e85a78171ddf24c56f2a26c1d6438498db2e3bf4ab"
+    "lastmod": "2026-12-01",
+    "sha256": "e4da98c43e0c0c8e8c48c10d443cefad8d14ea33238bf175c557b464d808b34a"
   },
   "https://trtledger.com/trt/florida/fleming-island/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3aeb5979f5195a933c5280c2aee3156e346d3d869d974eacacb3751e6edc4bac"
+    "lastmod": "2026-12-01",
+    "sha256": "5aedf53d7c292fbae51c6e561151d8611c81decb59094fa79f2c461ce4ac3421"
   },
   "https://trtledger.com/trt/florida/fort-lauderdale/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e8d947e87ea6b10a009897f545dd5ed561622e266453181c439919f8cc075eb3"
+    "lastmod": "2026-12-01",
+    "sha256": "b9c8b1da00d0426db2e8c49e12344ce38ef81d7728ee101dd3f5c430fcabe2f3"
   },
   "https://trtledger.com/trt/florida/fort-myers/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5e0886325fa910b5be1ce16e48b3fc8f75f81fee673f71f2573f6c24a7b8cc2a"
+    "lastmod": "2026-12-01",
+    "sha256": "43a8f3f52f1587009d2cd9338c908f676f72db3387b33bc2aa761286baa59341"
   },
   "https://trtledger.com/trt/florida/gainesville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "677c7f11037762adb79b1b850d269123f0519224e5fe0ab863da658dc1c331ef"
+    "lastmod": "2026-12-01",
+    "sha256": "f6ad6f5c53fdb5002ca8a58425cf34d2ae0ebabbcbd16a4eabe74f6c13fb04a1"
   },
   "https://trtledger.com/trt/florida/hialeah/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d4e9cc0ba1eb471038b37181eb69936cfd4b8feffdaec10f62df08fbed88ab71"
+    "lastmod": "2026-12-01",
+    "sha256": "d5c9ab5918e37f7d23698395c96015aac22c62b25b0ff6df590965c5526487df"
   },
   "https://trtledger.com/trt/florida/hollywood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "23ab55f31a0e56f69cabbeb4cb01c205cb9cc59b386be2241b307d0facd16dcf"
+    "lastmod": "2026-12-01",
+    "sha256": "f87770f835ea269455cdc16dd22a8aa304b89e811a2da66b17be83da48daf9d6"
   },
   "https://trtledger.com/trt/florida/jacksonville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e58c3dcb14a2685f5941b0052d2ca70afaabd47cb42392cd3280d23792149a0e"
+    "lastmod": "2026-12-01",
+    "sha256": "9f26107fc53132c01ecb206b2bbfbb4a52198d9205e03a1c052d8e1708e60141"
   },
   "https://trtledger.com/trt/florida/jupiter/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2a5f1521c1af00c1c9b8f467eac8578d6cac795b200c66cc9778addfd5d3371e"
+    "lastmod": "2026-12-01",
+    "sha256": "131af8474aef4a4e2c15446227e342bd93ac24d986e72aae1f91eaa073d1b1d6"
   },
   "https://trtledger.com/trt/florida/kissimmee/": {
-    "lastmod": "2026-11-30",
-    "sha256": "352e6328f81ed6bd65165359643ccaf67b0da62f5a05170742901fe2bf74675e"
+    "lastmod": "2026-12-01",
+    "sha256": "11dc5ea6a272bc9fe982dae83b1d6142f8ad769e9fee618105c24f49e762ff43"
   },
   "https://trtledger.com/trt/florida/lake-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e9a1d85205b52878e0a984dc0ea97116bcd70f8fa77789c7cfb5a544493d43fd"
+    "lastmod": "2026-12-01",
+    "sha256": "e678843ab0076acf383c85eca4facbf91b09bfe7d839cbd96e7d1f5993537382"
   },
   "https://trtledger.com/trt/florida/lake-mary/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4c4c95a442639a15115054cfa278da07f7b7c980f914c28a50b02ff7f6b85153"
+    "lastmod": "2026-12-01",
+    "sha256": "28d98d24fdfacf2f87292abb487196f1837e1f1df303bb746eeaf1755127570c"
   },
   "https://trtledger.com/trt/florida/lakeland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4fdfd61be9e65fc36d704dcfd433c662b061e88a3b8d84b465c8f794ff5a92f7"
+    "lastmod": "2026-12-01",
+    "sha256": "586aa8f7732c8d37732b28925db8ed07e8d25eb37c726686d43561b937253e4c"
   },
   "https://trtledger.com/trt/florida/largo/": {
-    "lastmod": "2026-11-30",
-    "sha256": "eb457777cf266c29fcc755ac03813719ce0e4150c2f80db36480d4a2afdd87ae"
+    "lastmod": "2026-12-01",
+    "sha256": "73f201917ae1b12798eba8cba066d4deb3017ea6612ed3c509d0969c251d3903"
   },
   "https://trtledger.com/trt/florida/melbourne/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8e982770eccc089c0cc0be86f3b9fc9cb827c5cc330263d25b44088140f8fcd6"
+    "lastmod": "2026-12-01",
+    "sha256": "a7343a82f055e61fca86fbb4c5157982200f9c970e2a68a0191f24e00f3a0070"
   },
   "https://trtledger.com/trt/florida/miami-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "12b2d93d570183df7b1f816ef4e030860dcd42426a56f6648584378372f487f9"
+    "lastmod": "2026-12-01",
+    "sha256": "8ad41b7140d3b815b9ef2f1609bcae47e86a80b158f9ca5894a8c12ba3387193"
   },
   "https://trtledger.com/trt/florida/miami-lakes/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d2332d9a310a5bd9a45e8cc75c4f6eca04c222028472661f5cd122ca822719c3"
+    "lastmod": "2026-12-01",
+    "sha256": "ac10265f5f92a0630103df06bf58d2e49629456d23c21d1f86d64c495e686dec"
   },
   "https://trtledger.com/trt/florida/miami/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dde9d2bcfa6e66361ad80cd583c28cc249e5fdb16cfcdd4430d8107f7f6900e7"
+    "lastmod": "2026-12-01",
+    "sha256": "cd740ada70f5fa583ff5b4643663a7f9ef576af8e584f11de0f67ce7e0f8afd3"
   },
   "https://trtledger.com/trt/florida/miramar-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4c0ebb2d9fa2a1db0f1a5a9eb3da62b23b9cb4d0d4750f24e550d93cbadfb46c"
+    "lastmod": "2026-12-01",
+    "sha256": "e647ac680af9af0a99ca24f8acd9f0c13deffb1a2392331ff4d6450f1fbe0da5"
   },
   "https://trtledger.com/trt/florida/naples/": {
-    "lastmod": "2026-11-30",
-    "sha256": "30db037d13260bad8175b2c7f9aabb43f180b96dc6674c98bb4c4a171f3fb79e"
+    "lastmod": "2026-12-01",
+    "sha256": "b8f44529d1baeabd99229d1767809ce989bc73dbe37174d202e451e8eba16d41"
   },
   "https://trtledger.com/trt/florida/ocala/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a06e7a175cb8526a9e1ea6c7b24bc092ab208eae6a920112c31ca65e15232c6c"
+    "lastmod": "2026-12-01",
+    "sha256": "24cb6b12e7b45325aed6d338b3e96238d5cb79bced6f47de5a767f2f403352bc"
   },
   "https://trtledger.com/trt/florida/orlando/": {
-    "lastmod": "2026-11-30",
-    "sha256": "341e0249f20762c71f20d0883d1b61faf484c23217374a7364acae6d8536ce04"
+    "lastmod": "2026-12-01",
+    "sha256": "1ae5190d3bfa048749a8e8bb22ec6a88bf3d5423e20d61b630f1f27f64d1aa5d"
   },
   "https://trtledger.com/trt/florida/palm-beach-gardens/": {
-    "lastmod": "2026-11-30",
-    "sha256": "83aac61043132bcdbc6c8a129c5827f33749ce9362d52aaf815f90fe1fd7bbd1"
+    "lastmod": "2026-12-01",
+    "sha256": "635b9ce8c040ec3a384b848fe45df01dacfb696d0dc6935a31ec39ae39eb9cdf"
   },
   "https://trtledger.com/trt/florida/palm-harbor/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0f18abfc0d01b8814fe9d40a1022991794bf4ca0043b1d1b8ef7defdc401efa8"
+    "lastmod": "2026-12-01",
+    "sha256": "f05117f6feb613b781359f8cf5e0db651be1dd37dcfccbf211bfba2f63e5fbac"
   },
   "https://trtledger.com/trt/florida/panama-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7f20a5e902e07aae1c8cbe07242732275122415262f8269abad901c9d3c062de"
+    "lastmod": "2026-12-01",
+    "sha256": "5373727e1422fadbfdb7eb0c8d52565ddcb46b45e5bb36c4e186366925ee1a39"
   },
   "https://trtledger.com/trt/florida/pembroke-pines/": {
-    "lastmod": "2026-11-30",
-    "sha256": "03b00fb0ad9dc5ead38230f0c0bf428ff7f715072e3397c546804255be11f18c"
+    "lastmod": "2026-12-01",
+    "sha256": "363a976c66af0a9ce6db501d7905571c79c419ec05209c29b7fa0c695a1a68bb"
   },
   "https://trtledger.com/trt/florida/pensacola/": {
-    "lastmod": "2026-11-30",
-    "sha256": "412ace50071c357f3b5be2be19ecf83d6b12ef5605b77539a22490b6be0bc455"
+    "lastmod": "2026-12-01",
+    "sha256": "876cfaf2b0bce3fdd8246f09911f58ed9e6b0ebd0a48622b8b0234b4e26b089f"
   },
   "https://trtledger.com/trt/florida/plantation/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5439b8bd6f860a0388b48d313054827dbe0c7d54d481a8ecdbbeccbb0fa9a295"
+    "lastmod": "2026-12-01",
+    "sha256": "e49103a2faa2ebf233a27ce4b200b31956d8ef7fa8a7c6fd2e7c8e78b02e0aa3"
   },
   "https://trtledger.com/trt/florida/port-charlotte/": {
-    "lastmod": "2026-11-30",
-    "sha256": "adb9b3a72d95a233a7a92f3d7d9f8e2dab0d217a3052213f433563f2a3c3c516"
+    "lastmod": "2026-12-01",
+    "sha256": "8d46b23877dec15a8b441855cb9ab8f75e4f39eca3dc96daaa0ee6186dba7d88"
   },
   "https://trtledger.com/trt/florida/port-saint-lucie/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c38a675dfd19bf349d175c5dea730c2836303df7b0623433b106e30f73a172f5"
+    "lastmod": "2026-12-01",
+    "sha256": "035c687afcf621253be2880aa6a3a80a0dd39a82e0ab5fcc60e3f2b164e2af8e"
   },
   "https://trtledger.com/trt/florida/saint-petersburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d3a9d90db965e2aa5cfd1e77e9e07bf96a978355c20140cb88a3ab8b2f04230b"
+    "lastmod": "2026-12-01",
+    "sha256": "b61cdd9df1f8c220087a4ad33cd1fb9c62c7c9ed55e31a05f8bf6b6c3128b103"
   },
   "https://trtledger.com/trt/florida/sarasota/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7202c9cfcd4aa9d51a23b0f1308327a5fcd2e2529b2340938bb1b6f273e191d4"
+    "lastmod": "2026-12-01",
+    "sha256": "21592b28634cd32302e3a2c480cbc012d6b696c2b95edc37f1000cbf04750ffc"
   },
   "https://trtledger.com/trt/florida/south-miami/": {
-    "lastmod": "2026-11-30",
-    "sha256": "70633c0cf4de1ac234f4c5b17e4e085ee0db576f919a4bbd3527556e19800cbb"
+    "lastmod": "2026-12-01",
+    "sha256": "9f1440da2296eca182e608fffafc66609d91909248cbdb7af750b075820b86ce"
   },
   "https://trtledger.com/trt/florida/stuart/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9ebbad469fd8722b06b1d2c34f4a14e4e9854c4f44e256f1c1926d3f0dc6b32a"
+    "lastmod": "2026-12-01",
+    "sha256": "84d0aa466f7fa0fd2ad8e1fdb09c87c956cf2625766f322598fa738ae2eeacf3"
   },
   "https://trtledger.com/trt/florida/tallahassee/": {
-    "lastmod": "2026-11-30",
-    "sha256": "01e9960f308f6809c13ddae61d0bd254fea368f58972c975ab8ac4080de6d1a7"
+    "lastmod": "2026-12-01",
+    "sha256": "5da6f90cd49b9555d82e1800cdd754a811bf8d69b0f063da56a719345d0ceb59"
   },
   "https://trtledger.com/trt/florida/tampa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ae7c1a0a69b9e408f11bbfcc8bff4587cc8b1c3a43a23a4aeffb93b8e494f5da"
+    "lastmod": "2026-12-01",
+    "sha256": "8de9b58a019de036b2021fa946a7a92810676ae4442d5cd2336d7dde820925e2"
   },
   "https://trtledger.com/trt/florida/temple-terrace/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d8afa6f3764a40a400f34089112f0cf6533c432d69102f3d1ef1c0e44f2b1b8b"
+    "lastmod": "2026-12-01",
+    "sha256": "b38f22d21245277389ff9b9a8f172116bfe1ada1b6d461d0140ac7b932957037"
   },
   "https://trtledger.com/trt/florida/vero-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a737225ed01d6fb89844cf98af14e2f65b0c6ff6891d449998f6cb0096704545"
+    "lastmod": "2026-12-01",
+    "sha256": "4d70c249e27df84852a12fdf8467e39238755e31a30940c320dd2a2e880e38ab"
   },
   "https://trtledger.com/trt/florida/wellington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d07fb444131491868d805a5fa983f8d836e8e60120b70b5146a55d0ab22e0639"
+    "lastmod": "2026-12-01",
+    "sha256": "fc7f5c995afdfecd20d0234bf0d6ebb23a399d4dab346671a1450f01a223fc1c"
   },
   "https://trtledger.com/trt/florida/west-palm-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b65624a9ffe66abe64c392935456cb813e204dc0b6a80d94f4618e3113ebbd8d"
+    "lastmod": "2026-12-01",
+    "sha256": "d626dbd2d184ca6b54e2fd2de18c171a57a88eb346e4900be2643e102f2dea9a"
   },
   "https://trtledger.com/trt/florida/weston/": {
-    "lastmod": "2026-11-30",
-    "sha256": "44780743b9660d126915636a8d37a32b50b328aa3df04eff68848f718d01447a"
+    "lastmod": "2026-12-01",
+    "sha256": "e875f0060028977c3961d024457c4ec286c40c4a9a8d1ee825c7a51da90b9a63"
   },
   "https://trtledger.com/trt/florida/winter-garden/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0d20cb582795864fb8c386f1526a33f05500f39d209bb6352f860acc6d4a6bb6"
+    "lastmod": "2026-12-01",
+    "sha256": "fc83f39e5ed54aae8720ce7efed367945a76c9e0e7b83034d77e582c0771e395"
   },
   "https://trtledger.com/trt/florida/winter-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "800f8ead70106e53916232f72166997e093b10cb00f54f47951a0c6d3eeaefb7"
+    "lastmod": "2026-12-01",
+    "sha256": "086c2220b18f238e5601f17f8d5154c45beaada28e6b6b23ce9bfb1fbc90f3b3"
   },
   "https://trtledger.com/trt/georgia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f15e093ac8a0ed0ceae8f690d2a0307e216d361929175935b9f4e01eb1f873cc"
+    "lastmod": "2026-12-01",
+    "sha256": "7e14bfde0c3a9a7b7feca834f9e44681727deef50ca5190c54fc8655949b1994"
   },
   "https://trtledger.com/trt/georgia/alpharetta/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "81a2cb97ac544ec6dd24587e8c645fe597149832089454642f66f8ebcee075a4"
   },
   "https://trtledger.com/trt/georgia/athens/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "46da3d58d9a38169bba2869e9cae03be0df17030de81ffc27da3d65b0336d8b8"
   },
   "https://trtledger.com/trt/georgia/atlanta/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "9e958a09e63dcef82d82dfdec29fd320a9cb005fb586a55331bfc3c9aa856b1c"
   },
   "https://trtledger.com/trt/georgia/augusta/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "3c869700641521f24bcf94a4a2d399529d4128f6991229b0b77c75f22ac6c06a"
   },
   "https://trtledger.com/trt/georgia/braselton/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "d9e4e1e22fa29e702635dd9cf59ed4017f8be1eda4065cd808cc021185038437"
   },
   "https://trtledger.com/trt/georgia/columbus/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "5641584dc1bc2f0f5da47ba1f289c20eab71b36af38cbbec4843023dc0f05195"
   },
   "https://trtledger.com/trt/georgia/dawsonville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "ef4186af28736f2ed47ebc561e3aafc38066eea9ad475d153e53ce03567f4adf"
   },
   "https://trtledger.com/trt/georgia/duluth/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "cc829670cb543afa7f6554d0abaae95e9b662ad4bfb7e05d1a60525ef9ef3efd"
   },
   "https://trtledger.com/trt/georgia/fayetteville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "a65f1867672fb08c9b07a408e3ed52121ddba07ddbd6eb418bf70eef02c2e186"
   },
   "https://trtledger.com/trt/georgia/gainesville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "309df72ac5929e80d5db64a539cbd20648fecc4ae9c5eac139189fe9f1523dc0"
   },
   "https://trtledger.com/trt/georgia/lawrenceville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "97efa473f9995efd6ab411e228972a07ee824ceb537241f30a53a13cd72e8791"
   },
   "https://trtledger.com/trt/georgia/marietta/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "053cf3ac9385347fb063a5b61997c10b67bd903e30ef042a4bcead1ec2193dcf"
   },
   "https://trtledger.com/trt/georgia/newnan/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "08a98f86af76961025176cefb2bfa15241a4cbf95db7103b5fe2e22964586391"
   },
   "https://trtledger.com/trt/georgia/savannah/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "fe605029abf7d5527b6567a9e38f65f3139c48b3120b1e4f0398c8e310c68746"
   },
   "https://trtledger.com/trt/georgia/smyrna/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "0222fe3b3ebc6e1a1941ba19a75653f72e0ca29add6bef491b1d09d040a97ce2"
   },
   "https://trtledger.com/trt/georgia/snellville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "c50d648e20d56bab7bbd1094690bba7b32d77cb0d035ec81e4c99fd09e295234"
   },
   "https://trtledger.com/trt/georgia/stockbridge/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "4f3f630926fc3d2f594b946680a5b07d675a8657894e882d92d6f3fd9c413b42"
   },
   "https://trtledger.com/trt/georgia/suwanee/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "964e8caf9b5c2ed73f87348d5c6311914055f30f5d63ec7b31a4eb7c8267e9ba"
   },
   "https://trtledger.com/trt/georgia/woodstock/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "045bbb557d1e99df885c3ff1f013606d1cad5b19a314638319fbf89f594492c0"
   },
   "https://trtledger.com/trt/hawaii/": {
-    "lastmod": "2026-11-30",
-    "sha256": "160b5ba74422a4fbded91635128884ae4551db486df71dde62f234e07a45225b"
+    "lastmod": "2026-12-01",
+    "sha256": "200a661465b94ead0a8678c936b37068d90d0920272dc550abd4dc47fdeff74a"
   },
   "https://trtledger.com/trt/hawaii/honolulu/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "c049c9f3b850e4d6e2454496a5be88dea59f5e3a7d5650f967fb451311102c7d"
   },
   "https://trtledger.com/trt/hawaii/kailua-kona/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "71882d224e4700c4b856f0ee6789b88880ea412d6fedb211fc9a72247110a4ad"
   },
   "https://trtledger.com/trt/hawaii/kailua/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "76b8010f5f09c992a8a4f060ba12350fee184127cb8e03a80d9e088990395c57"
   },
   "https://trtledger.com/trt/idaho/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4d4d0db29d5c2d98f7b6a10916ab70527f6f77666df2976f3ec13df6d8cee2db"
+    "lastmod": "2026-12-01",
+    "sha256": "171e8163e9e0c62d0749dd43d7b04fc4b1c5f04330270c50482c69452798545d"
   },
   "https://trtledger.com/trt/idaho/boise/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c601a15f2f32b9bd4683e22389a5e484929a8411491a252febf0ea6ae57ec631"
+    "lastmod": "2026-12-01",
+    "sha256": "afa3cb95c830eee95287131688540b9d8629d616552b2b4b0435763f15b22ae0"
   },
   "https://trtledger.com/trt/idaho/eagle/": {
-    "lastmod": "2026-11-30",
-    "sha256": "aafabd2bbeffaebb818c7ab934d1a3e8cf063cc53bf995fc649e3fa834ae8531"
+    "lastmod": "2026-12-01",
+    "sha256": "558ff2cb119ba60fac0d9cdfdcfe3e951f38ab84c4129cd39ea8335c049f5bde"
   },
   "https://trtledger.com/trt/idaho/meridian/": {
-    "lastmod": "2026-11-30",
-    "sha256": "26307a3a5f650359cf6d274f5c1164741da30c31b9c78e2e47bbbacf80a1b218"
+    "lastmod": "2026-12-01",
+    "sha256": "2d72514ca811ae84d131698d846e085c5bc6409785d8a01087bc20d68e3ed40e"
   },
   "https://trtledger.com/trt/idaho/twin-falls/": {
-    "lastmod": "2026-11-30",
-    "sha256": "693423b5f1be8b29539f9c5a9d8c6ad10fcb682452bc30095a6738a21cb5cac8"
+    "lastmod": "2026-12-01",
+    "sha256": "25cd854b45ca72e45ef4c9101a5f40ff0742fbdcc12f372a81e8209e96da1102"
   },
   "https://trtledger.com/trt/illinois/": {
-    "lastmod": "2026-11-30",
-    "sha256": "66dbabd3dd02d60fed891342af77d47d36930242c9935314406930ab026fc846"
+    "lastmod": "2026-12-01",
+    "sha256": "0b78ba429fd2a7f670610ff01dc3dfddfaaf77bad8b1fea866d4296bfba1957c"
   },
   "https://trtledger.com/trt/illinois/burr-ridge/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bde74d5a4dab7bc40156a3a06919c3547a779445cc29c64d46fd4ae9355c6c6a"
+    "lastmod": "2026-12-01",
+    "sha256": "b5a299d74a20eb9629d6bf232a2ad736f901ba3c98715dc1b901a9b9d2f64221"
   },
   "https://trtledger.com/trt/illinois/chicago/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3a42e144e743fd6040b49044fbd115e02bd4a69aed172fa5061e6a76c29bb690"
+    "lastmod": "2026-12-01",
+    "sha256": "3c846d93ff68e725499b64ec121b99f97eba3ef35b6c4aa3b8adf216c8cb85f6"
   },
   "https://trtledger.com/trt/illinois/des-plaines/": {
-    "lastmod": "2026-11-30",
-    "sha256": "75747ccbf34abebd755f812c7f2aec273bc61b6495b162a3719864e372c2e27e"
+    "lastmod": "2026-12-01",
+    "sha256": "0292c047434f31d3b66af06c194551beb510f18f6411ca95edc36125bbd2f0ec"
   },
   "https://trtledger.com/trt/illinois/downers-grove/": {
-    "lastmod": "2026-11-30",
-    "sha256": "da6e51dbd9e3a84aff2e5b00b7f6fdf7c2462b77b26a5eac64942d15e9d0fe13"
+    "lastmod": "2026-12-01",
+    "sha256": "77d48b7ef00eaade08f129c2dc77c66affff9199da71a4e04608391ba480cc74"
   },
   "https://trtledger.com/trt/illinois/elmhurst/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7fd57ec6d1c6e1c6d01b25ee8034b1b7fa486d8723efe87e9b2d2f4d01255e12"
+    "lastmod": "2026-12-01",
+    "sha256": "ae1afca1982f9922fbe0bb5c472c5b5bb5bb33103b8534dc41c3bbf2f63823fc"
   },
   "https://trtledger.com/trt/illinois/glen-carbon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3b144af8315b36fcf8643eae1626304be300d5b4b6b810b3ea14f84f5fd9c46c"
+    "lastmod": "2026-12-01",
+    "sha256": "bfdc53bd02c08b3cb7731ccba0e4730f33f4b5b25ddb7da320e11555399d0398"
   },
   "https://trtledger.com/trt/illinois/hoffman-estates/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c7bf1d9c68c42eaf5264b298e7663df5cd365b72ef2c5ba89e592fe61a628453"
+    "lastmod": "2026-12-01",
+    "sha256": "edfbd2dc39b55250a2be98fbc4eba787cc9e54fd0e265933cbda9a4a98668d1c"
   },
   "https://trtledger.com/trt/illinois/joliet/": {
-    "lastmod": "2026-11-30",
-    "sha256": "02814dd7b86ecd12fad2c23e63c3999f2eaa12e02d5b9979ca71cae5e26fb268"
+    "lastmod": "2026-12-01",
+    "sha256": "94abcf23d9f5eb55584c1e9c3a8ae06091c90c54b88ef770f52a327831d4dbab"
   },
   "https://trtledger.com/trt/illinois/libertyville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "67c5525fa3c58bd6a81ac2be49483f685ceb763ee6e4a877b5cf29045671f3ae"
+    "lastmod": "2026-12-01",
+    "sha256": "13eac5dcc54267e985dd06e2b9952c0c3cbb4ac4d9d824ab4b71298de726d0df"
   },
   "https://trtledger.com/trt/illinois/naperville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "55b07e8e316eeb77f8b8854a30a60c4d34356b7af35a56be6534a4d625f22404"
+    "lastmod": "2026-12-01",
+    "sha256": "34a442e276a4e5a719037fcde3fe56f466666ff44aed58452c33301ba10a35a7"
   },
   "https://trtledger.com/trt/illinois/oak-brook/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ea965eb83ebcf47561b5481289f088e1559f206f05376a8ffb07a46acc698009"
+    "lastmod": "2026-12-01",
+    "sha256": "97398c6bf1d00ffb440e8eb6c57e2b949ecc4d02376eefe1164b2900097c1a39"
   },
   "https://trtledger.com/trt/illinois/orland-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "44d1c00f8cad185065d4733d85c92ce83b82b5bf6162a6c8587edf3b97cd9790"
+    "lastmod": "2026-12-01",
+    "sha256": "0e28790192d2e76cdc8bce88d31a9c7c44eda6ac8f34ff88b28683abb9e7f33f"
   },
   "https://trtledger.com/trt/illinois/peoria/": {
-    "lastmod": "2026-11-30",
-    "sha256": "53c27a0b742b5d822548593c6b9911951e90336e3c51fd6c6c320846fc7a5435"
+    "lastmod": "2026-12-01",
+    "sha256": "84b81ef7cbaaf0c3f56c753c751722f97d6f96456715c060ddb424b98ab73a3a"
   },
   "https://trtledger.com/trt/illinois/skokie/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6fa4176ba6dc6c3b4039845d86b3a7be35c24bddcf85ab3f838dca65415df2df"
+    "lastmod": "2026-12-01",
+    "sha256": "3aa1869994fe68b12a6f5655b6885d1d80cb4f7bbc10c8b46a99158282e20d31"
   },
   "https://trtledger.com/trt/illinois/springfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b8ac72b60b60b4c791a24b03581d822c763f38ff318bd64c96d1146d05284f6f"
+    "lastmod": "2026-12-01",
+    "sha256": "304e02a5a6c7d5f938ea24f125dc45ca1dd6d3d51af2a9c52d50d8067aecd78c"
   },
   "https://trtledger.com/trt/illinois/westmont/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8a75129362503478eaf9a47e24aa5a75d2450d99a68a1a247541e363d69df02f"
+    "lastmod": "2026-12-01",
+    "sha256": "75bad23817d27b5d4ca87f284609b2ae3f58cba8c9d8e10a800d2df8e523f74a"
   },
   "https://trtledger.com/trt/indiana/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8c6f6ea6a9304fbd392532126d2f1011c277466cb43755b95c337d22adf7cbd9"
+    "lastmod": "2026-12-01",
+    "sha256": "b0dded5a2e70758a061b94620e7b622ce47563a93a520fdbd21a0e1a2cf98b4f"
   },
   "https://trtledger.com/trt/indiana/avon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "47a6be2e69fba122a93eb7c020ecaba86179ab72827406226fe2a93ac479af10"
+    "lastmod": "2026-12-01",
+    "sha256": "ae4c70576444192ca48c14d5a8a627efd2cc298679b04d83320a9a69bffa7d82"
   },
   "https://trtledger.com/trt/indiana/bloomington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d761c323378fdfbecd85d9b9217d1773ac668798687c677e1cd0161e28542b6e"
+    "lastmod": "2026-12-01",
+    "sha256": "dcc3f7199b70cca10730f88357fbdbfb120c4ea4566a347c351743d3a2c73505"
   },
   "https://trtledger.com/trt/indiana/carmel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a42a0fd1b8e851920e2d1c90593bd3c05a6631e598eeff1e443a06c61556afac"
+    "lastmod": "2026-12-01",
+    "sha256": "c40fdc3cfd6a2db9fb9e66a689794998e52bf0fd52d1c585ddac37ec5ad5bf4f"
   },
   "https://trtledger.com/trt/indiana/fishers/": {
-    "lastmod": "2026-11-30",
-    "sha256": "aefc0799a14e0e7497c76f02c6e9735b2b2e96f8359b411c60eaefcb67fc679f"
+    "lastmod": "2026-12-01",
+    "sha256": "b6389aca79c704c32511ad39790151cbe5ed6a9aaceced3add55b81fac7cb375"
   },
   "https://trtledger.com/trt/indiana/fort-wayne/": {
-    "lastmod": "2026-11-30",
-    "sha256": "764e0db0bd10b704d4ed76aa15d83d9dd7757135d3e1fb5d8b64dfda171118c2"
+    "lastmod": "2026-12-01",
+    "sha256": "aea9213ba96c1899759b005a2c501fe950542c9771b2a97a94752ee7ea5f376d"
   },
   "https://trtledger.com/trt/indiana/greenwood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4c2b03b6b062deced96e84ccb4d6256736ebb26db315d4276eeeedbdce0dd99e"
+    "lastmod": "2026-12-01",
+    "sha256": "126c236faa7dcc3ba3bb1034ea62e5da3740625ae1677b8c99a1605f85bb584b"
   },
   "https://trtledger.com/trt/indiana/indianapolis/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1768634ac347bf1bf2cb74a753875d6cc1d100b5729639bd47d4d44252c827e6"
+    "lastmod": "2026-12-01",
+    "sha256": "3cca4a54547cd5b21799ee13c3757f93b94901b6b7131f2a811ac720e55175c0"
   },
   "https://trtledger.com/trt/indiana/merrillville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7c5ad898a64cb3450b841dc78bd6c2a0a6e96d2e5a850e2ff43b6f5ed666a3d9"
+    "lastmod": "2026-12-01",
+    "sha256": "e247ee95c2bbaa0762cf99cf7511fb52161a0a5923e363ddcce6a0656eba59c5"
   },
   "https://trtledger.com/trt/indiana/munster/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f2e2cdd3317075dd24a0a12c9f7062801e775c199dff588c1f5f3f3ac7c70604"
+    "lastmod": "2026-12-01",
+    "sha256": "3da9a92d8cdf35e6dd6307cfc7c997fc94a7e48d4f6bbef3aecc890e15328ed7"
   },
   "https://trtledger.com/trt/iowa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1a44d6bcbde6b9c0b7dcdf4d39b0ddd1d006a5bfc10bfaf7b8aa13957112a33c"
+    "lastmod": "2026-12-01",
+    "sha256": "2881e67cd149b2d12bbb17719c04de4d60241f44140e7bb3e9e573f6c57b66f1"
   },
   "https://trtledger.com/trt/iowa/clive/": {
-    "lastmod": "2026-11-30",
-    "sha256": "da0ec3cba3e9543ad38537b5b9d4ac7a0e49b3f9f6af10146ba6467816eeb584"
+    "lastmod": "2026-12-01",
+    "sha256": "e0d3c74e9e24edc5ed1a449a800d1a05b5b8f1532ff8af062198daa6eb7a43ff"
   },
   "https://trtledger.com/trt/iowa/north-liberty/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f2d5170eecb9f1b80a202035e3c1696bc7e43044d8252339664c1912426a7582"
+    "lastmod": "2026-12-01",
+    "sha256": "546f416e647796c79cda1ef657501422ab1c717c76b424943ced08ecb156198b"
   },
   "https://trtledger.com/trt/iowa/west-des-moines/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f2f485c4e74bac1c826e7e9ce7cfad9666596c974488e9691926f5147fe08e9b"
+    "lastmod": "2026-12-01",
+    "sha256": "b03448f26e497d18344c75c379155fc978ec522c896e23ecd1f6bd9cae676c08"
   },
   "https://trtledger.com/trt/kansas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bb6926ae9cbae386f949ba495a4e651c654e8269de833e32d2a966195adc8a89"
+    "lastmod": "2026-12-01",
+    "sha256": "ede590fb4075a8bd8058a5fdb4c5c912a60aa7ef5550709abf6889608b6603c8"
   },
   "https://trtledger.com/trt/kansas/kansas-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f6a97ae236e55872ead720852d87ce292faec8f5c2160a2f5c301d85f2e2b18d"
+    "lastmod": "2026-12-01",
+    "sha256": "d321c75dd898b93b50983f9cdcb9f5e0e13540a9d79b776579c8c847853649bf"
   },
   "https://trtledger.com/trt/kansas/lawrence/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d737898d6373aab84b28484f48f6712b475f9a63a9ee571bd8cc56efa49b276e"
+    "lastmod": "2026-12-01",
+    "sha256": "618b8429b86a4c8ecf9c3e9cd124d72a4bdcaedaaf6695941431072e7c9f57a9"
   },
   "https://trtledger.com/trt/kansas/overland-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0ffccb19255ff8ef74ae9f07af1343714ca3e096ec3eb7e1a1b0cb779b37a739"
+    "lastmod": "2026-12-01",
+    "sha256": "0e59aebd375ee197e48aef34456508b2c577e3996d5cc3bddeaf2fe115da1010"
   },
   "https://trtledger.com/trt/kansas/shawnee-mission/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d3e7a087855871bc830493e09a51ad13b1f19bbcbac15af2c54779da614d100e"
+    "lastmod": "2026-12-01",
+    "sha256": "cf2f9ce9ee75c27ec66527d69dc4e559ab914d8df9f65832c9782a1ce86c1a57"
   },
   "https://trtledger.com/trt/kansas/topeka/": {
-    "lastmod": "2026-11-30",
-    "sha256": "72e7a9fdac90518196fa85b0436f6b40b46ee2df121c2ecea6bc51ac4ad7cf5b"
+    "lastmod": "2026-12-01",
+    "sha256": "61e14d9c0e3070520a60123b063efcd01670ace4b3d6b4ec020c916551e4e09a"
   },
   "https://trtledger.com/trt/kansas/wichita/": {
-    "lastmod": "2026-11-30",
-    "sha256": "24e8f7bf282ffa4afb6900ca2138fca0a7f4a511b7e0de0de906b31d69fc9f2a"
+    "lastmod": "2026-12-01",
+    "sha256": "e70a872ed113d43e09f2a12227b080e391ae80b403af14a90ae382a3e7329a76"
   },
   "https://trtledger.com/trt/kentucky/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2b52320dbb7661740e84963f73410a8f8e07887efe6a28a70c0c394889b01110"
+    "lastmod": "2026-12-01",
+    "sha256": "ea278da40bddcbd2f7f3d5750084c928db839f1edfe53263aae7577bd81d4fe4"
   },
   "https://trtledger.com/trt/kentucky/ashland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "462b66ef104bf81255c667d55608f500cf129a845b697600ba1bbee1eb65513e"
+    "lastmod": "2026-12-01",
+    "sha256": "c2aec675f54558c388618c7f36c789eb7219db5ed11b46a4a22a4fd978c5d048"
   },
   "https://trtledger.com/trt/kentucky/crestview-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8857de1e7d039008fad2aef2f52ba5d1837f46b7b712083a3ded682e81314a08"
+    "lastmod": "2026-12-01",
+    "sha256": "36f47b844c23faf0bf4e6a7ce635a59675587da6da567178f40e18c7720a4d8d"
   },
   "https://trtledger.com/trt/kentucky/florence/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4a7a7aee91cb0682a04cb202c7e29633c6211fac301ef76aa637cc65698cb94f"
+    "lastmod": "2026-12-01",
+    "sha256": "dd146e3f3653922045450c4fe869bc983f9451b6bebcdea3ada2f4e7f0b5c49d"
   },
   "https://trtledger.com/trt/kentucky/lexington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "54f9193ed0d77960c66cd8202d2d89fc35aca922ed0bdc161850aa92f3aded44"
+    "lastmod": "2026-12-01",
+    "sha256": "967f3be94507599f2e36202d31df21b69e5c8f2d6b21488d5b4068bea85e7a8f"
   },
   "https://trtledger.com/trt/kentucky/louisville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e207614601d700bd0bff21fac43ab92f7080cf95f67a771f127d53a596a2948a"
+    "lastmod": "2026-12-01",
+    "sha256": "1f69939f4221c684b7fa9e3cafe234f92005ad15ff2d98a45fccea279240e454"
   },
   "https://trtledger.com/trt/kentucky/newport/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ef8d4a168390f27992f2f0a8a582071da6fb16439741cea942ed1e74be48f4e8"
+    "lastmod": "2026-12-01",
+    "sha256": "295ed1043b5ffa2d0341d9c92235f89867296d7af50f2820260a97824acee9cd"
   },
   "https://trtledger.com/trt/louisiana/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f750cd24ebf4fcd602f5beb9267bbb711ac9aab0d4d26fcf4670f5f806b9ca4f"
+    "lastmod": "2026-12-01",
+    "sha256": "494a90747391e9b66966383718a5c08c6de325efdf118e60febf84c4ac3375a4"
   },
   "https://trtledger.com/trt/louisiana/baton-rouge/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "995a5ab5dddec4a1fe2375a92b4d1f72dff0375f5a307fc859bb445636ef778d"
   },
   "https://trtledger.com/trt/louisiana/lafayette/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "e544a7ac42dcd7fe14a5f042c79456f59ebe09acd9412b22aa69d9f99f1465c2"
   },
   "https://trtledger.com/trt/louisiana/mandeville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "973a4217f91852a6419ae5abb46c3781eda583f839650c52313518392ee9a294"
   },
   "https://trtledger.com/trt/louisiana/metairie/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "916a88ceb890a85912c2c5c67b162dabe2f349996e556e282b62f2571b86dc8c"
   },
   "https://trtledger.com/trt/louisiana/new-orleans/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "271192d92d7d8186558a23d3b7d2dded9fcb32cf1cc8d5a730ee6257a26cd303"
   },
   "https://trtledger.com/trt/louisiana/shreveport/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "17383a2f7126c845a6ae4da00f6e529908f8f0f3d94a357db5555c369303fc86"
   },
   "https://trtledger.com/trt/maine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a5e87af59088d4980ea358e90d9683f96f18d5179c5ecaf12ef2324259b10601"
+    "lastmod": "2026-12-01",
+    "sha256": "b7673b084cab71458b7ad226be15ab204041c068202e736d3b189da3a8d6fd8c"
   },
   "https://trtledger.com/trt/maine/portland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "541b5b5d3759d3629f45004118064356ae595b24928e2b51b7343e127aac0bbd"
+    "lastmod": "2026-12-01",
+    "sha256": "63463baa792494c0a7ef0602af305a387e7efc8d7543c09c517924b4a0d5ef82"
   },
   "https://trtledger.com/trt/maine/south-portland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e05450824774d113eeb22079508012e60af0581f2f02def54f42250ad27f12ea"
+    "lastmod": "2026-12-01",
+    "sha256": "5004b64b4cdbbe27d605b926c816781db290957d4f2f1035fcb91a84f7a7b744"
   },
   "https://trtledger.com/trt/maryland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7186c47f2d1c69aad61667bb4a43c6da9f0dcbbf1bd7abafeddd2d2fd960b54b"
+    "lastmod": "2026-12-01",
+    "sha256": "87c03dec44366c9e029ab045d50ac8bc28c0d01ddee9621ff1e8eedc21d0023f"
   },
   "https://trtledger.com/trt/maryland/annapolis/": {
-    "lastmod": "2026-11-30",
-    "sha256": "39307909479a8a777acd5079d43e8622747f770f6c55cf9ac66acb73da6245b7"
+    "lastmod": "2026-12-01",
+    "sha256": "6cc0883642075ed8c834ec2850ace3f1dd5adf5fdd09a10c5484d90ca70029ee"
   },
   "https://trtledger.com/trt/maryland/baltimore/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ba76e6e43b33459057b67f894c310050ff466caa830278226be42088b49ab590"
+    "lastmod": "2026-12-01",
+    "sha256": "91c3393a6fab5046a61038df1b6ce05c6b94787f1e790c7ba105b77fc81bc7f0"
   },
   "https://trtledger.com/trt/maryland/bethesda/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5197618e4535b51373b283efecbe04a1a52d541c2d0a9d4df08363a498092f52"
+    "lastmod": "2026-12-01",
+    "sha256": "6dd7d73dafd066c36ab34dcaa22969b55007b9279296b5efe03da59b58eff531"
   },
   "https://trtledger.com/trt/maryland/columbia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "23afe1287fab0035b68fad50ccc963346dac68118e25a035157754fa7e0680e5"
+    "lastmod": "2026-12-01",
+    "sha256": "4dbb1ea02583ccd58863b4c798f65801268a3ca5929a78d31100e8e667986356"
   },
   "https://trtledger.com/trt/maryland/frederick/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1811798a8b67325ebbc5fb0c7e3d932a20ee3ba4f07bc14d2206a079fb5a753c"
+    "lastmod": "2026-12-01",
+    "sha256": "318702eea9cba4b7b70fe22c4dd196871b16dfc637d76a6f2416d6799d346810"
   },
   "https://trtledger.com/trt/maryland/gaithersburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "be80bdd960de0896256c93c20cc6759d4b2b228867361affc511c330667292d2"
+    "lastmod": "2026-12-01",
+    "sha256": "e17857fa10bd68241c34805ec8dc15df4a70fc8687d5b6587591e70b8e806dc1"
   },
   "https://trtledger.com/trt/maryland/germantown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a7bf612f46c837ef2a0f9681589fb05310047258061c0b963873e1b1ad829e41"
+    "lastmod": "2026-12-01",
+    "sha256": "13ea85a9f9f74a89b282be4b8290a47ef9587168fea29c823e3d693e4895ae41"
   },
   "https://trtledger.com/trt/maryland/glen-burnie/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7a34b3412407ae1bb7b0fd7e3c6a496f74955822499be6c24a28673d4581dd7d"
+    "lastmod": "2026-12-01",
+    "sha256": "e09e662111ad214f8c77124d2e174733b9db3cdca2f2da42f7a55355e55a303c"
   },
   "https://trtledger.com/trt/maryland/owings-mills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a711877c3482231c253d4f7a40db2ec2fd4193809d9a94fa46e44dbf2226d879"
+    "lastmod": "2026-12-01",
+    "sha256": "37106da86e0efb6260fc68864336183f9458d90728420cdca1089846d0d9fc2d"
   },
   "https://trtledger.com/trt/maryland/reisterstown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "355b86fe4278ee7ccf7d83ac2e4ce3f8b90e422475ad9107c5242a01a6a0508c"
+    "lastmod": "2026-12-01",
+    "sha256": "45e9e47df11437cd4e58b6b01d4c2904466214cafa659f4a22d8839d7ced5785"
   },
   "https://trtledger.com/trt/maryland/rockville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bc50f430b0399c801a1ebd5e92c005b17b14b414700a498f2059a6e4dc719912"
+    "lastmod": "2026-12-01",
+    "sha256": "579621a720758f0d4db414e8a56b93625bca9f5dd933d24e09780694d368e160"
   },
   "https://trtledger.com/trt/maryland/silver-spring/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9ff071beeefbcad091b0c4e84f25b4b9239df55f26f6757ea87c105b1c309d87"
+    "lastmod": "2026-12-01",
+    "sha256": "8ebb82755309166839ea5fa7023a05c5d1e92fd1e5efcf2eadd103b0dcb4bfd1"
   },
   "https://trtledger.com/trt/maryland/towson/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0b7331c8def8edd49b1fbf74b1feb52aa9efc7d7185d83455cce77385923fb69"
+    "lastmod": "2026-12-01",
+    "sha256": "9f2d0850dbcff5f9e00ca181b3311729f433e2cff31e9ee1138bdd49b1c1874a"
   },
   "https://trtledger.com/trt/massachusetts/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e59e349c189232438f3b9816cae0c954bd2320134ea63404c7958d14a142b1ac"
+    "lastmod": "2026-12-01",
+    "sha256": "006fb23abf6aa53a66f1d469d21d8e1079a2289fba4947fbd57924d08cbdf4c5"
   },
   "https://trtledger.com/trt/massachusetts/boston/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6301326343df202c71e02facb15e6424553b926cd9d30ca6d6445614e39ed298"
+    "lastmod": "2026-12-01",
+    "sha256": "1dc0b3b60c4d37dc146ca6df547b5fa734f405a14447377dabe9acb0e92e821a"
   },
   "https://trtledger.com/trt/massachusetts/braintree/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1602f29cf26e2a9e4a5a1879e7efd2a5905edcefdd18fd9f5d3b17e1c6cdabce"
+    "lastmod": "2026-12-01",
+    "sha256": "2d363a804abdd0e38c46ecdb8904a24050731d78dfcfecf14d0049ff0e964144"
   },
   "https://trtledger.com/trt/massachusetts/chestnut-hill/": {
-    "lastmod": "2026-11-30",
-    "sha256": "870b18d77ce9fd360afc489b87086e44c75bc75de5ea53140b2d25f70d06ff6b"
+    "lastmod": "2026-12-01",
+    "sha256": "8daadc03bb7f84541a8da42e7d7df37e3370918bed8e1709cb5ca3b5e51d1932"
   },
   "https://trtledger.com/trt/massachusetts/foxborough/": {
-    "lastmod": "2026-11-30",
-    "sha256": "21d39d77d70d807966de81b88a3266edc9c15d9bc7ff17ec4be9b4c1bf8157d5"
+    "lastmod": "2026-12-01",
+    "sha256": "18589b4e35d0831f1cef6727d84499291cfc697fb84bc1722ad6a76585051c6a"
   },
   "https://trtledger.com/trt/massachusetts/framingham/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7bf5b50a25b25a3f28eb267eb797d0cda524dc2ad50b3948a71d1d26c9159bd2"
+    "lastmod": "2026-12-01",
+    "sha256": "fbd4905b176554ea077805ea81ce304fdc80fde3e522b96b1b26da4124e22b73"
   },
   "https://trtledger.com/trt/massachusetts/medford/": {
-    "lastmod": "2026-11-30",
-    "sha256": "47ac15d2f1f548097d8bcf3333dcb1567e917bbedbe41fc5f0cb3f110b3498b1"
+    "lastmod": "2026-12-01",
+    "sha256": "0cd6bbecdc333ae911f2b894691e1bcf4d87cb3eece3a28c793a8cab0c92d19f"
   },
   "https://trtledger.com/trt/massachusetts/north-andover/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3dc953253c8175b7e0b909f943f6dfad5ba48f85e056649bfc7fbd3e58a23247"
+    "lastmod": "2026-12-01",
+    "sha256": "aac1bf8186bcdad3cb75bb21d32e739f3019bf7e6ebb9a75c7c3cace1b8d1af4"
   },
   "https://trtledger.com/trt/massachusetts/peabody/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2a1b0ef2205568576b6bbdf0f2105d853a7999499ec73ec5176b36939019eb60"
+    "lastmod": "2026-12-01",
+    "sha256": "fb66713cdc51620c4a4e5796a82bc2d95041fcd16b6397c67c2ab5edc4933c97"
   },
   "https://trtledger.com/trt/massachusetts/springfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1f2ce829c0a1bc76245abcfce5a76b5d7b8897b426dec9018fbb4fef05e7d80c"
+    "lastmod": "2026-12-01",
+    "sha256": "d30fef1a22d0757da9853b5e3a408f7ddebf66949c5123384334c04473a6cbb2"
   },
   "https://trtledger.com/trt/massachusetts/watertown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6f2bf22f9f1da69ca3f35dde8d713c5f38622416fb14fdcbba7fb4556e6933ee"
+    "lastmod": "2026-12-01",
+    "sha256": "90e0bd267f2407f8c318aaae80b2026c521f12cb4fd40621556feea56c585c00"
   },
   "https://trtledger.com/trt/massachusetts/worcester/": {
-    "lastmod": "2026-11-30",
-    "sha256": "711242fcfc742c06d7db0f9d6e9a7904b1af8fdeece522802367d9df0b64e2ec"
+    "lastmod": "2026-12-01",
+    "sha256": "e29f1a41fa5ee3dff0eed4f9607d622f391f3b5fc951bd9864da9981ecc5b890"
   },
   "https://trtledger.com/trt/michigan/": {
-    "lastmod": "2026-11-30",
-    "sha256": "04874ceb781294c595f7de77c184b078d86fae1a2ca644917defedca69eb67f7"
+    "lastmod": "2026-12-01",
+    "sha256": "45fa05e74d839c9bdfbd86513770724468baf7c7f3b6cc7319af0ce0f005dca3"
   },
   "https://trtledger.com/trt/michigan/ann-arbor/": {
-    "lastmod": "2026-11-30",
-    "sha256": "217a2476ef661b3286807d8bed577c8caad8af228ba4580fa76a307a08b548c3"
+    "lastmod": "2026-12-01",
+    "sha256": "b26fe908b720e9238b1e6a4b70bd7fcfdac538ca2c59f136b89c20e2161fecb5"
   },
   "https://trtledger.com/trt/michigan/bloomfield-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6e321d1c27f004862fb4ad54a8500f0eab1cbb2f71d8d493512ba4df7cab5a98"
+    "lastmod": "2026-12-01",
+    "sha256": "719b9900537fcb84d8d219479613be80f234ceb737c06f45e68b4cf5c0324525"
   },
   "https://trtledger.com/trt/michigan/brighton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1ab694b2bde74cf17e374871696f186551423ad2224c2733e00776d22430a3f4"
+    "lastmod": "2026-12-01",
+    "sha256": "b75cd7cba664914f1af76349f8bc5fe9a20d6e4dbfa14033b5a0e150b60d0857"
   },
   "https://trtledger.com/trt/michigan/dearborn/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1a1767ae9def73e083fbe7cd0f19f9f2342c72999fe0deea3c708cac8465ebcf"
+    "lastmod": "2026-12-01",
+    "sha256": "0782e324619058a7e05ec2e0cd397a9569fddd2b47db32a19afde39ca1bce9ce"
   },
   "https://trtledger.com/trt/michigan/detroit/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4bf522d0201a41da3f5ed9f1f4681345f2517776425fdf1b7e3275478d3e97ff"
+    "lastmod": "2026-12-01",
+    "sha256": "eea4d04263b964cf5f8be96ffe1fbe5b39d0932e5919943f1459781a0f79433f"
   },
   "https://trtledger.com/trt/michigan/grand-rapids/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f94e1b925042e9570ff602f41064797f7d85c5f8a1b84203f4836d5ed2a894cd"
+    "lastmod": "2026-12-01",
+    "sha256": "40b2310ae026d5bde0e9b1757118cdc56f62285f676526b3ae9fe20ca6cbe0a6"
   },
   "https://trtledger.com/trt/michigan/livonia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fb8b66aadbaefe75a1f75d6064ed569a777936c108fa07d53947379b5f2374f9"
+    "lastmod": "2026-12-01",
+    "sha256": "a3fe26730c1f0470097f41dffdfb3f42bdb202096b796fdd22a1cad00ebc5172"
   },
   "https://trtledger.com/trt/michigan/plymouth/": {
-    "lastmod": "2026-11-30",
-    "sha256": "36bf4e8a679ce75db22be18a4a781cfe9e3d6974b4feecadd557740e92df03be"
+    "lastmod": "2026-12-01",
+    "sha256": "5c7e047ce456421781b053ec23261d5a9211536422ff254f638ab697ab323156"
   },
   "https://trtledger.com/trt/michigan/rochester-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e949e55aca4f008bca50b10b94a864b29e53b063cc61fcfb30d504f93a387852"
+    "lastmod": "2026-12-01",
+    "sha256": "bddbf0e1f24b65c5fb4969091d6c59102de872a1342404322dd89fd5834fae4a"
   },
   "https://trtledger.com/trt/michigan/saginaw/": {
-    "lastmod": "2026-11-30",
-    "sha256": "53e63773dbe40228926a42fe0ff41beb6ccdff1ca7c4c06a706b0fccc803d86e"
+    "lastmod": "2026-12-01",
+    "sha256": "3f8a3b8406eacecbd72d7a0f105b085952f48f6b038f2b24dedd1dd467810a02"
   },
   "https://trtledger.com/trt/michigan/southfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f629c2492f0f30987f9822a0978ce4a35e81c3f844c056c0507e36b790f46b37"
+    "lastmod": "2026-12-01",
+    "sha256": "ddae571925c77761306a4511d3545932ae5fd20a79bd6a360523d2b30586968a"
   },
   "https://trtledger.com/trt/michigan/traverse-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ed582f6b406e029e8a12ab7efa5512ef1e172227b160fc6c077c070048d5c1e7"
+    "lastmod": "2026-12-01",
+    "sha256": "c0d8cbb50d29de9fef5121862d5e410ac4234ca08b9107ac9cdb988376a9a72e"
   },
   "https://trtledger.com/trt/michigan/troy/": {
-    "lastmod": "2026-11-30",
-    "sha256": "de078456befeb904ce1f20e6474cc0b5bb1a0e930aeae9f71f1bca43e733fd7a"
+    "lastmod": "2026-12-01",
+    "sha256": "ef561c085876c795df8f36180dccba692d76994f65f37102d273ca1ada9f977b"
   },
   "https://trtledger.com/trt/minnesota/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0e81d171e3d79cac6ee4b8bb92ee09dbaf4cf21c119a3b5f9f7239ab0d165320"
+    "lastmod": "2026-12-01",
+    "sha256": "643fdc43590665351ee9b7f0096470ff47072549e27a472f19fb514304cf1c8f"
   },
   "https://trtledger.com/trt/minnesota/eagan/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "dc9179cf1219d22099c121de51924a5d238ae4cb2451a4c1cb09ee64bf61a181"
   },
   "https://trtledger.com/trt/minnesota/edina/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "13390764bcc8714dd4162f38c4c4e15a91ae879e3b20a49b30a88b1a5ef2c386"
   },
   "https://trtledger.com/trt/minnesota/minneapolis/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "d7e4f734c162527a0579de5e55927056081f46d620ee7cf49c6daac0a7d62714"
   },
   "https://trtledger.com/trt/minnesota/minnetonka/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8438a36560519a55194031ad61626b5db30549b7a1d9cfd0ae9994b01563bcfe"
   },
   "https://trtledger.com/trt/mississippi/": {
-    "lastmod": "2026-11-30",
-    "sha256": "696d3e00c4bc98689d0ce8b74f155a9f511201e75a3d1c088dd9eed49f12a254"
+    "lastmod": "2026-12-01",
+    "sha256": "d0085a5a6aed4d5086b68c914d5091ebac1f09e861000c15599f737c5eb5af2c"
   },
   "https://trtledger.com/trt/mississippi/flowood/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "604890817b896d7f03d8e93616764a96d619eab1d063d60d7e0c10d2e189c415"
   },
   "https://trtledger.com/trt/mississippi/gulfport/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "e9650f43bdb59a5cadbacb40c056cee2842993f7924df5d118dbf8106908e882"
   },
   "https://trtledger.com/trt/mississippi/hattiesburg/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "f57f1956000f9bc4626a4dcc4e75e72f2837ceaf78aeb21d515f317a6345c7df"
   },
   "https://trtledger.com/trt/mississippi/jackson/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8a800e1e322e06b11075fa28ce7a0a96934d77d3871fec2406be35975db369a7"
   },
   "https://trtledger.com/trt/mississippi/olive-branch/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "474dd55f9ed7ef4ec3a48885209390a9a16907fbbbce82f1ba2dc6449bad4c11"
   },
   "https://trtledger.com/trt/mississippi/southaven/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "78534b8885bbb8aa1c483e2571216181e255630df17764f463e6f004377c1fcd"
   },
   "https://trtledger.com/trt/mississippi/tupelo/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b935fe33236ea48c39b0c23cfd3a211220345df0471bcaf9ffeb9d83fea19dc5"
   },
   "https://trtledger.com/trt/missouri/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4ba1aff7c9e0a8be44ec19ad3e399c2926c0ece83aee6a4c167a987f85dd35b5"
+    "lastmod": "2026-12-01",
+    "sha256": "fd69c50857c2369e5c1d2d59850c45913a47b4d303e9e8915404bb60da0db5d4"
   },
   "https://trtledger.com/trt/missouri/chesterfield/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "90b73adeee3426b9f3380545007005522cb807f8e17df040711687cfc07f63ad"
   },
   "https://trtledger.com/trt/missouri/columbia/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "cc31283ede11a36a24780b95f0a27280846edfb0d091f25aeb4011f1bdabf1b7"
   },
   "https://trtledger.com/trt/missouri/creve-coeur/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "161faa525de56f277ed422818c8193d13b72ce50a0aa214180351197e8481348"
   },
   "https://trtledger.com/trt/missouri/independence/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "bb5a2acc3ecbce65b4c9a0ff49419d5d20d313e8f523d8155e660df151865745"
   },
   "https://trtledger.com/trt/missouri/kansas-city/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "3fc52913dba8af1e51452f889a6a836abe6385aaf1ec178ca978d919c46db61c"
   },
   "https://trtledger.com/trt/missouri/lees-summit/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "edd60d5b474589076b9196bc59ed524972272f5d8385b5e03cd37331265d8e2d"
   },
   "https://trtledger.com/trt/missouri/saint-louis/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "a71706be4e69cc0a2381affbd7f95a6f96e0dc39fb03ec949932cef90971d750"
   },
   "https://trtledger.com/trt/missouri/springfield/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "616231b25848966c13cd1df10829f84f185a035ded4dc024f18e17128b13fd99"
   },
   "https://trtledger.com/trt/montana/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c5af55107654f3da4a9c13d47545b75cc7a93a6ca56c94ca42a4b7671ec1212b"
+    "lastmod": "2026-12-01",
+    "sha256": "f63c755bbb9680dcbc5b2bbd32d153f2320c045b9d100cf7435ecbb2f1b5867c"
   },
   "https://trtledger.com/trt/montana/billings/": {
-    "lastmod": "2026-11-30",
-    "sha256": "445902e89f1a8ad2c6707bdc9963eb294263e9a63258f14bcea6829d7d4a1c67"
+    "lastmod": "2026-12-01",
+    "sha256": "f451eb7368e166447b81916d22bc67b365478d3ecb529f24ead58eea33f89aed"
   },
   "https://trtledger.com/trt/montana/bozeman/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ac7a7437c99a554d2c36fa093fe2ecefe22351aba8c874f1b2b50272a4788433"
+    "lastmod": "2026-12-01",
+    "sha256": "9b4f80608e7f6ae8de3abd73cf8a6a8ac7beb1363a6fc38c1165eac651a54757"
   },
   "https://trtledger.com/trt/montana/helena/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5aa8dbf24f8ddad3cb26ea2babcadb604f25c7e0a64516649c5ec0bffa0d3f5d"
+    "lastmod": "2026-12-01",
+    "sha256": "6fc2c6452f5defbf80b7bb1d0f0bfe2b36631bd959f0f9405d3a481657427709"
   },
   "https://trtledger.com/trt/montana/kalispell/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cdee7db13a4153606f6b313ca60deea8703ceacfee789e10a09ea5397120b9d4"
+    "lastmod": "2026-12-01",
+    "sha256": "9b25b439926761221bd7ea9fe5e3adafe9fc294fb35b529202b5703c2eba29bf"
   },
   "https://trtledger.com/trt/montana/missoula/": {
-    "lastmod": "2026-11-30",
-    "sha256": "df677b30c39a684f21552d83367dd454e220d457ab8dba5c2a08c271a6e08bb1"
+    "lastmod": "2026-12-01",
+    "sha256": "78a1f79d55f25f11b5751ed28004b13c8abc7ee5056719a1a484a725965a2494"
   },
   "https://trtledger.com/trt/nebraska/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7287c8cb630b5fa1684f5705db53893cc5033d67001c7e105e8c7fc0348bdc55"
+    "lastmod": "2026-12-01",
+    "sha256": "586e15043a8734d1936521bdb44da4a823160ae68439c524c60569c083f64e4a"
   },
   "https://trtledger.com/trt/nebraska/lincoln/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9fde50b45063e503e08d53401d1d1ccfbab47530a22a6b2a96d0e3eee40da797"
+    "lastmod": "2026-12-01",
+    "sha256": "0a61fd4699aae12bf1bf94293f47dc3b23d6daef9cabc520f3887b13fbb3944f"
   },
   "https://trtledger.com/trt/nebraska/omaha/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2c66618c84d18c1ed2a494d539d275c7409f60703d513ee34a208447bb68430d"
+    "lastmod": "2026-12-01",
+    "sha256": "de46c82b9a8f6f720a2a91e18bad83d71986578daebb6baf71b96ec703ef48a4"
   },
   "https://trtledger.com/trt/nevada/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fc0d8abc4849ebe906abdf8bf22dc1d3d0a768be308833a2743887880b610e1b"
+    "lastmod": "2026-12-01",
+    "sha256": "e08af1527d8b70ee2d54d04a59b9adefa2af753c190f65e7f7c4b38826a07f21"
   },
   "https://trtledger.com/trt/nevada/henderson/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bf2e2e79b46ca5668b4c6429a9395e9e5fa855b7bb3cb34e33d8d9b3e5fb3228"
+    "lastmod": "2026-12-01",
+    "sha256": "deddb301550188f91cc47e5c28272cf166200f560010630e938f77c1d0dad644"
   },
   "https://trtledger.com/trt/nevada/las-vegas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "66a56b149c87c7113c651664e3a7626a45ddabc642fda2fecd09316580cb5a4e"
+    "lastmod": "2026-12-01",
+    "sha256": "edadea587a52999401db8b6eb06dd1b8ba94777447a4dcf5c2b255f8b248da68"
   },
   "https://trtledger.com/trt/nevada/reno/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6b5812f3b17e5476fc2322bcd70d5ea44141e9c6a80779c3304b888a81248bc8"
+    "lastmod": "2026-12-01",
+    "sha256": "01b5f380b6bc1a658c4ad8b938c40bb9626a3413b6027a4da0857a4609e81ef8"
   },
   "https://trtledger.com/trt/new-hampshire/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0e851b0bfe07cfbd5807b3465c4d60ab97d0a59f862d97016ffbf1e78526f916"
+    "lastmod": "2026-12-01",
+    "sha256": "0274703868b7281aba94e245eb5f64e9dc6d5e0327ceee40b08851313992f892"
   },
   "https://trtledger.com/trt/new-hampshire/concord/": {
-    "lastmod": "2026-11-30",
-    "sha256": "87bf3c7da6d3b4122ca170ff1ef419c7226aeb5c5492133292d67639197ed632"
+    "lastmod": "2026-12-01",
+    "sha256": "065bd7c834f4413b106c53eb469c7d35a46072f12ff67096e199b79be04e9ed5"
   },
   "https://trtledger.com/trt/new-hampshire/dover/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c4717392f43a6352cd742b84722dfe7a6ec0a533a8fc55e541a5745a6f5eff73"
+    "lastmod": "2026-12-01",
+    "sha256": "7db56c49f50f8b698c2fa9f806772164b56763917e4d02a7b66a1db79bb551df"
   },
   "https://trtledger.com/trt/new-hampshire/manchester/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a4aa251b857fdf04c81d4497546f7f881ac4a2165b66d7ecefbd68017aa0517c"
+    "lastmod": "2026-12-01",
+    "sha256": "bc67761e60cf6c119631735c0295a3c57c02d57fd7af0ae3cf9a764fc9466406"
   },
   "https://trtledger.com/trt/new-hampshire/nashua/": {
-    "lastmod": "2026-11-30",
-    "sha256": "30d76d3a3f667c03efaecc1485d9023e1735e2afe2ef765e265223cca471da35"
+    "lastmod": "2026-12-01",
+    "sha256": "3aed7951a263718f4ccefc01aa485caac1f1abadc79e8c11579bc0b20f1548ea"
   },
   "https://trtledger.com/trt/new-hampshire/salem/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f51254dec1cdfb73ce94c7913caeada5f9f2b4edbd6668398214b47341984582"
+    "lastmod": "2026-12-01",
+    "sha256": "96522b15ac9dc69ccdda3339b16a1101957c5f495dd9c51dd46d6785463153cf"
   },
   "https://trtledger.com/trt/new-jersey/": {
-    "lastmod": "2026-11-30",
-    "sha256": "187cafae7ac5067ed592dcdbcd8636e5be452b3f242c83669953aca2a59b7994"
+    "lastmod": "2026-12-01",
+    "sha256": "4cd50f836742d29f736bca1133c5df3b3f82e4cb90cbaeeafbe69f76f13ecede"
   },
   "https://trtledger.com/trt/new-jersey/bridgewater/": {
-    "lastmod": "2026-11-30",
-    "sha256": "08f9d025f07e2b18679af6df988a18ceea6e1fa974167d2324d824fd6ad697db"
+    "lastmod": "2026-12-01",
+    "sha256": "e96d31ac94bc3405762f28d36bedbb360e664f96b93776f3fdc2f57354f1f975"
   },
   "https://trtledger.com/trt/new-jersey/cherry-hill/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0bd3140b10698f4561f68b8e1914cef5c7d4d07b7d11fb3d799e3791079f0026"
+    "lastmod": "2026-12-01",
+    "sha256": "6cb5ce401e0818438f99c4f5d2d2d8629dd61fa9497d00406a339263a5cb57a3"
   },
   "https://trtledger.com/trt/new-jersey/east-brunswick/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f2a021b65e93bc75c3b345e5991506b8e22ef7eb89793c4034d8c3ece5142731"
+    "lastmod": "2026-12-01",
+    "sha256": "2c87998efa68b4a21d1f80eee8071234952cd86d0cb8f56d55d65a6ac05cfe2e"
   },
   "https://trtledger.com/trt/new-jersey/edison/": {
-    "lastmod": "2026-11-30",
-    "sha256": "951cdde16326b6ac5d6116d4db628fcc3dd4189407f6425a1d9f67e1d0e9f82f"
+    "lastmod": "2026-12-01",
+    "sha256": "41b2fdb2fae649c0629ed200efbf77dc8cd90ebce42f292f05cef2396c68c1a4"
   },
   "https://trtledger.com/trt/new-jersey/egg-harbor-township/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7914e4e33a5c589adc17192410d964d276a4feaa5cc17509c063c6e09236746b"
+    "lastmod": "2026-12-01",
+    "sha256": "e91f2e58d75b27101ea0c1c5636cf0c24d87bcb4789e8bd3a40e7530577514df"
   },
   "https://trtledger.com/trt/new-jersey/englewood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "400522338740563e680a7e05043b55706bb038c23cd8edc792fa6bb9d14009d0"
+    "lastmod": "2026-12-01",
+    "sha256": "f0eeb95695629b3a096932d881ae439268603a7b00d840e4727d38d174a6373f"
   },
   "https://trtledger.com/trt/new-jersey/fair-lawn/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f70784b7ec1e889e56aa0bbdd1bd775d636591ecb7ba98b153513d314fb1a103"
+    "lastmod": "2026-12-01",
+    "sha256": "de70aadca8f92aba1bcac515cbd48d2f6da780241d24822046296e167995b158"
   },
   "https://trtledger.com/trt/new-jersey/flemington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "90538a32cab20c9bb2a4959e8e965d28e5261376606c812a088da4e7d832e9e0"
+    "lastmod": "2026-12-01",
+    "sha256": "eb36a3390ea39a8642bc99b9b7127a81b32f69d08829caa3d6668520177baf22"
   },
   "https://trtledger.com/trt/new-jersey/hackensack/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1af0dd72b1407479a4844744d3d27a06292f8404f7500fead6aa9b5528889a20"
+    "lastmod": "2026-12-01",
+    "sha256": "b5b5582e18f58f7ca118b6cfd2cf131932f5831185c3095561bafbb0094b9931"
   },
   "https://trtledger.com/trt/new-jersey/holmdel/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b175eed3d6c08ecbc299c24d638495d194b4e4212a64428180e685b612922faf"
+    "lastmod": "2026-12-01",
+    "sha256": "833ba71ba479bd41ef5a7610619b0582e8e5b95abd5a516bf66592d04385424d"
   },
   "https://trtledger.com/trt/new-jersey/jersey-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "db434f00fd10eae65cb4610359780a20d6ce2fd3b6f3e7d81215a50ef500ab92"
+    "lastmod": "2026-12-01",
+    "sha256": "1836f195861d205b97c6e70969c7d8f6ee6251c101942c39025227adb1ea774c"
   },
   "https://trtledger.com/trt/new-jersey/marlton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b30d323046487d60bc0e71cdc61a469b31cce799ea5fcd9418dc2b064dc60177"
+    "lastmod": "2026-12-01",
+    "sha256": "d098f383a1d3817e2be4c40ef356195379137e69387daf67ec6f3529111d45e7"
   },
   "https://trtledger.com/trt/new-jersey/morristown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "de67a4fcb6cfa95b4edf04fb4293ca76007c25c67ffb2f4832a3b06c3fb18dd7"
+    "lastmod": "2026-12-01",
+    "sha256": "f0b82c918b4e67414f9cd5f08d75093bcf5d6a3ee33374e1faba6f52d2961b95"
   },
   "https://trtledger.com/trt/new-jersey/new-brunswick/": {
-    "lastmod": "2026-11-30",
-    "sha256": "773c7062905fe1ee6eedb9402050b5f1a2d39c48be626aa0171da40e0b8287b0"
+    "lastmod": "2026-12-01",
+    "sha256": "28eb2fe934882ca294489293110d3b53d7318b56cc900a8536380f5d6c28881c"
   },
   "https://trtledger.com/trt/new-jersey/newark/": {
-    "lastmod": "2026-11-30",
-    "sha256": "81c713d28547c3b1a7d944646432f564a34504622d549bfc638bf306d122136a"
+    "lastmod": "2026-12-01",
+    "sha256": "71a4531f824e5c8a7fc8c586cad4ba66783e133c127f456d4bd554ecb9d5d860"
   },
   "https://trtledger.com/trt/new-jersey/north-bergen/": {
-    "lastmod": "2026-11-30",
-    "sha256": "564cc34fb2c25150f67b913360e6e64c7d57e6ad56373d0f4e922a2d5eab04d4"
+    "lastmod": "2026-12-01",
+    "sha256": "8b9e3714a5271889a42e5f3e7724bfe9d2be74a4c4df0e324510373f5cc73adc"
   },
   "https://trtledger.com/trt/new-jersey/paramus/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f7330903af484deb870e20984d1d8322ec98f60d742b787765e22e6199e9c6f2"
+    "lastmod": "2026-12-01",
+    "sha256": "9c8e15186627ea97457c1eba2705b9e6db5e8a746cb0cb9af4d80bca0f2ccd2e"
   },
   "https://trtledger.com/trt/new-jersey/princeton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f494e699d0d6e535f6191a29f7b0c22f1374619d2623252e646970644c9e1915"
+    "lastmod": "2026-12-01",
+    "sha256": "f2428f24458fb64c576810e20c9da2c883116806c5e39a1c25c881dee9625229"
   },
   "https://trtledger.com/trt/new-jersey/succasunna/": {
-    "lastmod": "2026-11-30",
-    "sha256": "345aedee07e14ee29fa9b5605077006935640f98efd6b5a9805b8c6ac25cfad5"
+    "lastmod": "2026-12-01",
+    "sha256": "47bc9513ede33263ede1694a4ef6afba3d9e7f64f14e0be6a063ab6884ef12ff"
   },
   "https://trtledger.com/trt/new-jersey/toms-river/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2b35f596f7a36b25f962e24bee515193a5bf5b6ee797f5e2eccb13cb5d99f169"
+    "lastmod": "2026-12-01",
+    "sha256": "ec928a97ea54290276b01e034ad60909713f2123490ea08835bb38a00fc0ed1f"
   },
   "https://trtledger.com/trt/new-jersey/voorhees/": {
-    "lastmod": "2026-11-30",
-    "sha256": "198d0ac7e11aabe703aa3414b549b490102b5a914838e12c963ce26a4740ec2b"
+    "lastmod": "2026-12-01",
+    "sha256": "fc80ff78d7f1798d73e895f21f01cd0ea9e9e769e7c733753ad5ce8c83007792"
   },
   "https://trtledger.com/trt/new-jersey/west-orange/": {
-    "lastmod": "2026-11-30",
-    "sha256": "bac9af4f69f1d8d8981b91e3eda8b5d10b09cf64ebcd25c7f093d7e1963f1d53"
+    "lastmod": "2026-12-01",
+    "sha256": "475e1e2ef456214fadea5b617b68e8e27a1fe27e250723632df217adec1117ff"
   },
   "https://trtledger.com/trt/new-mexico/": {
-    "lastmod": "2026-11-30",
-    "sha256": "efbb4553b4fd070375487ca79b9c54a864e06bb1c1bae2c2c095360b0df933f1"
+    "lastmod": "2026-12-01",
+    "sha256": "f470b8308091cb32f6621b84541da2c470f5fe1033aef6e6a62236be3f0b852e"
   },
   "https://trtledger.com/trt/new-mexico/albuquerque/": {
-    "lastmod": "2026-11-30",
-    "sha256": "272a223f08008d3b6c3f70edb25892f6c1a5eb9c527f3e2d9fb6e0ec2707c859"
+    "lastmod": "2026-12-01",
+    "sha256": "f74aed61a58f76af370f111026d5ddf23cd155b8aaa7dfddda72437d55450e15"
   },
   "https://trtledger.com/trt/new-mexico/las-cruces/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a8e57c7a54a6cd3418cffaec0516b4661748ff550fe3657eb731c50d88d70a4b"
+    "lastmod": "2026-12-01",
+    "sha256": "392a66df5f0a15639d994e8d1e2a71d1c6f59de70353bf211c09e6031d972d64"
   },
   "https://trtledger.com/trt/new-york/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dbbfadacd7deae64c8dae41536094fc8c838141fea2572945e5901b0963bcdd2"
+    "lastmod": "2026-12-01",
+    "sha256": "250c2257ccf43af7b71694ad7dcc71c13d3a79a51ad17fc11482ddf4b5b78ef1"
   },
   "https://trtledger.com/trt/new-york/albany/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9e7d7135a0980054f926676584053bf37a76abb395b593f76da18880780bf491"
+    "lastmod": "2026-12-01",
+    "sha256": "91c8804d509c9a58a2737a3cf731d44c6c460dcf5d8c68a9820faacc83a9c1fc"
   },
   "https://trtledger.com/trt/new-york/astoria/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dd8a50e9b239f09e1eea495dde3191aac5ac4fd28ba41aa8cacd674c7fa0fe00"
+    "lastmod": "2026-12-01",
+    "sha256": "f0c9c072f487ec1d0b1f77225f311719e373f7d8154885692ddc99c3e168a011"
   },
   "https://trtledger.com/trt/new-york/bronx/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d0b1db7776c92d8f93276c23ea5ef251971d71f130ecf2b7d5e0f237af06a06a"
+    "lastmod": "2026-12-01",
+    "sha256": "8cd1df202e9f8ae2377b9f6f765c8c8ff6fbb54142f04826023863788b4e1a99"
   },
   "https://trtledger.com/trt/new-york/brooklyn/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4ba7910500ed6b16506be1244fafe30816103b93afea34cc360d2896e99a94f0"
+    "lastmod": "2026-12-01",
+    "sha256": "d384f77d079b35e1f13a7e821b41968cf2a906935655513a112f3f95003742d8"
   },
   "https://trtledger.com/trt/new-york/buffalo/": {
-    "lastmod": "2026-11-30",
-    "sha256": "61ba69f220a1ae9e56995b483a68fe29e335ebc641d275faf2ff44e4cb13088f"
+    "lastmod": "2026-12-01",
+    "sha256": "55e290d9aff2124914080e8b354a43ab87cf2672f4e4ed7879edd4936d18853a"
   },
   "https://trtledger.com/trt/new-york/flushing/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2e9deea03d4261c9159bb069c9c1932522cdf5d7f8514c35ffb8064f171eb440"
+    "lastmod": "2026-12-01",
+    "sha256": "df16e05ddd8a0a0e96aaa3e117a19af4e8b659edf4eab084c6a744455f4fe061"
   },
   "https://trtledger.com/trt/new-york/forest-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "178110cd59b1b0e73d22380046c0629e0074579a1352cf41bf9c7bd28d1602a1"
+    "lastmod": "2026-12-01",
+    "sha256": "84b3008af06c3da0326f9351152db18ddc6a0ccb15cc081bbc3b9c90ad931365"
   },
   "https://trtledger.com/trt/new-york/garden-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1e361b6bd17c64c4262730b5ee711b599bb4e9c24e5f0a294d56e888fbeff8d6"
+    "lastmod": "2026-12-01",
+    "sha256": "9393f23d199dd3449ddcfc63a560b90812b5d8faae0ff85a433cbb23ea1d5f2b"
   },
   "https://trtledger.com/trt/new-york/great-neck/": {
-    "lastmod": "2026-11-30",
-    "sha256": "453fd5569fbc7d1a70b54aedd31256d2145e8890423242c4a0e774b25d6fe3e3"
+    "lastmod": "2026-12-01",
+    "sha256": "22a608046b9c260f668f8422ab262b38977b37c5b274492db8d611daa5163e21"
   },
   "https://trtledger.com/trt/new-york/new-hyde-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c4e861390b3a06c2d77979967f87d8b0269c771678d83d733c98db7e25265fdb"
+    "lastmod": "2026-12-01",
+    "sha256": "1d7546264af94cda5257dca12acc45f898fbc219b005b36d6fdb27dd06da801e"
   },
   "https://trtledger.com/trt/new-york/new-rochelle/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7b4c10a862ed8f9ff82440fdca01d2fc1021972d7df1e643fd51bdb5ee66e862"
+    "lastmod": "2026-12-01",
+    "sha256": "176f54c67eab97cb892f0d83afe9ef5ffa860ce7037dee584f1aa83d4f3aaea5"
   },
   "https://trtledger.com/trt/new-york/new-york/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ec103199942999725bc1fab1cf15ddee70fad200102d42d51bb5caea55a639d6"
+    "lastmod": "2026-12-01",
+    "sha256": "f1206847d499a995fd3828f65271394aac1adab5d51788ef4c9f2b0ff4535688"
   },
   "https://trtledger.com/trt/new-york/rego-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fc874c4c9e73659774321fbebc007b0dab6b59ac5d5bb6e66519a0dbb57ea7ae"
+    "lastmod": "2026-12-01",
+    "sha256": "eb3e79aea267c6eb367c8f0b36e88d0e96e3b36f1c6b9d626d2b5b6735c0e26d"
   },
   "https://trtledger.com/trt/new-york/rochester/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8535825372bf95422b583c6b5cb82eb3d5b99274d7d4f1442b33619a3bebef32"
+    "lastmod": "2026-12-01",
+    "sha256": "b2f84055d22f4471a29fb2285e1d09400677da8975885928fcef79a7201c44d8"
   },
   "https://trtledger.com/trt/new-york/staten-island/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a3fc20e80b97f47f83d810844f590625045c6932d5c2f1f60412d9450ea56c39"
+    "lastmod": "2026-12-01",
+    "sha256": "401dccadf487e245c01d3c0474934824aa0404a243fc2e9fb5a0e4f4ea24de7b"
   },
   "https://trtledger.com/trt/new-york/stony-brook/": {
-    "lastmod": "2026-11-30",
-    "sha256": "221e6cb62e540ff72643da6a11dfc28ee9ddd4361837e6d6c50bfa581d7b9b9b"
+    "lastmod": "2026-12-01",
+    "sha256": "8892f058bb43460b5e63f389398d1129373d2ab8d43fc915e3e2597fb12f0df2"
   },
   "https://trtledger.com/trt/new-york/syracuse/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ff1c7c941081ecae87e956e506f76a649a71400374dc87cfc5d103b0d3487abc"
+    "lastmod": "2026-12-01",
+    "sha256": "ccf3c395636d655df459c283ab7ca82056b2976554af6c0d3cfb470d2bd53beb"
   },
   "https://trtledger.com/trt/new-york/west-nyack/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4b3dbe6b8dfbfedb1d8cf4960e05356df05c302e12c1a440104a30a4d28e749f"
+    "lastmod": "2026-12-01",
+    "sha256": "62bca2b7c3ef5cc86c28e1a03cf7e7dd8455e8ae65d02a78a141a7ab10295a92"
   },
   "https://trtledger.com/trt/new-york/white-plains/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b20a8f185621c3205555ad9d31bb24ad6d8c80851c891c974d032a707d9e6f63"
+    "lastmod": "2026-12-01",
+    "sha256": "298c134386ef7b362db44ee592fe10220e482ab10306ae55d8279ea1436c5963"
   },
   "https://trtledger.com/trt/new-york/williamsville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c1cf4cbda6130a7e8163fd1f51e49437a9503f14162335d7689a4f90dc1a142d"
+    "lastmod": "2026-12-01",
+    "sha256": "f839ae93460240a661d343ac97c03a54b584a214126b179a9a9e5b3f0be469ba"
   },
   "https://trtledger.com/trt/new-york/yonkers/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ef3fa678e6bcb646721aea8685c72d571f528d41af38abf70f997edeaf84b7ee"
+    "lastmod": "2026-12-01",
+    "sha256": "8ee30bab7f8fe46faae1f3dcd5da8e723f35886c96f2e097f6b63c9e44353423"
   },
   "https://trtledger.com/trt/north-carolina/": {
-    "lastmod": "2026-11-30",
-    "sha256": "41f2aa6bcf6399dd8b899c58ced8ba07cd60e1bafc1151ee19e58c3045ae500f"
+    "lastmod": "2026-12-01",
+    "sha256": "dae4621784718ceacb17ac3c7953908036e708a58d7526e3b77b8c6a94b5cf5f"
   },
   "https://trtledger.com/trt/north-carolina/asheville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "0731a3ff190cbd72708f9e491ff304fcb2863bbb6803f0651e699028b632b865"
   },
   "https://trtledger.com/trt/north-carolina/burlington/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "7b860df44d009dd8a767dae36809f69d45a9656b4a3b5c8e2ae8179107db0558"
   },
   "https://trtledger.com/trt/north-carolina/cary/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "876876c468ed9eed15e048bbfd6f9b6f75cef097d99f69fda6d1e7a0607a5d63"
   },
   "https://trtledger.com/trt/north-carolina/chapel-hill/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "2fb18083741a35d1880ffc92275a675660123924c8f7cdd65fff9878be66031c"
   },
   "https://trtledger.com/trt/north-carolina/charlotte/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "5f666e9a4890dd73746aeb61698a5ca3d3777ba4521036bca2b1a548526d5ae9"
   },
   "https://trtledger.com/trt/north-carolina/clayton/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "550a75b38eb14be76b00ce5f6913798941990c89f29c617e02e5b2b56c6d1784"
   },
   "https://trtledger.com/trt/north-carolina/durham/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "f9428b879175fb39f43afcf66032898375d8c8ee76fc0a43ee2fa58ef5988afe"
   },
   "https://trtledger.com/trt/north-carolina/fayetteville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "476b0deffc492a1f36ed7860a98240a8f7d628555afecf721a3761c65cb57af4"
   },
   "https://trtledger.com/trt/north-carolina/greensboro/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "120a9fc0f7667edd674b81ec51b5f993bf1aa8b0ff8c5e0626a82697cbe1850d"
   },
   "https://trtledger.com/trt/north-carolina/hickory/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "1d653d6f7217beb20084da84f967e0a473044fb336bc414f8c760606316ad3a2"
   },
   "https://trtledger.com/trt/north-carolina/high-point/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "e738625ab8774092f18cb745da0f2f9f42b5b4df70c909404459e72a614a0757"
   },
   "https://trtledger.com/trt/north-carolina/matthews/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b9c7701db1a44ec5a9730d7de3ac1b3ef6fb33e73817cbb1a4500fa9be47a651"
   },
   "https://trtledger.com/trt/north-carolina/raleigh/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "fd22e5454bdd4733d529b5247c0e11fa82fea79b1a904ec1be98fd683963f89c"
   },
   "https://trtledger.com/trt/north-carolina/wilmington/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "f58991d091b776fb347375d895455dd24987c5248bd88fd6ef7fff4a4a8abe9f"
   },
   "https://trtledger.com/trt/north-carolina/winston-salem/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "9c8de26970525e482d5ebb6eec85c757374f1e0262e952a19c695b7df2c769b6"
   },
   "https://trtledger.com/trt/north-dakota/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4941d48036bd42981fcc9f2b2c7ce27fb026926efd387061f7877a0e66e7c6d0"
+    "lastmod": "2026-12-01",
+    "sha256": "9b4066669cf26c1ebbb2289f46ce2bb5ae76b76831685842ca8e2a776e44d1f5"
   },
   "https://trtledger.com/trt/north-dakota/fargo/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "352f5b316683026598496f582ebddf9042b821e9dedd8f262d38fc1c72e31576"
   },
   "https://trtledger.com/trt/ohio/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0ad886f4fa21362dbd8c199e1cc45d64652a0c097e41977185762bd378ff7777"
+    "lastmod": "2026-12-01",
+    "sha256": "f7fd8d2864ecc95d8bf12faeabfcc21b4bec29a6f2bd2fb454b2abd8a6c88761"
   },
   "https://trtledger.com/trt/ohio/akron/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e7a052e97ec524f064759342f457524286815cd8dd14da39f5b5260f3e40b593"
+    "lastmod": "2026-12-01",
+    "sha256": "910518abd7cfac470b4e06d80d65c28e1a9a8269ebe236d635076a0241d5d1a9"
   },
   "https://trtledger.com/trt/ohio/beachwood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a36b39353096a5b7d6c9219e79a33c2ad5714593118141c2e72977d6dad2d964"
+    "lastmod": "2026-12-01",
+    "sha256": "ee3a7a2d8c85e868e76c144ccd6de9c78416b78e411e25273a026b99b971b69b"
   },
   "https://trtledger.com/trt/ohio/canton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9b088a4340752c593648193cbc4858187216fe29769b46cbfd01c496ace33ecf"
+    "lastmod": "2026-12-01",
+    "sha256": "2d4120ac14e4146e47646d982eb0ffbfca3b79bb2f97937df7c9d1906fddbb11"
   },
   "https://trtledger.com/trt/ohio/cincinnati/": {
-    "lastmod": "2026-11-30",
-    "sha256": "359c8deba8afde7449015d45485dca1d6429ce3c214281e5211a43164253c2f6"
+    "lastmod": "2026-12-01",
+    "sha256": "8c1531d3e5d5e374e2ae1af8cac181324eb03a43f423da69226654ea40b627a4"
   },
   "https://trtledger.com/trt/ohio/cleveland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "852993c2f0ef8d030e302c0af32c9d4a99d022e7e66c273126a7ac296f1a0af3"
+    "lastmod": "2026-12-01",
+    "sha256": "87e8b002e39a53a2b1dd95563ef7c4c4b90cfe0b62b9b3bbabd4e770cb027e73"
   },
   "https://trtledger.com/trt/ohio/columbus/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c6ef349124cb924790b0fd0314e81944fa8ec33def3dff724441a6c5854d1e90"
+    "lastmod": "2026-12-01",
+    "sha256": "1605ef44d7bbd14615e40a3b6504b767c077eec7b677f8203410f6c94f38cc6a"
   },
   "https://trtledger.com/trt/ohio/dayton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "82282d9f93c5df96f76f42760e25973f45aa04f64f3ae7ebb397a6977a725158"
+    "lastmod": "2026-12-01",
+    "sha256": "9cb709bd77789025163f233b6752fdfc21f757747fe6cdd652e77dd3d5748c90"
   },
   "https://trtledger.com/trt/ohio/dublin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dc975536d5e78dc47a52881935c379728d22bde7391aa62a132a1282d2e9bda5"
+    "lastmod": "2026-12-01",
+    "sha256": "6e805688e105e5e2ab3c2ec6b7fa7cabc9218b1d8c2073e3f344266056c950d8"
   },
   "https://trtledger.com/trt/ohio/fairlawn/": {
-    "lastmod": "2026-11-30",
-    "sha256": "394ea3503356de375d57f02942122f21731659f68402dc87c16ac9f5ec211d78"
+    "lastmod": "2026-12-01",
+    "sha256": "a9a5689399b8049762eb790a5a67bf8abe46b8524e89597d4d9e8aaccdc90474"
   },
   "https://trtledger.com/trt/ohio/hilliard/": {
-    "lastmod": "2026-11-30",
-    "sha256": "40d46da7f4e8b23383c8c8835f1f49b65298b7d579216ab6cb2678f0087c5e6b"
+    "lastmod": "2026-12-01",
+    "sha256": "3712d7eb207fb3cedaf2f71f4aff5316ef0c9180902697db2091c14387546423"
   },
   "https://trtledger.com/trt/ohio/hudson/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3ede3a6c1672a545387e4cb321b24f48a7d31007264dcde4ed88f87b84b60399"
+    "lastmod": "2026-12-01",
+    "sha256": "666f29de69b5a9a48295dd25ca7a34a7f05ef471d3143f0df0deaf2b96ac5666"
   },
   "https://trtledger.com/trt/ohio/maineville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f763f9cc7ae87cca535bf348dcd9487e51e7474fda08cb2bb7403da23bc2f78a"
+    "lastmod": "2026-12-01",
+    "sha256": "deab9f211e42d25216a8fba2da16b96c535fe29639ed47e3a7400df18640627f"
   },
   "https://trtledger.com/trt/ohio/mason/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a1b02e5109a050f0db43fb0e1be755490733f890b2e700c39e6cfef562b94e96"
+    "lastmod": "2026-12-01",
+    "sha256": "c9e3f33a265f5059ada607b8ffb1f193a79d3b4a6bd8df8a74c9604d70ff0c57"
   },
   "https://trtledger.com/trt/ohio/parma/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4f9b6629957c9538cac00cbea9552dc6f7e1776c0eeb5f68fdfaae5c34cbb0f8"
+    "lastmod": "2026-12-01",
+    "sha256": "028063990043523c9f3db5fbcb473924c8ee658595997b3ce3377124edf356ef"
   },
   "https://trtledger.com/trt/ohio/pickerington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cca8d4e2f493dd3269fea611c2c16a5fdf1e13bb86259119e2544df0cb9695a8"
+    "lastmod": "2026-12-01",
+    "sha256": "95e47c55f0daadb5337f25f90d472a8382b218f3090176d7d6cdc808be6715eb"
   },
   "https://trtledger.com/trt/ohio/solon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "045af62bada88a9327d3b038b1945422520b01b7d987cf3b80c9682dbb313f8c"
+    "lastmod": "2026-12-01",
+    "sha256": "5ed61265a37f5a40c27b4831cff7b52e62554189bd8461103a2e3dadb04fe416"
   },
   "https://trtledger.com/trt/ohio/toledo/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7716761aada49b41373c07acaf6a1c1e33d0cc5f4f0f58142ed3a1d24dee3b94"
+    "lastmod": "2026-12-01",
+    "sha256": "f2c86f04dda608f558ab458e8f188e5cc23a8a03554d93f4b88f369142adfd47"
   },
   "https://trtledger.com/trt/ohio/westerville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5eeff00a3bb87eef1d2e7147941b6666b7c2433d53dbc2b8fc537de3c87ed64d"
+    "lastmod": "2026-12-01",
+    "sha256": "1403e15fde92444a272366688d44463809f07457a5bf5e39a02b7c1e8e567e96"
   },
   "https://trtledger.com/trt/oklahoma/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9a972f8cbe593e235d38a1a34ace44ca34466b4c2615bc5266e4047a2a8b5037"
+    "lastmod": "2026-12-01",
+    "sha256": "d846c0acf46fea01e37295f6df86f629979378937f0967d6667f06d0cda255bf"
   },
   "https://trtledger.com/trt/oklahoma/edmond/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "8609b5463081b0ec9b1ebbd69739b401a807aea7e23f6adde600f18e13d1e0bc"
   },
   "https://trtledger.com/trt/oklahoma/norman/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b39b194287786d650d9d86abdbb34ec3f909f5150b35ed7e10184dac05826f78"
   },
   "https://trtledger.com/trt/oklahoma/oklahoma-city/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "05d614dc8c6762923e74cdadb1bc4a71fbd06c9be6edc5090c89f19ac507f76a"
   },
   "https://trtledger.com/trt/oklahoma/tulsa/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "9fbaa03f19776da843e8e9c3021bcab6a6096d8ca7ea722e97bc4ef225ce5ee6"
   },
   "https://trtledger.com/trt/oregon/": {
-    "lastmod": "2026-11-30",
-    "sha256": "972c1d8cde7c2e05433508209a9b514b08b08f92fc4f44fe8f6c9e2228c5b2af"
+    "lastmod": "2026-12-01",
+    "sha256": "e3c59d7c315cdf368ae2d1a5fb114e7dff9c183256b712d38c1c3d3992144ce0"
   },
   "https://trtledger.com/trt/oregon/bend/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3f5fbcf3e509ee50b5e9b38aa53b9a3fa1b46328631c031a87552f3f11ad6806"
+    "lastmod": "2026-12-01",
+    "sha256": "236900dba48127d66db25061c42b8cbb88b8cbdad0f92365380ea59581ce9c6c"
   },
   "https://trtledger.com/trt/oregon/eugene/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6343f43436bc6476c373ba4db5ad0ae772de0f63f1e0632808bb94762f2196f4"
+    "lastmod": "2026-12-01",
+    "sha256": "c878001af8e157b014d80eecaa0c7b0b1c41d0b7104c5751f075719ba4536f0f"
   },
   "https://trtledger.com/trt/oregon/portland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "51b50c95bc9cb37f42f18ba82b41590697e84b1a652bcd4e5945122d801ca1af"
+    "lastmod": "2026-12-01",
+    "sha256": "b7a46f03be21704afda07ae3aa8382a9d09e4a4c5ab662f1906a96137cf9c7e3"
   },
   "https://trtledger.com/trt/oregon/tualatin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7777485fdd0754b41d9cb2a5a523fadf097a26692343401eb4dca05fd30a617b"
+    "lastmod": "2026-12-01",
+    "sha256": "9047459adfcceaa2a918d74b786d793fc6107d0fa6e123f17edaa303600b5952"
   },
   "https://trtledger.com/trt/pennsylvania/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0969b74f662cee2eec278933079e3bd67ee7dcaf060f0d70de41b06afccc9650"
+    "lastmod": "2026-12-01",
+    "sha256": "350ca54f4305ea1a978713ad23f53410e21c3dcac0325c29eb8ed0afb757d766"
   },
   "https://trtledger.com/trt/pennsylvania/allentown/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "469954c7849a02c290de80c07d43620fe0c595f45aa90bd9eaf88de66f5b3488"
   },
   "https://trtledger.com/trt/pennsylvania/bethlehem/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "5b729fedd3489d4656b1ec0eaabf80de93edba95f6c3797176d7eaa5f44d79c5"
   },
   "https://trtledger.com/trt/pennsylvania/erie/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "90abcedab34da81de0eea82e550ed48b27e63a824fd7dd0ca1445062a1fa2087"
   },
   "https://trtledger.com/trt/pennsylvania/exton/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "3fd847abbc68f029f8e7835640ad433f8ab1e94b5e3dce942740d4e766ca20b7"
   },
   "https://trtledger.com/trt/pennsylvania/harrisburg/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "682f04e5076124c367deff11a2a239528ce4ed2f76ae8cec3d98545c4ec56ddc"
   },
   "https://trtledger.com/trt/pennsylvania/king-of-prussia/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "4eb89e324cf79166dc4d8baec90e985fc51f252b5e91900e0ce28d395ee1e6e0"
   },
   "https://trtledger.com/trt/pennsylvania/kingston/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "95b79bec1de022d379f6e6bbf0a76f11e88aa106b92ce82cabce42872b459fde"
   },
   "https://trtledger.com/trt/pennsylvania/lancaster/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "fdbafb8c3ab92c89f0c9481e433024cb175cc412a7124f3823f25487612f0270"
   },
   "https://trtledger.com/trt/pennsylvania/langhorne/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b3bce00480796a8527d06a839b77916a9d527bff2de7e27870ddd11e899232cf"
   },
   "https://trtledger.com/trt/pennsylvania/mechanicsburg/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "47bff72e01edcecb10cb0bfa76adee9398401bac9da48ab6a83902c09a479947"
   },
   "https://trtledger.com/trt/pennsylvania/media/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b68ed7d02ce7852d15e2b439c3f2dc05b2932f08db99af01f8524722cda61080"
   },
   "https://trtledger.com/trt/pennsylvania/newtown/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "03fa2152017daf05a13107231b7eefc1a4a922b281ebd4d97f2a72b92abd169a"
   },
   "https://trtledger.com/trt/pennsylvania/philadelphia/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "abb23fd15cd4072355d901da7477fb680013e08ae51fbb6a7594f69ea7368c93"
   },
   "https://trtledger.com/trt/pennsylvania/pittsburgh/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "ec77dac85f0b258ef995d197efe879942dcbce90a38da0e2b551bf84e6dcc3ad"
   },
   "https://trtledger.com/trt/pennsylvania/wexford/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "626db154259a4fdd6429e5202bcb3bc0c15acb63a600ab8e204681d5523e4f45"
   },
   "https://trtledger.com/trt/rhode-island/": {
-    "lastmod": "2026-11-30",
-    "sha256": "410a76670b2556c963170b00fccdfd23677005327fbe6af043ca8b5997f9ded8"
+    "lastmod": "2026-12-01",
+    "sha256": "fc6aa4464c46080815f0d45b54c6e4cbe369cc2db6902efde6cf8bbd86080cff"
   },
   "https://trtledger.com/trt/rhode-island/cranston/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "56813952017dd01cb1af5e15d1a72320e503e5500f9943da67d87c109c545e3e"
   },
   "https://trtledger.com/trt/rhode-island/providence/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "5edb47e541be632e642c325894b8535da9f6cbf79a941d18f3ef1aa750d1a747"
   },
   "https://trtledger.com/trt/rhode-island/warwick/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "0155d46bccbfc57ecb981d2441d24254687d77c4bf0a9a4f6e48c16c7e4dbe66"
   },
   "https://trtledger.com/trt/south-carolina/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a43c88270891eeffbde8ce10181c73a6df878c51818dd269a7ca128c29073329"
+    "lastmod": "2026-12-01",
+    "sha256": "b124fcb6323c426a830473aa07d6965fa2609ba144f20e8fb80e51bb92b94a90"
   },
   "https://trtledger.com/trt/south-carolina/charleston/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "bc5db6959bfba8eb69050ae094321caf5e4cb51e3d68e6aac94866087241b836"
   },
   "https://trtledger.com/trt/south-carolina/columbia/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "97b09936a19eb192fd10618453912be681f40436183b0b97942d140d5b7fecca"
   },
   "https://trtledger.com/trt/south-carolina/florence/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "aa37e7c31515b965cd82809f3154433ccadfb97aad6fb262519db5091fc725f7"
   },
   "https://trtledger.com/trt/south-carolina/fort-mill/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "b6ab90dc9deb69c8848f03ebf16710f38ffb79820cfbb6f31258f14463b5d23c"
   },
   "https://trtledger.com/trt/south-carolina/greenville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "c3574a5c56ee659932df5e8dead4e5a77ed6b4d6dca3b1f4a8c5b80c3af7969f"
   },
   "https://trtledger.com/trt/south-carolina/mount-pleasant/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "da616470fb6b2c580cbe86bbd36b79199aef0ff5a4abeca78ec19e59b5a24f77"
   },
   "https://trtledger.com/trt/south-carolina/myrtle-beach/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "c431b143f63eac7977a0bd92b63af5c67e2de079eda39adbf06b28cf57004459"
   },
   "https://trtledger.com/trt/south-carolina/north-charleston/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "beb8763a40560f75c683681b0dd4f8f3df46c166fde728b48421fb7e16e7913a"
   },
   "https://trtledger.com/trt/south-carolina/spartanburg/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "f67d1106c40b3a9277b5d9f0d34e4ed5a14aa37dcfc44b466641e1f8f11917bc"
   },
   "https://trtledger.com/trt/south-carolina/summerville/": {
-    "lastmod": "2026-11-30",
+    "lastmod": "2026-12-01",
     "sha256": "23727f6d62ec4f20c63294d0c40fbc05b71f5faf55e37f370e9c00d64bf67275"
   },
   "https://trtledger.com/trt/south-dakota/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a4775dad991374c6870973496cabda42764961a006dedbe5a6d9258fd282f899"
+    "lastmod": "2026-12-01",
+    "sha256": "063a9f796693e9f3c51490c2330cd752fc002a2e6111fa1de9d5e3d023eb853d"
   },
   "https://trtledger.com/trt/south-dakota/dakota-dunes/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ec4ae109f490429f35e8894c43daa7068b8cf1a090acbd6963847e62a1c5fa70"
+    "lastmod": "2026-12-01",
+    "sha256": "fc1dfe953f03940ebed9d339fb944454393db4cd967d94a7258e4222512db5e2"
   },
   "https://trtledger.com/trt/south-dakota/rapid-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e2e86a4a9c1114bfcd15623bdfabafe18f1b7845f7e419d2895fcd89edf3cf7b"
+    "lastmod": "2026-12-01",
+    "sha256": "b7f59a9d49da1c31ee2482b53b15358849f3cc14d83a899974e233840e1b86e8"
   },
   "https://trtledger.com/trt/south-dakota/sioux-falls/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7fcce4968802066684faa7b759cc4587d32fcc46561268bf2ec81c2716b18098"
+    "lastmod": "2026-12-01",
+    "sha256": "4044d0d855b8a994e627976ac6c3443ce5fda4c0764740bfd17f95ee47039cb6"
   },
   "https://trtledger.com/trt/tennessee/": {
-    "lastmod": "2026-11-30",
-    "sha256": "77d48cdd69b43c11ff314cd817d76c1f32225c47e827405eb239a3601f7376a5"
+    "lastmod": "2026-12-01",
+    "sha256": "dc6e1f2cf7965b24752ab96a3f31d3a288a2a49515d5accee78e3d9bd66f30da"
   },
   "https://trtledger.com/trt/tennessee/chattanooga/": {
-    "lastmod": "2026-11-30",
-    "sha256": "aa629946fadacf27891a81b68e69604f7b25f5eb2837699f25996fa6b38f6663"
+    "lastmod": "2026-12-01",
+    "sha256": "00fb26558f0efb0bfcb4fee30977ef41564c909ad5c66aede7de7740afddd6af"
   },
   "https://trtledger.com/trt/tennessee/collierville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4ea45535531b1e18007bd94a02b28218f5f6d44c39f582cbdba24368747b94a7"
+    "lastmod": "2026-12-01",
+    "sha256": "4f9bcf43236126cb29de9cb6a9c7bcab2a6b8069fcf02cd91c01fab86e151d70"
   },
   "https://trtledger.com/trt/tennessee/cordova/": {
-    "lastmod": "2026-11-30",
-    "sha256": "fe013f453c0ee243b51244f23bfd2294a6194e9fc6e947fda5b97043b8844c32"
+    "lastmod": "2026-12-01",
+    "sha256": "189a21439e5737e58bb7b834d4e6da28067a1fcccc541455a125436604d1676b"
   },
   "https://trtledger.com/trt/tennessee/franklin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b8f9f3d5443645f5779d4d7bc438c398bd54163439ca4d0812786824030a2148"
+    "lastmod": "2026-12-01",
+    "sha256": "32871386f70169e493ddfb215dabae075a9bead26d65e93a2aeb65ddcc86982d"
   },
   "https://trtledger.com/trt/tennessee/gallatin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d39003c21f97a6b95a8d392ca7f62c9a4d6e519d54a82beab38059d4307c8ac0"
+    "lastmod": "2026-12-01",
+    "sha256": "995cb05b184fc87fd8ad4b3651a418b266d846d373c4f8db98df9b7c27730fea"
   },
   "https://trtledger.com/trt/tennessee/hendersonville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5a8015e85b36e5023bbcdb8dd7731925af51b58f1595d262be754b8453afbd5e"
+    "lastmod": "2026-12-01",
+    "sha256": "c7d6b6e0a68169ea2e7b85af1898ceb37aa9337776bbb6caf83c608e61687459"
   },
   "https://trtledger.com/trt/tennessee/johnson-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c2a32a0d62b22440ce76359b058c1f137111c6a80cbaedaf1fb248beda72a26f"
+    "lastmod": "2026-12-01",
+    "sha256": "85ab3aec4cf9ca93d7dbf0c0dd55d66be01e2b1e84b0c0141c85ad6bef5f8e89"
   },
   "https://trtledger.com/trt/tennessee/knoxville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d8583440784f68305324ec9ccb8e8fb6e1c0e8659fde55386db0130be110beb6"
+    "lastmod": "2026-12-01",
+    "sha256": "c78a0d6dfdc593f5e3c7a8d4c159f695808e4976e72de86e2fb0a57db8d3eed2"
   },
   "https://trtledger.com/trt/tennessee/maryville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "064925de1ee5e2cf359d7bf481c9b6a75d3d944a5ecbbf709abb5a587ffe0b6c"
+    "lastmod": "2026-12-01",
+    "sha256": "87741359ca34f211408208b6c2896589b532e0a7f7bf76c18fe7d46d62b76504"
   },
   "https://trtledger.com/trt/tennessee/memphis/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0f754c8170497f824343c576674db4af38d1ffab7658308d6c7e8ddc6ac58076"
+    "lastmod": "2026-12-01",
+    "sha256": "4dd5cac7256ea4375cb29ff564df9c5e0a09cd7dc12961658595ebc5d719a7e5"
   },
   "https://trtledger.com/trt/tennessee/murfreesboro/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b6b95e387bc99aa1dabf1e331cd253dd99ac4cf001af0fb1b15d3f37fd6e9142"
+    "lastmod": "2026-12-01",
+    "sha256": "8f3a414ec94464130a7779589416e5951dcb9d777491c09acfcce7e40275a542"
   },
   "https://trtledger.com/trt/tennessee/nashville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2e57b85954ab5c9377d87e59919f779a179a7d3367c01390460e2333e3869b14"
+    "lastmod": "2026-12-01",
+    "sha256": "9661ee77f131e3ca1d2375c290bd32bfba1b55a0deaeb928617d8bff8a55db3d"
   },
   "https://trtledger.com/trt/texas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a64ca368369a777a2611e6a24d4e365d78e11e21293437a8ba09534775a677ff"
+    "lastmod": "2026-12-01",
+    "sha256": "ca94bbb7f1156a8a52c88ba6b1a095d48f535d7882d2d336efdc2a500456ecb6"
   },
   "https://trtledger.com/trt/texas/abilene/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cea4d879598ad9c37741dd03145d066bf541ec393382f27e335cf93e70cdaead"
+    "lastmod": "2026-12-01",
+    "sha256": "7a495901b1353ba2f48ca46e6295f16bea87e91a9a671d06440d88fbde90118e"
   },
   "https://trtledger.com/trt/texas/allen/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cb8c72a0a05e18538ac5267550f62a05545863991abd244513c524ee5dae891c"
+    "lastmod": "2026-12-01",
+    "sha256": "87ffb37c51f4bbb57d76c10fd2b4dd2d2b7ee3363d7e732ff2e009a432fe60c9"
   },
   "https://trtledger.com/trt/texas/arlington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "53fecb42398ab884a7e24aab0bc19523f21c3598350b98f8fe2b0d711a72b907"
+    "lastmod": "2026-12-01",
+    "sha256": "fb23e6bcfc5f6b545cb5e7ccee4d8e2665027cc0f9e4cc3bb2d71d54ce4e7ba0"
   },
   "https://trtledger.com/trt/texas/austin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "26d49962feb0645e56d1067d263162f81795bbd377f7798ba4a8d3737fdff830"
+    "lastmod": "2026-12-01",
+    "sha256": "017e6dd07bbc9c92eb375590ce6d8f8df2c74649bd45444413792183fa9f253a"
   },
   "https://trtledger.com/trt/texas/beaumont/": {
-    "lastmod": "2026-11-30",
-    "sha256": "23d231b01b5c7faceee20a7feb4532ff6bd4beee531667f44c72e84a1e1643bd"
+    "lastmod": "2026-12-01",
+    "sha256": "965d62600973e79638e63b39387a790a44dfa2c6dbcecc8e0b91853b6a456104"
   },
   "https://trtledger.com/trt/texas/bellaire/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b440957e225c83265e0ff83f251fae7268d4aad0534292536111c60e7d6129c9"
+    "lastmod": "2026-12-01",
+    "sha256": "5c24513781b050bc1b6cedf1da16448a6df3a8a62ac9e25f42657ac4ae32780e"
   },
   "https://trtledger.com/trt/texas/brownsville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "aa06c105f809fff0ffcf69e8dcfca444850b0899133acdeba0f5912a162e9d4b"
+    "lastmod": "2026-12-01",
+    "sha256": "dcee0933014186b6b92a29a279679156ac2ac0cdbd2e2a5d11c9b2065109ca12"
   },
   "https://trtledger.com/trt/texas/cedar-park/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0ddd3ee9db853ca73fdeb9b1e29fc1077f9b2c273e06df00e7bb5a41baa86f1b"
+    "lastmod": "2026-12-01",
+    "sha256": "44e125aca25a6ac48059da8d07ab9eed5629240c921d9bb54c5a400da833aeb8"
   },
   "https://trtledger.com/trt/texas/colleyville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a532714d57ed5a1c58e0ccf3e0fcaceb3f8be1dc81dbf5371b573eced55bf4f3"
+    "lastmod": "2026-12-01",
+    "sha256": "993138ffee4546eabaa6e3841a99c683214829c0d3a021c242eb906de690552d"
   },
   "https://trtledger.com/trt/texas/corpus-christi/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ff5d98f8a82c6e73a3cfe02cec5c338ce3e74e42f30b6398f0d2cd44ffbedef5"
+    "lastmod": "2026-12-01",
+    "sha256": "4e7b36d1f5266061bf507fbbea2f5a56c2705d42c972746553af84eaef6da566"
   },
   "https://trtledger.com/trt/texas/cypress/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c1674741371ebc42dc8aa6a0b5a327ce505d9afebc5f85ee7292508e7b41e157"
+    "lastmod": "2026-12-01",
+    "sha256": "5b6860dfc3dd40415aeb934c6b93961c1da3c7978c459953d79541b7421c3d5b"
   },
   "https://trtledger.com/trt/texas/dallas/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4999defc5fec3247c5320bd013d9d9f134462d9724966701f7e49174a2197751"
+    "lastmod": "2026-12-01",
+    "sha256": "0a537713a0ea22b5ab71dcaafb0e8b99f5bbcff7bd9a7a95c3ef3d16494b60a3"
   },
   "https://trtledger.com/trt/texas/decatur/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a99275e91ace2561e01e40dd0af3f4f3fbe7f7acc5f89a71ac114def23c6cf82"
+    "lastmod": "2026-12-01",
+    "sha256": "30888a4bdf8687b023ec6154a5f1e759fa8622685949852b12976eec4fa94157"
   },
   "https://trtledger.com/trt/texas/denton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "de5d5c78212dca3b039abefc773eba82199c5144ca1064f1d067cc45e44f97f6"
+    "lastmod": "2026-12-01",
+    "sha256": "fc342efdc068822c1895b5ed5299f27ec2db1f2dfb1d32279197d26f0a5724b3"
   },
   "https://trtledger.com/trt/texas/edinburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "af44ae093e2d138bed8d84fce19c713fe4f8f67fc1ff253d0fb9e17a78054996"
+    "lastmod": "2026-12-01",
+    "sha256": "42cc93efde0d9818fc53d04980fd505d97f97ed851547b2ad115a25a83007058"
   },
   "https://trtledger.com/trt/texas/el-paso/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a3ecf3ccbd33a72409280d5f3ccf6b410e594397642837f4a79fb1e54998c341"
+    "lastmod": "2026-12-01",
+    "sha256": "75477447bd0754c1f98cf548ea008f891bd761b4fc124aa3d09fd47e6f025de2"
   },
   "https://trtledger.com/trt/texas/fort-worth/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6a8856ace19b497d5932d8152adf9a91a087f58d2870c0db1334055032ddaf96"
+    "lastmod": "2026-12-01",
+    "sha256": "3af8df7b4f5d0e6c16c22318fd3f16ded8db38003a87c3d54ea69391fc5781a0"
   },
   "https://trtledger.com/trt/texas/friendswood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ad0d373ebe5a059f0fed31b718028d2ee44c8e5db2579d665c4dba09eef23b31"
+    "lastmod": "2026-12-01",
+    "sha256": "b87e39239a88263cbbc145195e178e896e91ae8613cabd94e3438185c9409e72"
   },
   "https://trtledger.com/trt/texas/frisco/": {
-    "lastmod": "2026-11-30",
-    "sha256": "415f0ccb5d0f098b2df162a6d594125245397e60a39b7b1b7ad8ba42041d6b38"
+    "lastmod": "2026-12-01",
+    "sha256": "e8017ff1f0ff2c297b2b74d467d0d97850178a8a58a350aa80f7884ea1e29729"
   },
   "https://trtledger.com/trt/texas/georgetown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c865f3617b69125dc7bd92ffe8a9717306475cf9170e6882591b458b2872daac"
+    "lastmod": "2026-12-01",
+    "sha256": "a4993c7fbc9a2e4cc212b595f9db6d209c340a344f81ddba8d9b67900c83ab1b"
   },
   "https://trtledger.com/trt/texas/grapevine/": {
-    "lastmod": "2026-11-30",
-    "sha256": "b94333262b9d8800e7dba413e3db19dd7e53433193c5b69db77383c502ec4a8d"
+    "lastmod": "2026-12-01",
+    "sha256": "0ae97dfa5aa8222a3eb633fd2e9fdaeeabb69c584a54fa091712ee028ba32938"
   },
   "https://trtledger.com/trt/texas/harlingen/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5994a29f9a39582563c23bbca31c6bc11460e92f1f1dc2f26cc7295542f7b3fd"
+    "lastmod": "2026-12-01",
+    "sha256": "4d1642bf7b21433569954a14a84dfbb4fb6dd3f89ff0101d431dd5317f2173be"
   },
   "https://trtledger.com/trt/texas/houston/": {
-    "lastmod": "2026-11-30",
-    "sha256": "60729d37fe6d5cc9fa204b70721b78502aabf4deed2dcb488f5bc17f452117c6"
+    "lastmod": "2026-12-01",
+    "sha256": "04c575c4440bb48201ab9f726086560f9e2c0c7ff1f2d1f4788480124f2fa81f"
   },
   "https://trtledger.com/trt/texas/humble/": {
-    "lastmod": "2026-11-30",
-    "sha256": "158edf7907658774a8f6e5923d7ee275db9bf26dc35324c48b784d0918b87972"
+    "lastmod": "2026-12-01",
+    "sha256": "03bc7154605aba7668819708f2fe72c0f8a1e87d969a26b7d4cfd0cb0e67b18f"
   },
   "https://trtledger.com/trt/texas/irving/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c2846b766049861e87316451cb5fc945d50f859a3307575a1dc70fca1766b4be"
+    "lastmod": "2026-12-01",
+    "sha256": "be54ef81fab4ae1b89575c27abbd3d144d59ee3dcfd66f41f25ab17abbb2a500"
   },
   "https://trtledger.com/trt/texas/katy/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9b98d519bbc932b1f19556f9fb4233993c88a86c97497754fb1083c58949c318"
+    "lastmod": "2026-12-01",
+    "sha256": "f2a0692369cd6118e232cfff31603e19be6e3cbe78cad8e7c2135526a94979d2"
   },
   "https://trtledger.com/trt/texas/kingwood/": {
-    "lastmod": "2026-11-30",
-    "sha256": "305af1015438ed11ccd0e90fdaac83d8cb298acddf097e02bf16150f562f9af2"
+    "lastmod": "2026-12-01",
+    "sha256": "5032201b63bfbc251ed148ffdff70d83d76246469a81585554806007090fcaaa"
   },
   "https://trtledger.com/trt/texas/la-porte/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f66de23a28c21e2e17bd0ce506108019e441700a165ab523caf9329b57972a26"
+    "lastmod": "2026-12-01",
+    "sha256": "0c40d40fffc2ec482d1514e048be0ce82478905c778059c875dd6107bc09b849"
   },
   "https://trtledger.com/trt/texas/lewisville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6c00fc0856d61b951655263acb61ddec73486ed503e3e8da8084af3e7359b9a6"
+    "lastmod": "2026-12-01",
+    "sha256": "ec03bc8ef32d83bd5fbcd058cc212d3f43ea69ad966d199177e8ed26b5f247d6"
   },
   "https://trtledger.com/trt/texas/lubbock/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a600747185cdd7e35fb7d8097da7f6b9f3c9c83b85d4be11aace2b41cf16d320"
+    "lastmod": "2026-12-01",
+    "sha256": "3d854ec047434b2b3f1c5c877d6458b1b10036406ededac087d2b2384f9e3a2c"
   },
   "https://trtledger.com/trt/texas/mansfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2c60e820d7ec920c5f1fd113c403b849828f93cf81b947c12404113eb53f8e67"
+    "lastmod": "2026-12-01",
+    "sha256": "bd73a4db727fd68ea0a0dae7d22d08e8997838e1f07d43405e1173649b9619c9"
   },
   "https://trtledger.com/trt/texas/mcallen/": {
-    "lastmod": "2026-11-30",
-    "sha256": "ee9b9c4a0392c2da6fe9823989763e7c406076686a72c20c2973b289b8a87391"
+    "lastmod": "2026-12-01",
+    "sha256": "3cb9761b8cd99a62cdccaab9c7f567f1b1c807ca594517185f82be21bd58e3df"
   },
   "https://trtledger.com/trt/texas/mckinney/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9380bb4c5efa8609862e5afc138a735c25943c8a72f2217b4d162a61cb2f3d64"
+    "lastmod": "2026-12-01",
+    "sha256": "0108dbc9a0c6aa9dfe8feb47dd39657042bb541c9b04d49c504e5bfcdd13d792"
   },
   "https://trtledger.com/trt/texas/midland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0c0f5f83b89b053516ffeb0a3ac69bb251fe9ec69d913484fddbdd6634aa919f"
+    "lastmod": "2026-12-01",
+    "sha256": "e24dde4c1d7ea2c60361f8e8b2639db6e97f272cd3142069b94f9c7be32faa55"
   },
   "https://trtledger.com/trt/texas/new-braunfels/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2b8e37dd792212517c43b733505ecc58c68c32ad87c2289a45785dc37ae5d308"
+    "lastmod": "2026-12-01",
+    "sha256": "5f28495c3ddcdc6675e6cb55e58a83761538a15806a99fd65784b297d42acaa4"
   },
   "https://trtledger.com/trt/texas/north-richland-hills/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f33e418cc6905858822c373942e2e3b235ed1f61ec16db94d9fdfe6dcc8e606d"
+    "lastmod": "2026-12-01",
+    "sha256": "25366a5a52f2b25f847a1b5c2934c534b9c6ae4eeb081b67eca390d80fbdb04c"
   },
   "https://trtledger.com/trt/texas/pasadena/": {
-    "lastmod": "2026-11-30",
-    "sha256": "51182a0f54993e4300de14493b2a0e386cc0aa5d01fe14aa04fe4fa11d986a2f"
+    "lastmod": "2026-12-01",
+    "sha256": "6294f1b8d933a52dad599624937fd75b560cc71eea6dd44269e5231db2e1e765"
   },
   "https://trtledger.com/trt/texas/pearland/": {
-    "lastmod": "2026-11-30",
-    "sha256": "698322a8b7e3d854ce74e8ece582a07b81192baa4bb4f3ed659e37b877496e43"
+    "lastmod": "2026-12-01",
+    "sha256": "c3eb15cab09873855059228b1c55d339a95df269c88ff91621e6a95bd9137eb2"
   },
   "https://trtledger.com/trt/texas/plano/": {
-    "lastmod": "2026-11-30",
-    "sha256": "969fc47d7118d4a9b596bda907ca98d2830fd7ff476b46dd6008175ac14a9aa0"
+    "lastmod": "2026-12-01",
+    "sha256": "b58d5793330191592e68bc3db6362830e00ddb9791f7e23f75b6145cb87a10e0"
   },
   "https://trtledger.com/trt/texas/richardson/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c03e7d2d21d53434854d854417740171dae3c21260b80ac7ee2640e9362b1c9c"
+    "lastmod": "2026-12-01",
+    "sha256": "a205a491a8ba69bbeda803f789cfd4e942ee1bdba0023e88d3272a3bb7148a01"
   },
   "https://trtledger.com/trt/texas/rockwall/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d0bdc3facc4cc72598ced7be08ec7ae299b26310491decba74113561b2beb3f7"
+    "lastmod": "2026-12-01",
+    "sha256": "a3807273780df084e32e81dff5b1ad7c9f6b01b8ee82b6c7b064a64451089dfe"
   },
   "https://trtledger.com/trt/texas/round-rock/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7215d6e821c649143c088376adfa59866de2ae11c54450c46535cfd122f8a4ac"
+    "lastmod": "2026-12-01",
+    "sha256": "59786014d2b696d61a1f978456ef640d5f41a34f972057703f4e23ab71bdf25e"
   },
   "https://trtledger.com/trt/texas/san-antonio/": {
-    "lastmod": "2026-11-30",
-    "sha256": "40fb826fecfceae42263504c56f7c76fcb2ff98d0b5c8465b632cf3d4fbceea1"
+    "lastmod": "2026-12-01",
+    "sha256": "69c3679f6142e2a935ece05af86f78d479da187877e8e923a6d2950fb0befaf0"
   },
   "https://trtledger.com/trt/texas/san-marcos/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9f716b8ccfce039cef7d06762711267a614a6ff3ed7f5b97cdf16caa1c47610b"
+    "lastmod": "2026-12-01",
+    "sha256": "95027b18a2742ab16824e14ae945509d2ab2b7b2ce1ce8da4a346bf7dbc0efcd"
   },
   "https://trtledger.com/trt/texas/schertz/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8520f5f2fb6a76f776689d749b7bade4c7ab38b0a41413b221f354a62b677e7f"
+    "lastmod": "2026-12-01",
+    "sha256": "38a3acf04c30ce8bbe07c25304cc47ec11ef39766dc0af5997af1c9bfac78ae7"
   },
   "https://trtledger.com/trt/texas/shenandoah/": {
-    "lastmod": "2026-11-30",
-    "sha256": "25c5ab7e3aa26a61c1b52ceaefd039ffe90d5de13d6c7cf245cf5788e130e669"
+    "lastmod": "2026-12-01",
+    "sha256": "54e1202d8368330e32e0ffa6282f0c2e6e0afa269cb6a91cde7c34cbfe9af35e"
   },
   "https://trtledger.com/trt/texas/southlake/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dcff3573ce7c1764efbf20d87c33cd4edfb324e05bcfa0aa10a259975c175426"
+    "lastmod": "2026-12-01",
+    "sha256": "5c7766a09803295ecbf1fccb88cec2e42a4018491b05469d279610c828d8c137"
   },
   "https://trtledger.com/trt/texas/spring/": {
-    "lastmod": "2026-11-30",
-    "sha256": "cc1b95b83d4c3f384d97bd990827df3cdc073efa146b1ae7d95b60f71d050b03"
+    "lastmod": "2026-12-01",
+    "sha256": "89db67dd38ddf451a180127c249567294d5bc3fde8c07b16aefcade1151487c0"
   },
   "https://trtledger.com/trt/texas/sugar-land/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7273068ea8a0962ad683af55f364f51d0ad3bc32b22c04741f48febb8d146777"
+    "lastmod": "2026-12-01",
+    "sha256": "3907e9979c1c41618ad005629dd58495e2f762c1a0a758047a9cff7450ea7ec3"
   },
   "https://trtledger.com/trt/texas/temple/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6c80c3073e52e48c3db4dae37e7c105365b66329a8747e7ea3c3989add951349"
+    "lastmod": "2026-12-01",
+    "sha256": "4bc81fcae004a626fcc3d2f8d8ed177236aaa366a7eccda2951b80d110ca4da7"
   },
   "https://trtledger.com/trt/texas/the-woodlands/": {
-    "lastmod": "2026-11-30",
-    "sha256": "479cfc9289a646aadaf2f7c1e597c5bffc27099eefb33002df9c35d5327fa2c1"
+    "lastmod": "2026-12-01",
+    "sha256": "e6976b4d3f0047cbb3850c38e7966feb234334f11ee972cfbf7a2f410348a66d"
   },
   "https://trtledger.com/trt/texas/tomball/": {
-    "lastmod": "2026-11-30",
-    "sha256": "519a9c7e44b2d1812b842863cfa078df18c043984ec91a22fb71614768f45b66"
+    "lastmod": "2026-12-01",
+    "sha256": "e1add2e6173162281b7da8c3b417d953d97e639e2790cc362447980687dd6aa8"
   },
   "https://trtledger.com/trt/texas/tyler/": {
-    "lastmod": "2026-11-30",
-    "sha256": "00da41952b7be58941a2f50a9d58cbb4fda1e502d7113968c8dca2b5f78a5680"
+    "lastmod": "2026-12-01",
+    "sha256": "1dc37b7209929cf89823c9e4fc971057f39d0dbcaf5f0e61a57886afe734ae2a"
   },
   "https://trtledger.com/trt/texas/webster/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3c64ae7415f73a29fa7e0947b83370228338b26107942f3f355bad824dcebf52"
+    "lastmod": "2026-12-01",
+    "sha256": "90122edbce9cb27e9b424e1cc854454b2faac0f9fd75ae52aa78799b5d698109"
   },
   "https://trtledger.com/trt/utah/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8a6512be40b88603f8a71e5e9f7cbb781f0f9f259c61f7886f1086855eee00be"
+    "lastmod": "2026-12-01",
+    "sha256": "ade92ec505d2c45427067849613d7ffeda5eaebeea681fc3e06894af78cb307a"
   },
   "https://trtledger.com/trt/utah/bountiful/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1501c303f7319bd2c01be1b3afd0ca1ba20cecc3bf0189f3dc781975a63d691b"
+    "lastmod": "2026-12-01",
+    "sha256": "689a1c4baaf26549ea9a4ae141ff01f0a17a7f4ee0d09a060c1c19da6e3e844e"
   },
   "https://trtledger.com/trt/utah/cottonwood-heights/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5cdff0c26a0fe1c4a54b677b0dd561f2655863bda6f5c4c250065fd3ceddf410"
+    "lastmod": "2026-12-01",
+    "sha256": "c9f1cc1a2e65b4b461531d610914d5165729d56dfc396ec6ce4d9ff148f71aea"
   },
   "https://trtledger.com/trt/utah/draper/": {
-    "lastmod": "2026-11-30",
-    "sha256": "57fd26d00584ab3a73ab59c92b1e607b5ab04293e4a7242f76e245ccbaf6068e"
+    "lastmod": "2026-12-01",
+    "sha256": "1112199f0d0855809df9e77ae3e64a9fa47a2a7cb8fae540732abe84af8f5ccf"
   },
   "https://trtledger.com/trt/utah/lehi/": {
-    "lastmod": "2026-11-30",
-    "sha256": "46301333c98e11cc02aff668f80a7a6b3382119fd651a6f0eccbe1cc4e6f307f"
+    "lastmod": "2026-12-01",
+    "sha256": "069aceb213873bf819babc3b0de7ebbca56eb0c7f50d03572326fd38dc6e0f45"
   },
   "https://trtledger.com/trt/utah/orem/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c6a84f4406504c405be78be82e1b014f506cf5a54faa62be118fcc533462e021"
+    "lastmod": "2026-12-01",
+    "sha256": "d27ea3dbdd0c6e95bf5e2df97ebf405b20d0d698922b3f3048b0acdcb02e5b8b"
   },
   "https://trtledger.com/trt/utah/riverton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "74ddc8f302e0c8dd6b09410b2de9fb05c0a2118e4290b4372087acd2146926ab"
+    "lastmod": "2026-12-01",
+    "sha256": "7c9a6e33053e75c2e413c0e3febcf6c014d94c0cec4337866623ce7c5baa60a5"
   },
   "https://trtledger.com/trt/utah/saint-george/": {
-    "lastmod": "2026-11-30",
-    "sha256": "d43b039f19c7a75121bca7f23fad55ea13493b418fbbfe4dc16bd0f4b83ed52c"
+    "lastmod": "2026-12-01",
+    "sha256": "10816c6faa164ae4f72efb658bce0903036b89b521adc3e9eb75abe80cff9fca"
   },
   "https://trtledger.com/trt/utah/salt-lake-city/": {
-    "lastmod": "2026-11-30",
-    "sha256": "03841a6361ea10cb011030ff728766e38c9c30cbf1b206b1f63a89c257ed1ffa"
+    "lastmod": "2026-12-01",
+    "sha256": "2a3b7c90fcc0d24bae67d951a792edb4f9cf7b76bf5e50b497587f84ec2c4323"
   },
   "https://trtledger.com/trt/utah/spanish-fork/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9fbc021231cea0859c63b22572772e949bb71b6335a7b914fc99564b2b5bfc59"
+    "lastmod": "2026-12-01",
+    "sha256": "a6370c3473a06a63614e78e6c55f6653b7536db23792bcd3676b64efb469a9d0"
   },
   "https://trtledger.com/trt/vermont/": {
-    "lastmod": "2026-11-30",
-    "sha256": "975d877a3658fb958967f112f0edfef4024e8ce8ae9241c3b148e9cca06abca5"
+    "lastmod": "2026-12-01",
+    "sha256": "88b987e8667ae4e6c9a8fe9ae0ac48b3677d0ddf1a170b7800abeb364dd8666c"
   },
   "https://trtledger.com/trt/vermont/colchester/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9cb7d057c864d2212389d34371f54c37b596d3de0c0c6901378c01b7cfc28fcd"
+    "lastmod": "2026-12-01",
+    "sha256": "83ee0c944ed6d3b9b0c18d82ee0306592a3b9a81f7a2e1bf1efd2c524fb1e4de"
   },
   "https://trtledger.com/trt/virginia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "7deda8d80de425f5f9d19f7535e815c553e1bdb7537fccebb5332ade2c27cd27"
+    "lastmod": "2026-12-01",
+    "sha256": "b8c07e011e5d3e1e5b84250e62f37afc1acd2ef06dab39e42d9f003ac735af59"
   },
   "https://trtledger.com/trt/virginia/alexandria/": {
-    "lastmod": "2026-11-30",
-    "sha256": "9d80baf2567a5dd8d2a7ec4d036346b1c31cf5e827240dd09072a1a34caa2665"
+    "lastmod": "2026-12-01",
+    "sha256": "8a379a779c4f4ce270ac4c428f67ddd76ecc6d9ce40fd4a988bb02a9f7c5d680"
   },
   "https://trtledger.com/trt/virginia/arlington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c992117ab28b7b4f95e4200c3728bf7e5000cfe8bfbce737d20fc2e4b61e2dfe"
+    "lastmod": "2026-12-01",
+    "sha256": "622be66161eb5a5bf20d6f45b80f9706e7ec52769b87a2e9fc6d3a34ad97ce15"
   },
   "https://trtledger.com/trt/virginia/ashburn/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2ebe611b3c21471d74e2de2fc60a504390a32b74aa28e0704763371f69217f25"
+    "lastmod": "2026-12-01",
+    "sha256": "4437f41dbd462ace0e3bfc478280de2243a816a9ec2908979cf410328be6f236"
   },
   "https://trtledger.com/trt/virginia/charlottesville/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f5b3bf12d457f2f70c1bb8b4c1dfdf78c2d91e7c7ac89b89d8a38290cb02a201"
+    "lastmod": "2026-12-01",
+    "sha256": "0e93a7fe32651db09e9d25bb38ecdaf16de29a6b47b8b7f4fa07386b125c1f5a"
   },
   "https://trtledger.com/trt/virginia/chesapeake/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5441f05f80876c29189fa1a9137e0987acbe0cfbe02491fc0d5e30e3cbad310a"
+    "lastmod": "2026-12-01",
+    "sha256": "875728162568a17bc2cd00bda8a9001407ecbbe330500716955ec632c805cf0e"
   },
   "https://trtledger.com/trt/virginia/fairfax/": {
-    "lastmod": "2026-11-30",
-    "sha256": "41ea5972bfd4e9e1bde30259a7193274ff384c7ead67079a068aae2059a3abde"
+    "lastmod": "2026-12-01",
+    "sha256": "1f84a9b5d6740b1363e99ed92d34c2645abec1d383483c163f3e73acd42cb386"
   },
   "https://trtledger.com/trt/virginia/falls-church/": {
-    "lastmod": "2026-11-30",
-    "sha256": "da85e58cae1eb3a6f2992594d5d62f3d193d6c70d250ac08ba21083c56775061"
+    "lastmod": "2026-12-01",
+    "sha256": "c78c226ce06fc2f6b07317ff204c1a31ab94c76943a015508edf65ad5af065b9"
   },
   "https://trtledger.com/trt/virginia/glen-allen/": {
-    "lastmod": "2026-11-30",
-    "sha256": "34fc4612c578502e1020c3c88c215d71852e1c5f9b446c3bb9a4e618f4721ef5"
+    "lastmod": "2026-12-01",
+    "sha256": "ddfae235154ee9099b464032cd55654a13bd3f75c80fb2e7e661709d5184ac35"
   },
   "https://trtledger.com/trt/virginia/hampton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "dde06f9f2180399d89f8abbf5deb4f7d8ef3e1fc2b9fe35fc74af7f68b854cca"
+    "lastmod": "2026-12-01",
+    "sha256": "06915aa8d934d9ec2f8f441685180c68cd80b295873e99b41d4fa6a2b307706e"
   },
   "https://trtledger.com/trt/virginia/leesburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "4603841dce8c1252c3fab30cc52a08aba39e8ee3813e5a4278d4c58bbeeabf15"
+    "lastmod": "2026-12-01",
+    "sha256": "8f46e1092923265fa5ce1e834c75f4a0315951b093726bc8f6646902ea360569"
   },
   "https://trtledger.com/trt/virginia/lynchburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "65968f9b5f58742cd2ebd69cea7b76ff336c64fb51e7e2a7f1db530f2ddfb4d1"
+    "lastmod": "2026-12-01",
+    "sha256": "30768ca8eef7bec448666ff1c68907c408f09d7e7f5c1f7bad483296b0c84471"
   },
   "https://trtledger.com/trt/virginia/midlothian/": {
-    "lastmod": "2026-11-30",
-    "sha256": "5809dd4ec0cfd6149210035eceafc63fc76b917005d0b0583b9bcdc77999e18e"
+    "lastmod": "2026-12-01",
+    "sha256": "58ab543f0fc66c0918d1f2571a5d4ed8ed005be3629615f28c1b626eb981257a"
   },
   "https://trtledger.com/trt/virginia/norfolk/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6bad38c2415f9d4266e6094b68aa378fbe5e69864382460e1fd0fde491cbb184"
+    "lastmod": "2026-12-01",
+    "sha256": "a5aa33e3f418f3239d0cd978b27e7bf5f29f74cf288203d65f4172596aa42618"
   },
   "https://trtledger.com/trt/virginia/reston/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e4cdbb3a1a65e8550072bfe52cdfe63f81d20f69816080c0c468dfadaab507c7"
+    "lastmod": "2026-12-01",
+    "sha256": "2fa6a3dc40500a6a32817bef6f4e67ce11bf9c3c88d1affe7cde07e6764899d2"
   },
   "https://trtledger.com/trt/virginia/richmond/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1a1583c9fd1fed2fcab327dccea0dcf2ad6afbc9fa57ddd531b9da88b989951e"
+    "lastmod": "2026-12-01",
+    "sha256": "1bef2ce2cc1b7e00a2863555ec17c6708b550bf5e18d7f2975d0b39d11562329"
   },
   "https://trtledger.com/trt/virginia/roanoke/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8ea6ceba42e03daace529f98e5a1045faf76bae24ae92f31bcbbb79d7bb4460d"
+    "lastmod": "2026-12-01",
+    "sha256": "a1f72b265625dfcee951c38439e55c304170eac0a579810e326b5c69c57cd158"
   },
   "https://trtledger.com/trt/virginia/sterling/": {
-    "lastmod": "2026-11-30",
-    "sha256": "611a96d9023cb9289ba6b25d4ffc4653fa3940b5a4ebdf9db7e10e57ff438118"
+    "lastmod": "2026-12-01",
+    "sha256": "244e9dd4d90c8b55be560eb222f319b2a47227bd9354b3d7b002704bd261d395"
   },
   "https://trtledger.com/trt/virginia/virginia-beach/": {
-    "lastmod": "2026-11-30",
-    "sha256": "046d23cc8942db09f58d348184dcac23afe76c99111cff6480d37eefcaf1c33f"
+    "lastmod": "2026-12-01",
+    "sha256": "5c99175a50c3d0611a0fbbe2e5f93a9451c2982ed2fa08e8efbff60571b78a4c"
   },
   "https://trtledger.com/trt/virginia/williamsburg/": {
-    "lastmod": "2026-11-30",
-    "sha256": "18c015787b863b03954548e649afd6826a000525047a1fdc9e3eb6d47f21ce1a"
+    "lastmod": "2026-12-01",
+    "sha256": "3996da5d17a964a5349d6dd13fa7190bc6b046de277f36678729292c09f83d9c"
   },
   "https://trtledger.com/trt/virginia/winchester/": {
-    "lastmod": "2026-11-30",
-    "sha256": "494bc73bfe4f698bfdb7370780c68ab88453944d947413ed9f7fbae55b5ea07e"
+    "lastmod": "2026-12-01",
+    "sha256": "c101d2a742d9c159d3ad7777e760f95f819e1a77be847cd7077c5ee2046cd03f"
   },
   "https://trtledger.com/trt/washington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "0d9500fa668b97f169d0a524ce2a2003beaa6303780f7c25ce4c2b09999adef7"
+    "lastmod": "2026-12-01",
+    "sha256": "6df82e5ab0cdc8da45567b82e9e2cd3086ff29bd4e1ba896dc2ffa073d687270"
   },
   "https://trtledger.com/trt/washington/bellevue/": {
-    "lastmod": "2026-11-30",
-    "sha256": "27cb18c850bf1cf4f48a67211e97ebc322008daebf05dac53b578b517e0a50db"
+    "lastmod": "2026-12-01",
+    "sha256": "43ad22089ddd9a4514f05789501bfb0cf721d3bc700f48d486220d1789a01be9"
   },
   "https://trtledger.com/trt/washington/bellingham/": {
-    "lastmod": "2026-11-30",
-    "sha256": "6970381ebbbbe17ba98adcff775faf39a9fb0a180364624592339928c5a22e7b"
+    "lastmod": "2026-12-01",
+    "sha256": "eac40533222e3f9f25a5ee3d5a58adc0619e9c5fdb84af9d26749defd60ba3aa"
   },
   "https://trtledger.com/trt/washington/everett/": {
-    "lastmod": "2026-11-30",
-    "sha256": "526fb12548a3ae15e15bf7cc0401d4a5398314e1388b59e8fbc9ee28be6a258b"
+    "lastmod": "2026-12-01",
+    "sha256": "21b9bc9aacefee4b0f3ee551e5b85c8ed025f1f2233dfffed08f58faac630e32"
   },
   "https://trtledger.com/trt/washington/renton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "748f50628ba15eb8669a2b23803bbce1ef74a3a91fedcaa5150d3b10d78a6cd7"
+    "lastmod": "2026-12-01",
+    "sha256": "e0d1b77c17a45b0b374fa011013a54851414984ff07fbb988e5dda9cc2ead51c"
   },
   "https://trtledger.com/trt/washington/seattle/": {
-    "lastmod": "2026-11-30",
-    "sha256": "06bb972ada9c2fe152f9d0fce58319ca4f260b5edf92633284e4e05360fa483c"
+    "lastmod": "2026-12-01",
+    "sha256": "df083f847171e1883283ec7d505dab2ae32505e846f40aff613088af37e8d548"
   },
   "https://trtledger.com/trt/washington/spokane/": {
-    "lastmod": "2026-11-30",
-    "sha256": "629336aa650d9679cef7747f85609c4a8c278337695e2e2ca455498736673056"
+    "lastmod": "2026-12-01",
+    "sha256": "1b7a73350e21e8c11d289620a2b17dedd654e9a7f8caeb733e00e0b05dfeaa95"
   },
   "https://trtledger.com/trt/washington/tacoma/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f20b76946b4e9890df02e9c9ab639d49ca9da037fced17c79c879475d8d95537"
+    "lastmod": "2026-12-01",
+    "sha256": "3754d94b9d56eb65a40e22ab217813dcaed7a2782c00ac76879b27faeba7f771"
   },
   "https://trtledger.com/trt/washington/vancouver/": {
-    "lastmod": "2026-11-30",
-    "sha256": "440c2c70d85c3845e2a3ad9adbd016b3c7d81b3cecd0637530b67382d2b1f754"
+    "lastmod": "2026-12-01",
+    "sha256": "e764f988e5745248a42daf0f8b1635898b9c51a5210e1012ec0c2d21d79bd3b7"
   },
   "https://trtledger.com/trt/west-virginia/": {
-    "lastmod": "2026-11-30",
-    "sha256": "96ca4c634759faa63472a340bb735866b6a71b69ae38d2262330a15f659dfeea"
+    "lastmod": "2026-12-01",
+    "sha256": "acac5514b0b338640aa038cbb3f472b53e79d502d430ae0f15184e1c2b3b664f"
   },
   "https://trtledger.com/trt/west-virginia/charleston/": {
-    "lastmod": "2026-11-30",
-    "sha256": "12f83d5410e3a5d405f7b1a23073f401574174fbf93274bcb714e86fb0ba3100"
+    "lastmod": "2026-12-01",
+    "sha256": "e32c3df833169bb705e8b3d2a23ceb6a019384dfa78eef40eb2f83ce68c7d1d2"
   },
   "https://trtledger.com/trt/west-virginia/huntington/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c048f8dd1eebb906c6a5c55b160d7078f59a463538ce45219bbc6880857ef5e3"
+    "lastmod": "2026-12-01",
+    "sha256": "fdc3b54bbd56646d6d87dadbba30a4caacf638cae31e2221311b2b6ff840e872"
   },
   "https://trtledger.com/trt/west-virginia/morgantown/": {
-    "lastmod": "2026-11-30",
-    "sha256": "3025d4da4d3e33c7429c6ce2554d2b584d811a1ecc932ad245661db4e05cf4aa"
+    "lastmod": "2026-12-01",
+    "sha256": "9758c7378d7910d048280b74fe348c47bc2e2b9b0fc1347ce284c109e0514b72"
   },
   "https://trtledger.com/trt/wisconsin/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f7d6c22027e329e31568a22018afc89f635d9fadc1acb1c74fe317af52dac60a"
+    "lastmod": "2026-12-01",
+    "sha256": "ed6f7b315c0838b8c64e01eefa4e58b2065edcaa711b61f361bdfab43084b32f"
   },
   "https://trtledger.com/trt/wisconsin/appleton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "1f4a7b6c97359839be08dc5046aedb72c1d5439882a7fb8b806719b80f929a74"
+    "lastmod": "2026-12-01",
+    "sha256": "d13e07a6a281d095d132a1932660b363a95aa3b3e713020b3d26e8c5dcaaffcd"
   },
   "https://trtledger.com/trt/wisconsin/brookfield/": {
-    "lastmod": "2026-11-30",
-    "sha256": "f2f437215a75bf1a4c33398dc769135d0a198e4337b50a1afd03d3acadeeb847"
+    "lastmod": "2026-12-01",
+    "sha256": "904016cb509fbd83c7bfa4692195bf6a4a275799fedbace4e72f011956babb7f"
   },
   "https://trtledger.com/trt/wisconsin/la-crosse/": {
-    "lastmod": "2026-11-30",
-    "sha256": "8bfef773dd3a8b4eb8ee03a2d2774934b4ee283c69dd25216fd0cfff0797aa8f"
+    "lastmod": "2026-12-01",
+    "sha256": "78dc4b7460552f2d68f25fc5223e332ae8a43fade52558025375c6046399abd7"
   },
   "https://trtledger.com/trt/wisconsin/madison/": {
-    "lastmod": "2026-11-30",
-    "sha256": "47fda6ffb0a79992a34b82df5762c8ff367ff9874383b4bb89a535a86c59d88a"
+    "lastmod": "2026-12-01",
+    "sha256": "147b141940e0c07d998742c79e9f2be2be2acc7e09a1b4d847cdb0ea688e8e92"
   },
   "https://trtledger.com/trt/wisconsin/middleton/": {
-    "lastmod": "2026-11-30",
-    "sha256": "2a93e85640eccd8994de265e1958b9834117956b39e7521c3bcef72295c34b39"
+    "lastmod": "2026-12-01",
+    "sha256": "6bf4f135ba5fb085d4cac533774fbf2661e7bec6fe50032810fa164a2d0e0df7"
   },
   "https://trtledger.com/trt/wisconsin/milwaukee/": {
-    "lastmod": "2026-11-30",
-    "sha256": "c369a29f5853d0cd078ae7c16fe796552d2b7cf5ebdb279079ee97ad7aaa1f7b"
+    "lastmod": "2026-12-01",
+    "sha256": "0f449bee7323a90b523609a47d8fac1aa941c26902d47570766ca223cc05230a"
   },
   "https://trtledger.com/trt/wisconsin/wauwatosa/": {
-    "lastmod": "2026-11-30",
-    "sha256": "a2da6db7283b288c4bf4b8bce6bea8ce471abb2c62d0b7b78a10e4933193015e"
+    "lastmod": "2026-12-01",
+    "sha256": "d002c2e9ea50b37ea087338a1cf14ca8afc86dc0a358080f7fd3d0305ca061ea"
   },
   "https://trtledger.com/trt/wyoming/": {
-    "lastmod": "2026-11-30",
-    "sha256": "e5f7d9c955ec3c0e1cc610d714617b53f5706fec6ecb336351739ad1761096a8"
+    "lastmod": "2026-12-01",
+    "sha256": "e3ddc96cabacbf96d6157bfea2b0097af4e6256e4e45bb9c30315d207fbab925"
   }
 }
