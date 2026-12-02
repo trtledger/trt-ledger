@@ -116,7 +116,7 @@
   "city": "Hot Springs",
   "state": "AR",
   "zip": "71913",
-  "phone": "(501) 204-6675",
+  "phone": "(501) 790-8830",
   "url": "https://gamedaymenshealth.com/hot-springs-ar"
  },
  {
@@ -232,7 +232,7 @@
  {
   "chain": "gameday",
   "name": "Gameday Men's Health Prescott, AZ",
-  "address": "186 E Sheldon Street",
+  "address": "186 E Sheldon Street, Currently offering Telehealth at this location",
   "city": "Prescott",
   "state": "AZ",
   "zip": "86301",
@@ -421,16 +421,6 @@
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health Fairfield, CA",
-  "address": "2480 Hilborn Rd, Ste. 255",
-  "city": "Fairfield",
-  "state": "CA",
-  "zip": "94534",
-  "phone": "(707) 314-5789",
-  "url": "https://gamedaymenshealth.com/fairfield-ca"
- },
- {
-  "chain": "gameday",
   "name": "Gameday Men's Health Fontana, CA",
   "address": "7470 Cherry Ave, #102",
   "city": "Fontana",
@@ -596,7 +586,7 @@
   "city": "Murrieta",
   "state": "CA",
   "zip": "92562",
-  "phone": "(951) 228-0090",
+  "phone": "(951) 561-3075",
   "url": "https://gamedaymenshealth.com/murrieta"
  },
  {
@@ -1036,7 +1026,7 @@
   "city": "Englewood",
   "state": "CO",
   "zip": "80110",
-  "phone": "(833) 339-4263",
+  "phone": "(301) 381-1419",
   "url": "https://gamedaymenshealth.com/englewood"
  },
  {
@@ -1068,6 +1058,16 @@
   "zip": "81507",
   "phone": "(970) 829-5798",
   "url": "https://gamedaymenshealth.com/grand-junction-co"
+ },
+ {
+  "chain": "gameday",
+  "name": "Gameday Men's Health Montrose, CO",
+  "address": "1404 Hawk Parkway, unit 205",
+  "city": "Montrose",
+  "state": "CO",
+  "zip": "81401",
+  "phone": "(970) 829-5798",
+  "url": "https://gamedaymenshealth.com/montrose-co"
  },
  {
   "chain": "gameday",
@@ -2001,7 +2001,7 @@
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health East Louisville, KY",
+  "name": "Gameday Men's Health Louisville, KY",
   "address": "9400 Williamsburg Plaza, Suite 340",
   "city": "Louisville",
   "state": "KY",
@@ -2271,13 +2271,13 @@
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health Cascade, MI",
-  "address": "5050 Cascade Rd., Suite A",
-  "city": "Grand Rapids",
+  "name": "Gameday Men's Health East Lansing, MI",
+  "address": "830 West Lake Lansing Road",
+  "city": "East Lansing",
   "state": "MI",
-  "zip": "49546",
-  "phone": "(616) 551-4503",
-  "url": "https://gamedaymenshealth.com/cascade"
+  "zip": "48823",
+  "phone": "(517) 299-0438",
+  "url": "https://gamedaymenshealth.com/east-lansing-mi"
  },
  {
   "chain": "gameday",
@@ -2646,8 +2646,8 @@
   "city": "Concord",
   "state": "NH",
   "zip": "03301",
-  "phone": null,
-  "url": null
+  "phone": "(603) 634-9618",
+  "url": "https://gamedaymenshealth.com/concord-nh"
  },
  {
   "chain": "gameday",
@@ -3351,7 +3351,7 @@
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health Summerville, SC",
+  "name": "Gameday Men's Health Charleston, SC-Summerville",
   "address": "107 W 6th N St, Suite 201",
   "city": "Summerville",
   "state": "SC",
@@ -3401,7 +3401,17 @@
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health Chattanooga, TN",
+  "name": "Gameday Men's Health Chattanooga, TN-Northshore",
+  "address": "419 North Market Street, Unit 209",
+  "city": "Chattanooga",
+  "state": "TN",
+  "zip": "37405",
+  "phone": "(423) 597-0977",
+  "url": "https://gamedaymenshealth.com/chattanooga-northshore-tn"
+ },
+ {
+  "chain": "gameday",
+  "name": "Gameday Men's Health Chattanooga, TN-Shallowford",
   "address": "6142 Shallowford Rd, Suite 102",
   "city": "Chattanooga",
   "state": "TN",
@@ -3507,7 +3517,7 @@
   "state": "TX",
   "zip": "75230",
   "phone": "(469) 621-9607",
-  "url": "https://gamedaymenshealth.com/dallas-north-tx"
+  "url": "https://gamedaymenshealth.com/dallas-north-tx?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=TX007"
  },
  {
   "chain": "gameday",
@@ -3536,12 +3546,12 @@
   "city": "El Paso",
   "state": "TX",
   "zip": "79936",
-  "phone": "(915) 302-9995",
-  "url": "https://gamedaymenshealth.com/el-paso-east"
+  "phone": "(915) 444-1069",
+  "url": "https://gamedaymenshealth.com/el-paso-east?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=TX020"
  },
  {
   "chain": "gameday",
-  "name": "Gameday Men's Health Northwest El Paso, TX",
+  "name": "Gameday Men's Health West El Paso, TX",
   "address": "7430 Remcon Circle, Bldg. A, #140",
   "city": "El Paso",
   "state": "TX",
@@ -3576,7 +3586,7 @@
   "city": "Georgetown",
   "state": "TX",
   "zip": "78626",
-  "phone": "(737) 667-7911",
+  "phone": "(737) 758-3206",
   "url": "https://gamedaymenshealth.com/georgetown"
  },
  {
@@ -3867,7 +3877,7 @@
   "state": "TX",
   "zip": "77375",
   "phone": "(832) 242-9028",
-  "url": "https://gamedaymenshealth.com/northpointe"
+  "url": "https://gamedaymenshealth.com/tomball"
  },
  {
   "chain": "gameday",
@@ -4116,7 +4126,7 @@
   "city": "Altoona",
   "state": "WI",
   "zip": "54720",
-  "phone": "(715) 502-5300",
+  "phone": "(715) 800-2228",
   "url": "https://gamedaymenshealth.com/eau-claire"
  },
  {
@@ -4146,7 +4156,7 @@
   "city": "Delafield",
   "state": "WI",
   "zip": "53018",
-  "phone": "(262) 475-2024",
+  "phone": "(262) 684-1507",
   "url": "https://gamedaymenshealth.com/lake-country-wi"
  },
  {

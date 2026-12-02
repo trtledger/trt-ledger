@@ -67,7 +67,6 @@
   <url><loc>https://trtledger.com/trt/iowa/west-des-moines/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/iowa/north-liberty/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/california/san-ramon/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://trtledger.com/trt/california/fairfield/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/california/napa/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/california/pleasanton/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/california/walnut-creek/</loc><lastmod>2026-12-02</lastmod></url>
@@ -199,8 +198,8 @@
   <url><loc>https://trtledger.com/trt/florida/jacksonville/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/florida/vero-beach/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/florida/melbourne/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://trtledger.com/trt/florida/winter-garden/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/florida/kissimmee/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trtledger.com/trt/florida/winter-garden/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/pennsylvania/allentown/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/pennsylvania/philadelphia/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/pennsylvania/king-of-prussia/</loc><lastmod>2026-12-02</lastmod></url>
@@ -384,6 +383,7 @@
   <url><loc>https://trtledger.com/trt/colorado/boulder/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/colorado/denver/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/colorado/golden/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trtledger.com/trt/colorado/montrose/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/colorado/greenwood-village/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/colorado/englewood/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/colorado/parker/</loc><lastmod>2026-12-02</lastmod></url>
@@ -457,6 +457,7 @@
   <url><loc>https://trtledger.com/trt/michigan/southfield/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/michigan/troy/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/michigan/detroit/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trtledger.com/trt/michigan/east-lansing/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/michigan/grand-rapids/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/michigan/bloomfield-hills/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/michigan/rochester-hills/</loc><lastmod>2026-12-02</lastmod></url>
@@ -545,8 +546,8 @@
   <url><loc>https://trtledger.com/trt/south-carolina/fort-mill/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/charleston/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/mount-pleasant/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://trtledger.com/trt/south-carolina/north-charleston/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/summerville/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trtledger.com/trt/south-carolina/north-charleston/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/florence/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/myrtle-beach/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/south-carolina/spartanburg/</loc><lastmod>2026-12-02</lastmod></url>
@@ -563,6 +564,7 @@
   <url><loc>https://trtledger.com/trt/idaho/meridian/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/idaho/twin-falls/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/idaho/boise/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trtledger.com/trt/idaho/coeur-d-alene/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/hawaii/kailua-kona/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/hawaii/kailua/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trtledger.com/trt/hawaii/honolulu/</loc><lastmod>2026-12-02</lastmod></url>

@@ -938,7 +938,7 @@
       "name": "Low T Center",
       "url": "https://lowtcenter.com",
       "locatorUrl": "https://lowtcenter.com/locations/",
-      "checked": "2026-11-02",
+      "checked": "2026-12-02",
       "pricing": "$25 first test · $135 confirmation + first shot · ~$105.50/mo injections · $135 follow-ups",
       "pricingSource": "https://lowtcenter.com/cost-of-treatment/",
       "locations": {
@@ -962,15 +962,15 @@
       "name": "Gameday Men's Health",
       "url": "https://gamedaymenshealth.com",
       "locatorUrl": "https://gamedaymenshealth.com/location-finder",
-      "checked": "2026-11-02",
+      "checked": "2026-12-02",
       "pricing": "Not published · free consult and free T test",
       "locations": {
         "AK": 1,
         "AL": 9,
         "AR": 2,
         "AZ": 16,
-        "CA": 70,
-        "CO": 11,
+        "CA": 69,
+        "CO": 12,
         "CT": 9,
         "DE": 1,
         "FL": 30,
@@ -1004,7 +1004,7 @@
         "RI": 2,
         "SC": 9,
         "SD": 3,
-        "TN": 6,
+        "TN": 7,
         "TX": 43,
         "UT": 8,
         "VA": 14,
@@ -1014,14 +1014,14 @@
       },
       "statesReported": [],
       "everywhere": false,
-      "notes": "420 U.S. clinics in 46 states"
+      "notes": "421 U.S. clinics in 46 states"
     },
     {
       "id": "numale",
       "name": "VidaVital Medical (formerly NuMale)",
       "url": "https://www.vidavitalmedical.com",
       "locatorUrl": "https://www.vidavitalmedical.com/locations/",
-      "checked": "2026-11-02",
+      "checked": "2026-12-02",
       "pricing": "Not published",
       "locations": {
         "FL": 1,
@@ -1039,7 +1039,7 @@
       "name": "Mantality Health",
       "url": "https://mantalityhealth.com",
       "locatorUrl": "https://mantalityhealth.com/locations/",
-      "checked": "2026-11-02",
+      "checked": "2026-12-02",
       "pricing": "Not published",
       "locations": {
         "IA": 1,
