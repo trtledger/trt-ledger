@@ -1,4 +1,4 @@
-# Price check — 2026-12-03
+# Price check — 2026-12-04
 
 - Sources confirmed: 16
 - Price changes: 0
