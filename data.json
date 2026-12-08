@@ -680,7 +680,7 @@
       "name": "Somira Health",
       "url": "https://somirahealth.com",
       "sourceUrl": "https://somirahealth.com/mens-health/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "model": "Pay per plan, no subscription",
       "monthly": 100,
@@ -769,7 +769,7 @@
       "name": "Andronyx",
       "url": "https://andronyx.care",
       "sourceUrl": "https://andronyx.care",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "sourceType": "clinic-provided",
       "sourceDate": "2026-11-06",
@@ -812,7 +812,8 @@
         "HCG, enclomiphene with testosterone, and GLP-1s billed at pharmacy cost plus shipping",
         "Syringes not included; the clinic suggests buying 27g ½-inch SQ syringes yourself",
         "Florida and Texas only",
-        "Start: $90 first month + $81 baseline labs"
+        "Start: $90 first month + $81 baseline labs",
+        "The clinic's own website says medications are prescribed and 'dispensed and billed directly by a licensed compounding pharmacy'; the $90/month membership list there doesn't include medication. The clinic's written estimate (Nov 5–6, 2026) says $90 includes the testosterone"
       ],
       "watch": [
         {
@@ -830,7 +831,7 @@
         "https://prescribedrx.com/plans/health-assessment-trt/",
         "https://prescribedrx.com/plans/trt-cream/"
       ],
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -1076,7 +1077,7 @@
       "name": "Evolve Telemed",
       "url": "https://evolvetelemed.com",
       "note": "Free consult; pricing only after you talk to an intake coordinator",
-      "checked": "2026-11-13"
+      "checked": "2026-12-08"
     },
     {
       "name": "Ways2Well",
@@ -1094,13 +1095,13 @@
       "name": "Ehormones MD",
       "url": "https://ehormones.com",
       "note": "Prices not published on its site",
-      "checked": "2026-11-13"
+      "checked": "2026-12-08"
     },
     {
       "name": "Huddle Men's Health",
       "url": "https://huddlemenshealth.com",
       "note": "Prices not published; telehealth in CA and WA",
-      "checked": "2026-11-13"
+      "checked": "2026-12-08"
     },
     {
       "name": "Cuda Health",
@@ -1199,7 +1200,7 @@
       "price": 59.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-total-blood-test-male-only",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "watch": [
         {
@@ -1215,7 +1216,7 @@
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-bioavailable-total-blood-test-lc-ms-ms",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "watch": [
         {
@@ -1231,7 +1232,7 @@
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-weakly-bound-blood-test",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "verified": true,
       "watch": [
         {
