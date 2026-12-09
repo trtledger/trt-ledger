@@ -195,7 +195,7 @@ window.TRT_DATA = {
       "watch": [
         {
           "field": "monthly",
-          "pattern": "\\$(\\d+) ?/month plus cost of medication",
+          "pattern": "\\$ ?(\\d+) ?/ ?mo(?:nth)? ?(?:\\+|plus) ?(?:the )?(?:cost of )?medication",
           "pick": "max"
         }
       ],
