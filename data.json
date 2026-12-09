@@ -194,7 +194,7 @@
       "watch": [
         {
           "field": "monthly",
-          "pattern": "\\$(\\d+) ?/month \\+ medication",
+          "pattern": "\\$ ?(\\d+) ?/ ?mo(?:nth)? ?(?:\\+|plus) ?(?:the )?(?:cost of )?medication",
           "pick": "max"
         }
       ],
@@ -913,6 +913,39 @@
           "field": "monthly",
           "pattern": "12-month commitment \\$ ?(\\d+) ?/month"
         }
+      ]
+    },
+    {
+      "id": "arven-aesthetics",
+      "name": "ARVEN Aesthetics & Wellness",
+      "url": "https://www.arvenaesthetics.com",
+      "sourceUrl": "https://www.arvenaesthetics.com/treatments/testosterone-replacement-therapy",
+      "checked": "2026-12-09",
+      "verified": true,
+      "model": "Flat monthly",
+      "monthly": 249.99,
+      "intakeFee": 299,
+      "labsIncluded": true,
+      "labFee": 0,
+      "medsIncluded": true,
+      "clinicYear1Estimate": null,
+      "forms": [],
+      "aiIncluded": true,
+      "hcg": "Included when clinically indicated, per the clinic's email (Dec 9, 2026); not stated on its website",
+      "commitment": "Month to month: no contract, minimum term or prepay, per the clinic's email (Dec 9, 2026). The website doesn't state terms and mentions financing.",
+      "states": "Not listed on its website (the clinic says Massachusetts and Rhode Island)",
+      "highlights": [
+        "$299 one-time initial evaluation, consultation and labs included",
+        "$249.99/mo plan includes monthly consultations, labs as needed and medication",
+        "Per the clinic's email: testosterone, supplies, and an estrogen blocker or hCG when prescribed are all in the $249.99, with no extra charges",
+        "Consultations and follow-ups online; consultations in English and Portuguese, per the clinic"
+      ],
+      "watchOuts": [
+        "Lab work is in person at its Braintree, MA office",
+        "States served aren't on its website; the clinic says Massachusetts and Rhode Island",
+        "What the medication covers (estrogen blocker, hCG) and the month-to-month terms come from the clinic's email (Dec 9, 2026), not its website",
+        "Testosterone form (injection, cream or other) isn't stated",
+        "Start: $299 evaluation, then $249.99/month"
       ]
     }
   ],
