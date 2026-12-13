@@ -520,10 +520,10 @@
       "verified": true,
       "model": "Flat monthly",
       "monthly": 100,
-      "intakeFee": null,
-      "labsIncluded": null,
-      "labFee": null,
-      "medsIncluded": null,
+      "intakeFee": 0,
+      "labsIncluded": true,
+      "labFee": 0,
+      "medsIncluded": true,
       "clinicYear1Estimate": null,
       "forms": [
         "injection",
@@ -531,27 +531,26 @@
       ],
       "aiIncluded": null,
       "hcg": "Offered: 'Testosterone with or without HCG' packages (pricing not itemized)",
-      "commitment": "Not stated; $25.00 charge for missed appointments without prior cancellation",
+      "commitment": "No membership or enrollment fee; $25.00 charge for missed appointments without prior cancellation",
       "states": "All except AL, HI, MS (47 states via telemed)",
       "highlights": [
-        "Pricing page gives a range: most patients pay $100-$150 a month (men and women)",
-        "Exact cost depends on labs, protocol and treatment plan",
-        "States 'No hidden fees, no insurance games'",
-        "Telemed in 47 states; labs drawn at a local lab, meds shipped",
+        "Pricing page: $100-$150 a month, labs included; the range is the treatment (medication) cost",
+        "No membership or enrollment fee",
+        "Free consultations for TRT and HRT patients, first visit and follow-ups",
+        "Telemed in 47 states; medication shipped to your door",
         "HRT packages with or without HCG; enclomiphene page also on site"
       ],
       "watchOuts": [
-        "Price is a range: most patients pay $100–150/month depending on labs and protocol",
-        "Only a range ($100-$150/mo) is published, not a fixed plan price; $100 used as the low end",
-        "Pricing page does not say what is included (labs, meds, consults, AI) or list lab/intake fees",
-        "$25 missed-appointment fee",
-        "Intake fee not confirmed; no intake amount is included in this estimate"
+        "Only a range ($100-$150/mo) is published, not a fixed price; $100 used as the low end",
+        "Exact cost depends on your labs, protocol and treatment plan",
+        "Shipping is extra; no shipping price is published, so none is counted",
+        "$25 missed-appointment fee"
       ],
       "monthlyLabel": "$100–150/mo",
       "watch": [
         {
           "field": "monthly",
-          "pattern": "Most Viking patients pay \\$(\\d+)"
+          "pattern": "(?:Most Viking patients pay|Viking TRT costs) \\$(\\d+)"
         }
       ]
     },

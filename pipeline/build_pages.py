@@ -142,7 +142,8 @@ def year_one_parts(c):
     parts, notes = [], []
     m = c.get("monthly") or 0
     if m:
-        parts.append((f"Membership: 12 × {usd(m)}", m * 12, False))
+        kind = "Monthly price" if c.get("model") == "Flat monthly" else "Membership"
+        parts.append((f"{kind}: 12 × {usd(m)}", m * 12, False))
     if c.get("intakeFee"):
         parts.append(("Intake or startup fee", c["intakeFee"], False))
     if c.get("intakeFee") is None:

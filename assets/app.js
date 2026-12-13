@@ -68,7 +68,8 @@ function yearOne(c, a, form){
   const parts=[]; let total=0, estimated=false;
   const add=(amt,label,est)=>{ if(amt){ total+=amt; parts.push(usd(amt)+' '+label+(est?'*':'')); if(est) estimated=true; } };
   const formPrice = form && c.priceByForm && c.priceByForm[form];
-  add((formPrice || c.monthly || 0)*12, formPrice ? `membership (${form})` : 'membership');
+  const kind = c.model === 'Flat monthly' ? 'monthly price' : 'membership';
+  add((formPrice || c.monthly || 0)*12, formPrice ? `${kind} (${form})` : kind);
   add(c.intakeFee, 'intake');
   if (c.intakeFee == null) { estimated=true; parts.push('intake fee not published; excluded from total'); }
   if (!c.medsIncluded) add(a.medCost*12, 'meds', true);
