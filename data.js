@@ -523,7 +523,7 @@ window.TRT_DATA = {
       "name": "Viking Alternative Medicine",
       "url": "https://vikingalternative.com",
       "sourceUrl": "https://vikingalternative.com/pricing/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 100,
@@ -541,7 +541,7 @@ window.TRT_DATA = {
       "commitment": "No membership or enrollment fee; $25.00 charge for missed appointments without prior cancellation",
       "states": "All except AL, HI, MS (47 states via telemed)",
       "highlights": [
-        "Pricing page: $100-$150 a month, labs included; the range is the treatment (medication) cost",
+        "Pricing page: Viking TRT averages $100-$150 a month when lab work (billed separately, about $125 every six months) is factored in",
         "No membership or enrollment fee",
         "Free consultations for TRT and HRT patients, first visit and follow-ups",
         "Telemed in 47 states; medication shipped to your door",
@@ -550,14 +550,14 @@ window.TRT_DATA = {
       "watchOuts": [
         "Only a range ($100-$150/mo) is published, not a fixed price; $100 used as the low end",
         "Exact cost depends on your labs, protocol and treatment plan",
-        "Shipping is extra; no shipping price is published, so none is counted",
+        "Shipping is extra; no shipping price is published, so none is counted. Lab work is billed separately (about $125 every six months); the page says the $100-$150 average already factors it in, so no separate lab fee is added here",
         "$25 missed-appointment fee"
       ],
       "monthlyLabel": "$100–150/mo",
       "watch": [
         {
           "field": "monthly",
-          "pattern": "(?:Most Viking patients pay|Viking TRT costs) \\$(\\d+)"
+          "pattern": "Viking TRT averages \\$(\\d+)"
         }
       ]
     },
@@ -716,7 +716,7 @@ window.TRT_DATA = {
       "name": "Talon Wellness",
       "url": "https://www.talonwellness.com",
       "sourceUrl": "https://www.talonwellness.com/trt-price-breakdown",
-      "checked": "2026-11-13",
+      "checked": "2026-12-15",
       "verified": true,
       "model": "Pay per vial, no membership",
       "monthly": null,
@@ -774,7 +774,7 @@ window.TRT_DATA = {
       "name": "Andronyx",
       "url": "https://andronyx.care",
       "sourceUrl": "https://andronyx.care",
-      "checked": "2026-11-13",
+      "checked": "2026-12-15",
       "verified": true,
       "sourceType": "clinic-provided",
       "sourceDate": "2026-11-06",
@@ -817,7 +817,14 @@ window.TRT_DATA = {
         "HCG, enclomiphene with testosterone, and GLP-1s billed at pharmacy cost plus shipping",
         "Syringes not included; the clinic suggests buying 27g ½-inch SQ syringes yourself",
         "Florida and Texas only",
-        "Start: $90 first month + $81 baseline labs"
+        "Start: $90 first month + $81 baseline labs",
+        "The clinic's own website says medications are prescribed and 'dispensed and billed directly by a licensed compounding pharmacy'; the $90/month membership list there doesn't include medication. The clinic's written estimate (Nov 5–6, 2026) says $90 includes the testosterone"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "\\$(\\d+) per month Your membership includes: Comprehensive telehealth"
+        }
       ]
     },
     {
@@ -829,7 +836,7 @@ window.TRT_DATA = {
         "https://prescribedrx.com/plans/health-assessment-trt/",
         "https://prescribedrx.com/plans/trt-cream/"
       ],
-      "checked": "2026-11-13",
+      "checked": "2026-12-15",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -858,6 +865,16 @@ window.TRT_DATA = {
         "Billed 3 months at a time",
         "Injectable testosterone not available in AL, AR, CT, GA, LA, MN, PA or RI",
         "Start: $69 panel, then $387 for the first 3 months once prescribed"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "\\$387 \\$(\\d+)/mo Today"
+        },
+        {
+          "field": "prepaid",
+          "pattern": "\\$(\\d+) \\$\\d+/mo Today"
+        }
       ]
     },
     {
@@ -908,7 +925,7 @@ window.TRT_DATA = {
       "name": "ARVEN Aesthetics & Wellness",
       "url": "https://www.arvenaesthetics.com",
       "sourceUrl": "https://www.arvenaesthetics.com/treatments/testosterone-replacement-therapy",
-      "checked": "2026-12-09",
+      "checked": "2026-12-15",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 249.99,
@@ -934,6 +951,62 @@ window.TRT_DATA = {
         "What the medication covers (estrogen blocker, hCG) and the month-to-month terms come from the clinic's email (Dec 9, 2026), not its website",
         "Testosterone form (injection, cream or other) isn't stated",
         "Start: $299 evaluation, then $249.99/month"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "Plan \\$(\\d+\\.\\d\\d)/month"
+        },
+        {
+          "field": "intakeFee",
+          "pattern": "Evaluation \\$(\\d+)"
+        }
+      ]
+    },
+    {
+      "id": "joi-blokes",
+      "name": "Joi + Blokes",
+      "url": "https://joiandblokes.com",
+      "sourceUrl": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
+      "checked": "2026-12-15",
+      "verified": true,
+      "model": "Prepaid plan",
+      "monthly": 99,
+      "intakeFee": null,
+      "labsIncluded": null,
+      "labFee": null,
+      "medsIncluded": true,
+      "clinicYear1Estimate": null,
+      "forms": [
+        "injection"
+      ],
+      "aiIncluded": null,
+      "hcg": "Not listed",
+      "commitment": "$99/mo on a 12-month commitment ($1,188 upfront); $129/mo on 6 months ($774 upfront); $149/mo on 3 months ($447 upfront). Page says 'Easy cancellations'",
+      "states": "All except AL, AR, CT, DE, GA, HI, LA, MN, MO, MS, NC, ND, OK, PA, RI, SC",
+      "highlights": [
+        "Page says all TRT plans include medication, two lab panels and two clinician consultations per year",
+        "First follow-up lab and clinician visit about 6 weeks after starting, then one of each every 6 months",
+        "Page says 'One membership, everything included. No add-on charges or hidden membership fees'"
+      ],
+      "watchOuts": [
+        "The $99/mo price needs a 12-month commitment paid upfront ($1,188); 6 months is $129/mo and 3 months is $149/mo",
+        "Page says to start for $52 (due today for initial lab testing, before any plan is prescribed) under a 'Holiday Event: 20% off' banner, so $52 may be a promotional price; it doesn't say whether this panel counts as one of the two lab panels per year, and no intake amount is included in this estimate",
+        "Page says different lab pricing applies in NY and NJ; those prices aren't shown",
+        "Plan renews automatically at the end of the term; cancellation takes effect at the end of the paid term and partial periods are nonrefundable",
+        "Capsule and cream options are not priced on this page",
+        "The page shows a 'Holiday Event: 20% off' banner; it doesn't say whether the plan prices shown already include the discount"
+      ],
+      "prepaid": 1188,
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "\\$(\\d+)/month \\(\\$[\\d,]+ for 12 months\\)"
+        },
+        {
+          "field": "prepaid",
+          "pattern": "\\$\\d+/month \\(\\$([\\d,]+) for 12 months\\)"
+        }
       ]
     }
   ],
@@ -1137,12 +1210,6 @@ window.TRT_DATA = {
       "checked": "2026-11-04"
     },
     {
-      "name": "Joi + Blokes",
-      "url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
-      "note": "The current TRT page describes clinician visits, medication delivery and quarterly labs, but does not display a price. The previous $99/month figure could not be reconfirmed.",
-      "checked": "2026-11-04"
-    },
-    {
       "name": "Maximus",
       "url": "https://www.maximustribe.com/testosterone/Testosterone-Cream",
       "note": "Offers testosterone cream and other treatment options. The current official cream page does not publish plan prices; previous third-party pricing is not used for ranking.",
@@ -1158,7 +1225,7 @@ window.TRT_DATA = {
       "name": "Ryze HRT",
       "url": "https://www.ryzehrt.com",
       "note": "Online, all 50 states. Men's HRT \"starting as low as $85/month\"; what that includes and lab costs are not published, so no first-year total yet",
-      "checked": "2026-11-07"
+      "checked": "2026-12-15"
     },
     {
       "name": "Gatlan Health",
@@ -1188,13 +1255,13 @@ window.TRT_DATA = {
       "name": "1st Optimal",
       "url": "https://1stoptimal.com",
       "note": "Membership-based telehealth; no testosterone therapy prices on its own pages",
-      "checked": "2026-11-13"
+      "checked": "2026-12-15"
     },
     {
       "name": "Dynamis (formerly Elite Health Online)",
       "url": "https://dynamisonline.com",
       "note": "Telehealth in all 50 states; says costs are 'specific to your treatment plan' and publishes no prices",
-      "checked": "2026-11-13"
+      "checked": "2026-12-15"
     }
   ],
   "labs": [
