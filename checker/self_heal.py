@@ -13,6 +13,7 @@ Needs ANTHROPIC_API_KEY (or another credential the Anthropic SDK can find). With
 or without the `anthropic` package, repair is skipped and the failure is reported as before.
 """
 import json
+import os
 import re
 
 MODEL = "claude-opus-5-5"
@@ -30,6 +31,10 @@ SCHEMA = {
 
 
 def _client():
+    # The SDK only notices a missing key when it sends a request, which used to show up in the
+    # report as a confusing TypeError. Say plainly what's missing instead.
+    if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")):
+        return None, "ANTHROPIC_API_KEY isn't set (add it under the repo's Settings > Secrets and variables > Actions)"
     try:
         import anthropic
     except ImportError:

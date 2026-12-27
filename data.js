@@ -239,11 +239,11 @@ window.TRT_DATA = {
         },
         {
           "field": "clinicYear1Estimate",
-          "pattern": "Year 1 avg\\. spend\\*? ~\\$\\d+ ?/mo ~\\$([\\d,]+) annual"
+          "pattern": "about \\$([\\d,]+) in Year 1"
         },
         {
           "field": "ongoingMonthly",
-          "pattern": "Year 2\\+ avg\\. spend\\*? ~\\$(\\d+) ?/mo"
+          "pattern": "thereafter \\(~\\$(\\d+)/month\\)"
         }
       ],
       "ongoingMonthly": 70
@@ -557,7 +557,7 @@ window.TRT_DATA = {
       "watch": [
         {
           "field": "monthly",
-          "pattern": "(?:Most Viking patients pay|Viking TRT costs) \\$(\\d+)"
+          "pattern": "Viking TRT averages \\$(\\d+)"
         }
       ]
     },
