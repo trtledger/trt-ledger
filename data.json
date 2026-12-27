@@ -934,6 +934,48 @@
         "Testosterone form (injection, cream or other) isn't stated",
         "Start: $299 evaluation, then $249.99/month"
       ]
+    },
+    {
+      "id": "vevamd",
+      "name": "VevaMD",
+      "url": "https://vevamd.com/trt",
+      "sourceUrl": "https://vevamd.com/trt/cost",
+      "additionalSourceUrls": [
+        "https://vevamd.com/trt/enclomiphene",
+        "https://vevamd.com/states",
+        "https://vevamd.com/refund-policy"
+      ],
+      "checked": "2026-12-27",
+      "verified": true,
+      "model": "Billed every 3 months",
+      "monthly": 129,
+      "prepaid": 387,
+      "intakeFee": 0,
+      "labsIncluded": true,
+      "labFee": 0,
+      "medsIncluded": true,
+      "clinicYear1Estimate": null,
+      "forms": [
+        "injection",
+        "enclomiphene"
+      ],
+      "aiIncluded": true,
+      "hcg": "Not in the plan price: a separate plan priced when a physician prescribes it, per the clinic's email (Dec 14, 2026)",
+      "commitment": "$387 every 3 months ($129/mo), or $149/mo plus a $99 setup month to month; no minimum term, cancel anytime, but a paid period isn't refunded",
+      "states": "AZ, CA, CO, DC, FL, GA, ID, IN, KS, KY, LA, ME, MA, MI, MS, MT, NE, NY, NC, OK, OR, SC, SD, TN, TX, UT, VT, VA, WA, WV, WY",
+      "highlights": [
+        "$129/mo, billed $387 every 3 months; or $149/mo plus $99 setup on the monthly plan",
+        "Medication, labs (at-home kit or recent panel), physician video visits and shipping included",
+        "Testosterone cypionate injections or enclomiphene on the same plan price",
+        "First payment, including any setup fee, refunded if not prescribed"
+      ],
+      "watchOuts": [
+        "The $129 price is billed 3 months at a time; month to month it's $1,887 for year one",
+        "hCG isn't included; per the clinic's email (Dec 14, 2026) it's a separate plan priced when prescribed",
+        "Per the clinic's email, the starting dose is a compounded vial; doses from 100 mg ship as FDA-approved testosterone cypionate, same price up to 200 mg a week",
+        "Anastrozole included when prescribed, per the clinic's email; its website doesn't say",
+        "Start: $387 for the first 3 months, or $248 on the monthly plan"
+      ]
     }
   ],
   "inPerson": [
