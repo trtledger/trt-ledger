@@ -8,7 +8,7 @@ window.TRT_DATA = {
       "name": "Henry Meds",
       "url": "https://henrymeds.com",
       "sourceUrl": "https://henrymeds.com/terms-of-service/programs",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 129,
@@ -52,7 +52,7 @@ window.TRT_DATA = {
       "name": "TRT Nation",
       "url": "https://trtnation.com",
       "sourceUrl": "https://trtnation.com",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 99,
@@ -71,7 +71,8 @@ window.TRT_DATA = {
       "highlights": [
         "Meds, supplies and FedEx shipping included",
         "Bring your own labs (up to 6 months old)",
-        "10% off first treatment"
+        "10% off first treatment",
+        "Home page also shows 'Any dose for $219/mo'"
       ],
       "watchOuts": [
         "Labs extra or bring your own; lab price not published",
@@ -90,7 +91,7 @@ window.TRT_DATA = {
       "name": "Defy Medical",
       "url": "https://www.defymedical.com",
       "sourceUrl": "https://www.defymedical.com/faq/how-much-does-trt-cost-with-defy-medical/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Pay per service",
       "monthly": null,
@@ -131,7 +132,7 @@ window.TRT_DATA = {
       "name": "Fountain TRT",
       "url": "https://www.fountaintrt.com",
       "sourceUrl": "https://www.fountaintrt.com",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -208,7 +209,7 @@ window.TRT_DATA = {
       "name": "Marek Health",
       "url": "https://marekhealth.com",
       "sourceUrl": "https://marekhealth.com",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Pay as you go",
       "monthly": null,
@@ -235,7 +236,7 @@ window.TRT_DATA = {
       "watch": [
         {
           "field": "intakeFee",
-          "pattern": "\\$(\\d+) to get started"
+          "pattern": "Get started for \\$(\\d+)"
         },
         {
           "field": "clinicYear1Estimate",
@@ -253,7 +254,7 @@ window.TRT_DATA = {
       "name": "PeterMD",
       "url": "https://www.getpetermd.com",
       "sourceUrl": "https://www.getpetermd.com/mens-trt/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 79,
@@ -274,8 +275,7 @@ window.TRT_DATA = {
       "highlights": [
         "Medications and free shipping included",
         "Unlimited provider access, 90-day check-in",
-        "Labs at Quest, or use recent bloodwork",
-        "HSA/FSA eligible; 20% price-match offer"
+        "Labs at Quest, or use recent bloodwork"
       ],
       "watchOuts": [
         "Cheapest price is paid upfront for 12 months",
@@ -298,10 +298,10 @@ window.TRT_DATA = {
       "name": "Fridays",
       "url": "https://www.joinfridays.com",
       "sourceUrl": "https://www.joinfridays.com/testosterone",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
-      "monthly": 119,
+      "monthly": 129,
       "intakeFee": null,
       "labsIncluded": null,
       "labFee": null,
@@ -317,7 +317,7 @@ window.TRT_DATA = {
       "commitment": "No commitments, cancel anytime",
       "states": "Not listed",
       "highlights": [
-        "Injectable or oral testosterone from $129/mo",
+        "Injectable or oral testosterone from $129/mo; enclomiphene from $119/mo",
         "Free baseline labs at Quest or Labcorp",
         "Anastrozole is described on the page as co-administered 'when necessary'; the page doesn't say it's included in the price",
         "Free shipping"
@@ -331,8 +331,7 @@ window.TRT_DATA = {
       "watch": [
         {
           "field": "monthly",
-          "pattern": "From \\$(\\d+) ?/mo",
-          "pick": "min"
+          "pattern": "Injectable TRT.{0,250}?From \\$(\\d+) ?/mo"
         }
       ]
     },
@@ -341,7 +340,7 @@ window.TRT_DATA = {
       "name": "Nuform Health",
       "url": "https://nuformhealth.com",
       "sourceUrl": "https://www.nuformhealth.com/trt",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Prepaid kits",
       "monthly": 50,
@@ -389,7 +388,7 @@ window.TRT_DATA = {
       "name": "Feel30",
       "url": "https://feel30.com",
       "sourceUrl": "https://feel30.com/product/injectable-testosterone-cypionate",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 149,
@@ -408,19 +407,21 @@ window.TRT_DATA = {
       "states": "Not listed",
       "highlights": [
         "Testosterone cypionate injections $149/mo on the annual plan",
+        "Month to month: $199/mo (home page, Jan 1, 2027)",
         "Page says medication, ongoing labs, doctor consults and shipping are included ('All-Inclusive Price No upsells. No hidden fees')",
-        "Initial labs: $99 for an at-home kit or a concierge nurse visit, or $49 if you already have labs (feel30.com); included in the total here at $99",
+        "Labs: the page says 'First labs included'; if you aren't prescribed, Feel30 refunds you minus $99 for labs and the doctor visit. The $99 is counted in the total here until Feel30 says otherwise (feel30.com, read Jan 1, 2027)",
         "A licensed phlebotomist or nurse can come to your home for the blood draw; in-clinic lab option too; vitamin D biomarker included",
-        "Free express shipping; 100% refundable if not eligible",
+        "Free express shipping; refundable if not eligible, minus $99 for labs and the doctor visit",
         "Guarantee of 10% total-testosterone increase for first-time patients or medication is free"
       ],
       "watchOuts": [
-        "$149/mo is billed annually: $1,788 upfront, plus the $99 initial labs fee",
+        "$149/mo is billed annually: $1,788 upfront, plus the $99 initial labs fee. Month to month is $199/mo (home page, Jan 1, 2027)",
         "The shorter plans on the product page don't match each other or the terms Feel30 gave us by email; they aren't used here",
         "A struck-through $299.99 appears next to the $149 price. Feel30 told us by email that its crossed-through price is a reference price, not a plan you can buy",
-        "Injectable testosterone in 47 states and enclomiphene in all 50, per Feel30's home page; it doesn't name the 3 states without injectables, so check your state",
+        "Injectable testosterone in 44 states plus DC and enclomiphene in all 50, per Feel30's home page (read Jan 1, 2027); it doesn't name the states without injectables, so check your state",
         "Anastrozole (estrogen blocker) isn't mentioned on Feel30's site. Feel30 told us by email (Nov 18, 2026) its doctors prescribe it when needed at no extra cost. hCG is not offered",
-        "The injectable page also mentions Sermorelin and 'Oral TRT', and says 'no labs or appointments needed' while listing lab work as included"
+        "The injectable page also mentions Sermorelin and 'Oral TRT', and says 'no labs or appointments needed' while listing lab work as included",
+        "Labs cost is unclear: the page says 'First labs included' but also says a refund is 'minus $99 for your labs and doctor visit'"
       ],
       "prepaid": 1788,
       "watch": [
@@ -439,7 +440,7 @@ window.TRT_DATA = {
       "name": "Rex MD",
       "url": "https://www.rexmd.com",
       "sourceUrl": "https://rexmd.com/our-medications/testosterone-program/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 250,
@@ -480,7 +481,7 @@ window.TRT_DATA = {
       "name": "Male Excel",
       "url": "https://maleexcel.com",
       "sourceUrl": "https://maleexcel.com/treatments/hrt-costs/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 161.5,
@@ -523,7 +524,7 @@ window.TRT_DATA = {
       "name": "Viking Alternative Medicine",
       "url": "https://vikingalternative.com",
       "sourceUrl": "https://vikingalternative.com/pricing/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 100,
@@ -541,7 +542,7 @@ window.TRT_DATA = {
       "commitment": "No membership or enrollment fee; $25.00 charge for missed appointments without prior cancellation",
       "states": "All except AL, HI, MS (47 states via telemed)",
       "highlights": [
-        "Pricing page: $100-$150 a month, labs included; the range is the treatment (medication) cost",
+        "Pricing page (Jan 1, 2027): TRT averages $100-$150 a month, factoring in lab work that is billed separately at about $125 every six months",
         "No membership or enrollment fee",
         "Free consultations for TRT and HRT patients, first visit and follow-ups",
         "Telemed in 47 states; medication shipped to your door",
@@ -549,7 +550,7 @@ window.TRT_DATA = {
       ],
       "watchOuts": [
         "Only a range ($100-$150/mo) is published, not a fixed price; $100 used as the low end",
-        "Exact cost depends on your labs, protocol and treatment plan",
+        "Exact cost depends on your labs, protocol and treatment plan; the page says lab work is billed separately (about $125 every six months) and is factored into the $100-$150 average, so no extra lab fee is added here",
         "Shipping is extra; no shipping price is published, so none is counted",
         "$25 missed-appointment fee"
       ],
@@ -566,7 +567,7 @@ window.TRT_DATA = {
       "name": "BodyLogicMD",
       "url": "https://www.bodylogicmd.com",
       "sourceUrl": "https://www.bodylogicmd.com/pricing",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Membership + meds",
       "monthly": 79,
@@ -604,7 +605,7 @@ window.TRT_DATA = {
       "name": "Gameday Men's Health (telehealth)",
       "url": "https://gamedaymenshealth.com",
       "sourceUrl": "https://gamedaymenshealth.com/service/testosterone-replacement-therapy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 199,
@@ -647,7 +648,7 @@ window.TRT_DATA = {
       "name": "TRT Kingdom",
       "url": "https://trtkingdom.com",
       "sourceUrl": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Tiered by plan length",
       "monthly": 79,
@@ -716,7 +717,7 @@ window.TRT_DATA = {
       "name": "Talon Wellness",
       "url": "https://www.talonwellness.com",
       "sourceUrl": "https://www.talonwellness.com/trt-price-breakdown",
-      "checked": "2026-11-13",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Pay per vial, no membership",
       "monthly": null,
@@ -767,6 +768,12 @@ window.TRT_DATA = {
         "Extra syringes ($1 per IM set, $5 per 10 SQ), HCG, semaglutide and tirzepatide cost extra; prices not listed",
         "Modeled at 140 mg/week; the clinic's own totals run $640 (100 mg/week) to $887 (200 mg/week)",
         "Start: $75 consult + $99 labs + first $80 vial + $15 shipping + $2.40 card fee"
+      ],
+      "watch": [
+        {
+          "field": "clinicYear1Estimate",
+          "pattern": "First-year base total \\$[\\d.,]+ \\$([\\d.,]+)"
+        }
       ]
     },
     {
@@ -774,7 +781,7 @@ window.TRT_DATA = {
       "name": "Andronyx",
       "url": "https://andronyx.care",
       "sourceUrl": "https://andronyx.care",
-      "checked": "2026-11-13",
+      "checked": "2027-01-01",
       "verified": true,
       "sourceType": "clinic-provided",
       "sourceDate": "2026-11-06",
@@ -783,15 +790,15 @@ window.TRT_DATA = {
       "monthly": 90,
       "intakeFee": 0,
       "labsIncluded": false,
-      "labFee": 297,
+      "labFee": 269,
       "medsIncluded": true,
-      "clinicYear1Estimate": 1377,
+      "clinicYear1Estimate": 1349,
       "year1Breakdown": [
         "$1,080 membership (12 × $90, includes testosterone)",
-        "$81 baseline labs (Goodlabs)",
+        "$53 baseline labs (Goodlabs)",
         "$216 follow-up labs (3 quarterly × $72, Goodlabs)"
       ],
-      "startCost": 171,
+      "startCost": 143,
       "forms": [
         "injection",
         "enclomiphene"
@@ -809,7 +816,7 @@ window.TRT_DATA = {
         "AI (anastrozole) included when clinically needed",
         "Enclomiphene alone (for fertility, without testosterone) included in the $90",
         "No intake fee; consults and provider messaging included",
-        "Labs via Goodlabs: $81 baseline, $72 follow-up (CBC, CMP, free/total T, sensitive E2, PSA)"
+        "Labs via Goodlabs: $53 baseline, $72 follow-up (Goodlabs listings read Jan 1, 2027; baseline was $81 on Nov 13, 2026)"
       ],
       "watchOuts": [
         "Prices are from the clinic's owner in writing (Nov 5–6, 2026), not from its website",
@@ -817,7 +824,13 @@ window.TRT_DATA = {
         "HCG, enclomiphene with testosterone, and GLP-1s billed at pharmacy cost plus shipping",
         "Syringes not included; the clinic suggests buying 27g ½-inch SQ syringes yourself",
         "Florida and Texas only",
-        "Start: $90 first month + $81 baseline labs"
+        "Start: $90 first month + $53 baseline labs"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "\\$(\\d+) per month Your membership includes: Comprehensive telehealth"
+        }
       ]
     },
     {
@@ -829,7 +842,7 @@ window.TRT_DATA = {
         "https://prescribedrx.com/plans/health-assessment-trt/",
         "https://prescribedrx.com/plans/trt-cream/"
       ],
-      "checked": "2026-11-13",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -858,6 +871,16 @@ window.TRT_DATA = {
         "Billed 3 months at a time",
         "Injectable testosterone not available in AL, AR, CT, GA, LA, MN, PA or RI",
         "Start: $69 panel, then $387 for the first 3 months once prescribed"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "\\$(\\d+)/mo Today \\$\\d+"
+        },
+        {
+          "field": "prepaid",
+          "pattern": "\\$(\\d+) \\$\\d+/mo Today"
+        }
       ]
     },
     {
@@ -865,7 +888,7 @@ window.TRT_DATA = {
       "name": "Alpha MD",
       "url": "https://www.alphamd.net",
       "sourceUrl": "https://www.alphamd.net/",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Prepaid plan",
       "monthly": 98,
@@ -908,7 +931,7 @@ window.TRT_DATA = {
       "name": "ARVEN Aesthetics & Wellness",
       "url": "https://www.arvenaesthetics.com",
       "sourceUrl": "https://www.arvenaesthetics.com/treatments/testosterone-replacement-therapy",
-      "checked": "2026-12-09",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Flat monthly",
       "monthly": 249.99,
@@ -929,11 +952,18 @@ window.TRT_DATA = {
         "Consultations and follow-ups online; consultations in English and Portuguese, per the clinic"
       ],
       "watchOuts": [
+        "The page shows two sets of prices: the summary line says evaluation $299 and plan $249.99/month, while the steps below say consultation $199.99 and men $199.99/month (women $249.99/month). Figures here follow the summary line until the clinic clarifies (page read Jan 1, 2027)",
         "Lab work is in person at its Braintree, MA office",
         "States served aren't on its website; the clinic says Massachusetts and Rhode Island",
         "What the medication covers (estrogen blocker, hCG) and the month-to-month terms come from the clinic's email (Dec 9, 2026), not its website",
         "Testosterone form (injection, cream or other) isn't stated",
         "Start: $299 evaluation, then $249.99/month"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "Plan \\$([\\d.]+)/month"
+        }
       ]
     },
     {
@@ -946,7 +976,7 @@ window.TRT_DATA = {
         "https://vevamd.com/states",
         "https://vevamd.com/refund-policy"
       ],
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "verified": true,
       "model": "Billed every 3 months",
       "monthly": 129,
@@ -976,6 +1006,16 @@ window.TRT_DATA = {
         "Per the clinic's email, the starting dose is a compounded vial; doses from 100 mg ship as FDA-approved testosterone cypionate, same price up to 200 mg a week",
         "Anastrozole included when prescribed, per the clinic's email; its website doesn't say",
         "Start: $387 for the first 3 months, or $248 on the monthly plan"
+      ],
+      "watch": [
+        {
+          "field": "monthly",
+          "pattern": "TRT costs \\$(\\d+)/mo, billed"
+        },
+        {
+          "field": "prepaid",
+          "pattern": "billed \\$(\\d+) every 3 months"
+        }
       ]
     }
   ],
@@ -1247,7 +1287,7 @@ window.TRT_DATA = {
       "price": 29.95,
       "fees": 12.95,
       "sourceUrl": "https://www.findlabtest.com/lab-test/hormone-testing/testosterone-total-males-adult-ia-quest-result-code-55036300",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "verified": false,
       "watch": [
         {
@@ -1263,8 +1303,14 @@ window.TRT_DATA = {
       "price": 59.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-total-blood-test-male-only",
-      "checked": "2026-11-13",
-      "verified": true
+      "checked": "2027-01-01",
+      "verified": true,
+      "watch": [
+        {
+          "field": "price",
+          "pattern": "Add to Cart: \\$([\\d.]+) Compare \\+\\$[\\d.]+ per order physician fee"
+        }
+      ]
     },
     {
       "test": "Bioavailable + total testosterone",
@@ -1273,8 +1319,14 @@ window.TRT_DATA = {
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-bioavailable-total-blood-test-lc-ms-ms",
-      "checked": "2026-11-13",
-      "verified": true
+      "checked": "2027-01-01",
+      "verified": true,
+      "watch": [
+        {
+          "field": "price",
+          "pattern": "Add to Cart: \\$([\\d.]+) Compare \\+\\$[\\d.]+ per order physician fee"
+        }
+      ]
     },
     {
       "test": "Free & weakly bound testosterone",
@@ -1283,8 +1335,14 @@ window.TRT_DATA = {
       "price": 139.0,
       "fees": 6.0,
       "sourceUrl": "https://www.walkinlab.com/products/view/testosterone-free-weakly-bound-blood-test",
-      "checked": "2026-11-13",
-      "verified": true
+      "checked": "2027-01-01",
+      "verified": true,
+      "watch": [
+        {
+          "field": "price",
+          "pattern": "Add to Cart: \\$([\\d.]+) Compare \\+\\$[\\d.]+ per order physician fee"
+        }
+      ]
     }
   ],
   "recentChanges": [
