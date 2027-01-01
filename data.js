@@ -235,7 +235,7 @@ window.TRT_DATA = {
       "watch": [
         {
           "field": "intakeFee",
-          "pattern": "\\$(\\d+) to get started"
+          "pattern": "(?:Get started for \\$ ?(?=\\d)|\\$ ?(?=\\d+ ?(?:one-time intake fee|to (?:get )?start)))(\\d+)"
         },
         {
           "field": "clinicYear1Estimate",
