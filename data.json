@@ -976,6 +976,54 @@
         "Anastrozole included when prescribed, per the clinic's email; its website doesn't say",
         "Start: $387 for the first 3 months, or $248 on the monthly plan"
       ]
+    },
+    {
+      "id": "surna-health",
+      "name": "Surna Health",
+      "url": "https://surnahealth.com/treatments/testosterone-cypionate/",
+      "sourceUrl": "https://surnahealth.com/pricing/",
+      "additionalSourceUrls": [
+        "https://surnahealth.com/treatments/testosterone-cypionate/",
+        "https://surnahealth.com/availability/",
+        "https://surnahealth.com/refund-policy/",
+        "https://surnahealth.com/faq/"
+      ],
+      "checked": "2027-01-01",
+      "verified": true,
+      "model": "Billed every 3 months",
+      "monthly": 99,
+      "prepaid": 297,
+      "priceByForm": {
+        "enclomiphene": 119
+      },
+      "intakeFee": 0,
+      "labsIncluded": false,
+      "labFee": 88.25,
+      "medsIncluded": true,
+      "clinicYear1Estimate": null,
+      "forms": [
+        "injection",
+        "cream",
+        "enclomiphene"
+      ],
+      "aiIncluded": false,
+      "hcg": "Add-on: $627 every 3 months ($209/mo)",
+      "commitment": "$297 every 3 months ($99/mo), renews automatically; cancel anytime before the next billing date, no prorated refund for a paid period",
+      "states": "All except CA, DC, OR, WA",
+      "highlights": [
+        "$99/mo, billed $297 every 3 months, for FDA-approved testosterone cypionate injections",
+        "Compounded testosterone cream at the same price quarterly, or $189/mo month to month",
+        "Provider video visit, follow-ups and care-team messaging included",
+        "Enclomiphene instead of testosterone: $119/mo, billed $357 every 3 months",
+        "Full refund if a provider finds you ineligible before prescribing"
+      ],
+      "watchOuts": [
+        "Labs extra: $88.25 starting panel paid to the lab; follow-up labs at months 3 to 6 and then periodically, price not published (not in the total)",
+        "Shipping extra on each 3-month order: from $10 standard or $20 two-day (not in the total)",
+        "Anastrozole is a $177 add-on every 3 months; hCG a $627 add-on every 3 months",
+        "California limited and Oregon and Washington unconfirmed on its availability page; the clinic says it doesn't serve them",
+        "Start: $88.25 lab panel, then $297 for the first 3 months plus shipping"
+      ]
     }
   ],
   "inPerson": [
